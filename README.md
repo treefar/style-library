@@ -5,6 +5,9 @@
 
 一次定義，四種輸出：網頁 CSS、Unity、投影片、AI 工單。
 
+**線上版**：https://treefar.link/style-library/ 　**原始碼**：https://github.com/treefar/style-library
+這個資料夾就是該 repo 的工作區，改完跑 build 再 `git push` 線上就更新。
+
 > 2026-08-12 由原本的「claude design風格庫」與「claude design遊戲風格庫」兩座合併而成。
 > 兩者的產生器本來就同源，差別只在風格內容，合併後只剩一份 `tools/`、一個 port、一個 skill。
 > 舊資料夾原封收在 `_archive/`，確認新版無誤後可自行刪除。
@@ -115,4 +118,4 @@ index.html           風格庫網頁，資料內嵌，可離線開（字型會�
 - 文件那 8 套：2026-08-10 抽取，來源為 `Desktop/最新網頁/styles.css` ＋ 六個 Claude Artifacts
 - 遊戲那 12 套：2026-08-10 匯出，來源為 claude.ai Design 的 Project archive（官方匯出，非逆向抓取）；2026-08-11 補完 `crt-console` 與 `rustport-night` 兩套。`crt-console` 的來源專案名叫「動物森友會」但成品不是動森風，命名以成品為準
 - 2026-08-12 兩庫合併：20 套 × 4 種格式重新產出，20 組 computed style 在瀏覽器逐一確認互不相同，分類篩選（全部 20／文件 8／遊戲 12）與分區標題實測正常，console 無錯誤
-- 線上版仍是合併前的兩站（`treefar.link/design-style-library/`、`treefar.link/game-style-library/`），本次未動
+- 2026-08-13 上線：新開 repo `treefar/style-library`，Pages `main:/` 已 built，線上實測 20 套與分類篩選正常。舊的 `design-style-library`、`game-style-library` 兩站首頁換成轉跳頁（3 秒自動跳，已實測跳到新站），舊連結不會斷。首頁 Hub 的兩張卡合併成一張並補了新預覽圖
