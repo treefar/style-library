@@ -10,7 +10,7 @@
 
 > 2026-08-12 由原本的「claude design風格庫」與「claude design遊戲風格庫」兩座合併而成。
 > 兩者的產生器本來就同源，差別只在風格內容，合併後只剩一份 `tools/`、一個 port、一個 skill。
-> 舊資料夾原封收在 `_archive/`，確認新版無誤後可自行刪除。
+> 合併前的兩個舊資料夾已於 2026-08-13 刪除（20 個風格 JSON 逐檔比對確認內容相同才刪）。
 
 ## 三十秒上手
 
@@ -62,7 +62,6 @@ tools/extract.mjs    從 _source 重抽 token 摘要（只有遊戲那批用得�
 tools/serve.mjs      本機預覽伺服器（port 5811）。
 _source/             遊戲那 12 套從 Claude Design 匯出的原始 CSS 與 HTML，最權威的參考。
                      _source/_archives/ 是原始 zip（13 個、150 MB，含 muse dash 的角色圖與音效）。
-_archive/            合併前的兩座舊庫，備查用，確認無誤後可刪。
 dist/                產生物，每次 build 會覆蓋，不要手改。
   css/theme-<id>.css       網頁與 HTML 遊戲直接用
   tokens/<id>.json         扁平 token，給任何程式讀
