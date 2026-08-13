@@ -1,0 +1,60 @@
+/* 8-bit 磚塊世界（Mario 8-bit）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/mario-8bit.json
+   
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #5C94FC;
+  --ds-surface: #FFF8E0;
+  --ds-surface2: #C8884C;
+  --ds-ink: #201810;
+  --ds-ink2: #5c3810;
+  --ds-muted: #4c2810;
+  --ds-line: #201810;
+  --ds-accent: #C84C0C;
+  --ds-accent2: #FCBC00;
+  --ds-ok: #00A800;
+  --ds-warn: #FCBC00;
+  --ds-danger: #C84C0C;
+}
+
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 16px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 4px;
+  border-color: var(--ds-line);
+  border-radius: 2px;
+  padding: 32px 64px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 4px;
+  border-color: var(--ds-line);
+  border-radius: 2px;
+  padding: 12px 32px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #FFF8E0;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 4px;
+  border-color: var(--ds-line);
+  border-radius: 50%;
+  padding: 8px 16px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：邊框 4px、圓角 0-2px；立體感用 9-slice 貼圖比 inset 陰影好做。字型 Press Start 2P 與 DotGothic16 匯入時 Filter Mode 設 Point、關閉 Compression。 */

@@ -1,0 +1,30 @@
+{
+  "styleId": "muse-dash",
+  "styleName": "糖果流行",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Fredoka（英）／Noto Sans TC Black（中）",
+    "body": "Noto Sans TC",
+    "mono": "'Baloo 2', 'Fredoka', sans-serif"
+  },
+  "colors": {
+    "background": "#fff4fa",
+    "ink": "#2b1b3d",
+    "accent": "#ff3d97",
+    "accent2": "#1fd0d6",
+    "muted": "#6b5a7e",
+    "line": "#2b1b3d",
+    "surface": "#ffffff"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "1920×1080，內距 96×110px。封面與章節頁用整片彩色 radial-gradient（粉／青／紫輪替）配白色反白字；內頁奶油粉底加半色調點。卡片一律 4px 墨框＋7px 實心陰影。標題 108px、內文 26px，字級落差要夠大。",
+  "motionNote": "彈跳進場：scale(.86) → 1.04 → 1，帶一點旋轉。命中回饋要「頓一下再放大」，這是節奏遊戲的 game juice 來源。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

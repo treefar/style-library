@@ -1,0 +1,60 @@
+/* 鏽港夜行（Rustport Night）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/rustport-night.json
+   
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #14122a;
+  --ds-surface: #231a33;
+  --ds-surface2: #2f2340;
+  --ds-ink: #f4dcae;
+  --ds-ink2: #7a6a8c;
+  --ds-muted: #7a6a8c;
+  --ds-line: #f4dcae;
+  --ds-accent: #ef8a3c;
+  --ds-accent2: #48b3a4;
+  --ds-ok: #79c25c;
+  --ds-warn: #f6c65b;
+  --ds-danger: #d8483e;
+}
+
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 14px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 3px;
+  border-color: var(--ds-line);
+  border-radius: 0;
+  padding: 14px 20px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 3px;
+  border-color: var(--ds-line);
+  border-radius: 0;
+  padding: 6px 14px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #120f1e;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 3px;
+  border-color: var(--ds-line);
+  border-radius: 0;
+  padding: 5px 10px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：圓角 0、3px 邊框；三層框用 9-slice 一次做完比疊三層 VisualElement 省事。Silkscreen 需匯入 SDF，中文用 Noto Sans TC。 */

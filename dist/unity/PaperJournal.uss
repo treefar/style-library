@@ -1,0 +1,74 @@
+/* 紙上期刊（Paper Journal）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/paper-journal.json
+   注意：line 原值是半透明，已轉成 #RRGGBBAA。疊在什麼背景上會影響觀感，請實際看過再定案。
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #F5F4EC;
+  --ds-surface: #FDFCF6;
+  --ds-surface2: #EDECDF;
+  --ds-ink: #232B21;
+  --ds-ink2: #3A4237;
+  --ds-muted: #67705E;
+  --ds-line: #232B2129;
+  --ds-accent: #2F6B4F;
+  --ds-accent2: #BC4F2C;
+  --ds-ok: #2F6B4F;
+  --ds-warn: #BC4F2C;
+  --ds-danger: #9E3B1F;
+}
+
+.ds-dark {
+  --ds-bg: #171B16;
+  --ds-surface: #1F241E;
+  --ds-surface2: #262C25;
+  --ds-ink: #E8EBE2;
+  --ds-ink2: #CDD3C6;
+  --ds-muted: #9AA592;
+  --ds-line: #E8EBE229;
+  --ds-accent: #7FC7A4;
+  --ds-accent2: #E08A66;
+  --ds-ok: #7FC7A4;
+  --ds-warn: #E08A66;
+  --ds-danger: #E8705A;
+}
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 17px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 4px;
+  padding: 24px 36px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 4px;
+  padding: 12px 24px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #F5F4EC;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 999px;
+  padding: 8px 16px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：border-radius 4px、border-width 1px、字型需匯入 Noto Serif TC SDF 才有明體標題。 */

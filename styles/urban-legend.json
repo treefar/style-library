@@ -1,0 +1,201 @@
+{
+  "id": "urban-legend",
+  "category": "game",
+  "name": "怪異事件簿",
+  "nameEn": "Urban Legend Dossier",
+  "emoji": "🔦",
+  "tagline": "深黑配血紅與螢光綠，雜訊與掃描線可調。三套主題：現場、檔案、賽博。",
+  "source": {
+    "from": "Claude Design 專案「都市傳說解體中心遊戲風格模版」",
+    "path": "_source/都市傳說解體中心遊戲風格模版/styles.css（原生 token 檔，本校怪異事件處理簿）",
+    "extracted": "2026-08-10"
+  },
+  "useFor": [
+    "都市傳說或懸疑調查遊戲",
+    "恐怖題材 UI",
+    "檔案與線索介面",
+    "校園怪談企劃",
+    "推理類教學素材"
+  ],
+  "avoid": [
+    "招生與正式行政文件",
+    "兒童向內容",
+    "輕鬆的活動宣傳"
+  ],
+  "supportsDark": true,
+  "defaultMode": "dark",
+  "darkNote": "這套沒有淺色版，只有三套深色主題。要淺底請切 theme-dossier（檔案褐），那是最接近紙本的一套。",
+  "color": {
+    "dark": {
+      "bg": "#08080a",
+      "bg2": "#0e0d10",
+      "surface": "#15131a",
+      "surface2": "#1c1a22",
+      "ink": "#ece7d8",
+      "ink2": "#b9b2a3",
+      "muted": "#6e685c",
+      "line": "#2a2630",
+      "accent": "#c8202a",
+      "accent2": "#2dff8a",
+      "ok": "#2dff8a",
+      "warn": "#f5b13a",
+      "danger": "#c8202a",
+      "info": "#d8cfb9",
+      "onAccent": "#ece7d8"
+    }
+  },
+  "extraColors": {
+    "bg3": "#1c1a22",
+    "line2": "#3a3340",
+    "ink3": "#443f37",
+    "bloodDeep": "#7a121a",
+    "bloodGlow": "#ff3a44",
+    "neonDeep": "#14b35d",
+    "amber": "#f5b13a",
+    "paper": "#d8cfb9",
+    "dossierBg": "#1a1611",
+    "dossierInk": "#ebdfc4",
+    "dossierBlood": "#b8351e",
+    "dossierNeon": "#6b8a3a",
+    "dossierAmber": "#d99a2b",
+    "dossierPaper": "#e8dcb8"
+  },
+  "semantics": {
+    "blood": {
+      "meaning": "危險、異常、事件本體",
+      "light": "#b8351e",
+      "dark": "#c8202a"
+    },
+    "neon": {
+      "meaning": "系統、可互動、線索已解",
+      "light": "#6b8a3a",
+      "dark": "#2dff8a"
+    },
+    "amber": {
+      "meaning": "警告、待查證",
+      "light": "#d99a2b",
+      "dark": "#f5b13a"
+    },
+    "paper": {
+      "meaning": "檔案、證物、引用文件",
+      "light": "#e8dcb8",
+      "dark": "#d8cfb9"
+    },
+    "note": "血紅與螢光綠的對比是這套的核心。綠色只給「系統與已確認」，紅色只給「異常與危險」，兩者不可混用，否則玩家會讀錯狀態。"
+  },
+  "themes": {
+    "default": "深黑 ＋ 血紅 ＋ 螢光綠：現場調查、夜間場景",
+    "dossier": "檔案褐（bg #1a1611、ink #ebdfc4、blood #b8351e、neon #6b8a3a）：紙本卷宗、回憶、白天",
+    "cyber": "賽博變體：偏冷藍紫，用於數位入侵或監視器畫面"
+  },
+  "type": {
+    "sans": "'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif",
+    "display": "'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', serif",
+    "mono": "'JetBrains Mono', 'Courier New', ui-monospace, monospace",
+    "webfont": "https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap",
+    "baseSize": "18px",
+    "leading": "1.7",
+    "scale": {
+      "h1": "72px",
+      "h2": "44px",
+      "h3": "26px",
+      "body": "18px",
+      "small": "15px",
+      "micro": "12px"
+    },
+    "tracking": {
+      "display": "0.04em",
+      "eyebrow": "0.2em",
+      "body": "0.01em"
+    },
+    "weight": {
+      "display": "700",
+      "heading": "700",
+      "body": "400",
+      "strong": "700"
+    },
+    "note": "三種字族各有職責：襯線給標題與正文（人的敘述）、無襯線給 UI 標籤、等寬給編號與時間戳（系統的紀錄）。混用會讓「誰在說話」失焦。整套字級可用 --fs-scale 一次縮放。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "2px",
+      "lg": "4px",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "#2a2630"
+    },
+    "shadow": {
+      "sm": "none",
+      "md": "0 0 12px rgba(200,32,42,.25)",
+      "lg": "0 0 30px rgba(45,255,138,.2)"
+    },
+    "space": [
+      "4px",
+      "8px",
+      "14px",
+      "20px",
+      "32px",
+      "48px",
+      "64px",
+      "96px"
+    ],
+    "maxWidth": "1280px",
+    "note": "幾乎方角。陰影只用來做「發光」不做浮起：紅光給異常、綠光給系統。層次靠 bg-0 到 bg-3 四階底色。"
+  },
+  "surface": {
+    "pageBackground": "#08080a",
+    "signature": "雜訊（--noise）與掃描線（--scanline）兩個強度變數是這套的識別，預設各 0.5，可以獨立調到 0 到 1。掃描線用 repeating-linear-gradient 疊在最上層並設 pointer-events: none。"
+  },
+  "components": {
+    "button": "方角、1px 線框、等寬字大寫；主要動作用螢光綠字加綠框，危險動作用血紅。",
+    "card": "證物卡：bg-2 底、1px 線框、左上角一個等寬字編號；紙本證物切 paper 色底。",
+    "heading": "襯線大字，上方一行等寬字 eyebrow（檔案編號、日期、地點）。",
+    "chip": "狀態標籤：方角、語意色框與文字、等寬字。",
+    "table": "調查紀錄表：等寬字欄位、1px 線分隔、狀態欄用語意色點。",
+    "callout": "封鎖線：斜紋黃黑或紅黑膠帶感的區塊，用 repeating-linear-gradient。",
+    "redacted": "塗黑處理：文字用 background: currentColor 遮住，hover 才顯示。這是這套敘事的重要道具。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "80ms",
+      "base": "220ms",
+      "slow": "600ms"
+    },
+    "easing": {
+      "standard": "steps(3, end)",
+      "enter": "ease-out",
+      "exit": "ease-in"
+    },
+    "signature": "訊號干擾：元素偶發性地水平位移 2 到 4px 並閃一下紅或綠，用 steps() 讓它像壞掉的螢幕而不是流暢動畫。掃描線持續緩慢下移。",
+    "keyframes": "@keyframes ds-glitch { 0%,92%,100% { transform: none; filter: none } 94% { transform: translateX(-3px); filter: hue-rotate(20deg) } 96% { transform: translateX(4px) } 98% { transform: translateX(-2px) } }\n@keyframes ds-scanline { from { background-position: 0 0 } to { background-position: 0 100% } }",
+    "hover": "邊框轉語意色並亮起對應光暈，80ms 硬切。",
+    "reducedMotion": "關閉 glitch 與掃描線移動（閃爍有光敏感風險），保留靜態雜訊。"
+  },
+  "assets": {
+    "illustration": "照片式證物、監視器截圖、手繪現場圖。低飽和、高顆粒。",
+    "icon": "等寬字元符號（※ ▲ ✕ ◉）或 1px 線稿。",
+    "texture": "雜訊、掃描線、影印重疊的錯位、膠帶與訂書針。",
+    "imagePrompt": "found footage horror aesthetic, near-black background, blood red and toxic neon green accents, CRT scanline overlay, heavy film grain, evidence photo with tape and handwriting, school corridor at night",
+    "audio": "低頻嗡鳴當底噪、突發的雜訊短音、日光燈閃爍聲。BGM 極簡，以環境音為主。",
+    "ui": "線索要分「已確認／待查證／異常」三態並用三色標示；塗黑的資訊要能被玩家逐步解鎖，這是敘事節奏本身。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "方角、1px 邊框；掃描線與雜訊用全螢幕 shader 或 overlay 貼圖，不要每個元件各做一份。三套主題用三組 USS variables 切換。",
+    "materials": "霧面為主；螢光綠用 Emissive。",
+    "postprocess": "film grain（重）、chromatic aberration（輕）、vignette（重）、掃描線 custom pass。Bloom 只給螢光綠。"
+  },
+  "pptx": {
+    "titleFont": "Noto Serif TC Black",
+    "bodyFont": "Noto Sans TC",
+    "bg": "#08080a",
+    "ink": "#ece7d8",
+    "accent": "#c8202a",
+    "accent2": "#2dff8a",
+    "layoutNotes": "近黑底。每頁上方一行等寬字 eyebrow（編號／日期／地點）。證物頁改 dossier 褐底當紙本。狀態一律三色標示並附圖例。列印請改用 theme-dossier。"
+  }
+}

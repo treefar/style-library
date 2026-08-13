@@ -1,0 +1,30 @@
+{
+  "styleId": "jp-classic-gold",
+  "styleName": "墨金古典",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Yuji Syuku（題字）／Noto Serif TC Black（漢字標題）",
+    "body": "Noto Sans TC",
+    "mono": "'JetBrains Mono', ui-monospace, Menlo, monospace"
+  },
+  "colors": {
+    "background": "#0a0807",
+    "ink": "#f0e7d2",
+    "accent": "#e6b85c",
+    "accent2": "#c47a4a",
+    "muted": "#6a614f",
+    "line": "#2a2218",
+    "surface": "#1b1510"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "1920×1080。上下各一條等寬字帶（頁眉 40px、頁尾 40px，左右內縮 60px）。標題用明體 800、行高 0.95，上方配金色等寬 eyebrow。清單頁做成指令視窗樣式。列印吃墨，投影用為主。",
+  "motionNote": "指令視窗的開闔：由中央向上下展開（scaleY 0 → 1），用 steps 或極短的 linear，模擬老遊戲的視窗開啟。文字逐字顯示，游標 ▶ 每 0.5 秒閃一次。",
+  "printSafe": false,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

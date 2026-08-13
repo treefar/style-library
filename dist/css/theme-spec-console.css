@@ -1,0 +1,204 @@
+/* ============================================================
+   規格控制台（Spec Console）— 冷灰底、靛紫主色、14px 小字。資訊密度最高，狀態同時用顏色與形狀編碼。
+   來源：Unity Project Composer｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/spec-console.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #F6F6F8;
+  --ds-bg2: #EFEFF3;
+  --ds-surface: #FFFFFF;
+  --ds-surface2: #EFEFF3;
+  --ds-ink: #1A1A22;
+  --ds-ink2: #4A4A58;
+  --ds-muted: #75758A;
+  --ds-line: #DCDCE4;
+  --ds-line-strong: #C3C3CF;
+  --ds-accent: #4B3FC4;
+  --ds-accent2: #8A6416;
+  --ds-ok: #2F7D57;
+  --ds-warn: #8A6416;
+  --ds-danger: #A6402D;
+  --ds-info: #5E6270;
+  --ds-on-accent: #FFFFFF;
+  --ds-accent-soft: #E9E7FA;
+  --ds-ok-soft: #E2F1E9;
+  --ds-warn-soft: #F7EEDA;
+  --ds-block-soft: #F8E5E1;
+  --ds-unk-soft: #E8E9ED;
+  --ds-ok-soft: #E2F1E9;
+  --ds-warn-soft: #F7EEDA;
+  --ds-danger-soft: #F8E5E1;
+
+  --ds-font-sans: ui-sans-serif, system-ui, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+  --ds-font-display: ui-sans-serif, system-ui, 'Segoe UI', 'Noto Sans TC', sans-serif;
+  --ds-font-mono: ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', monospace;
+  --ds-size-base: 14px;
+  --ds-leading: 1.55;
+  --ds-size-h1: 15px;
+  --ds-size-h2: 14px;
+  --ds-size-h3: 13.5px;
+  --ds-size-body: 14px;
+  --ds-size-small: 12px;
+  --ds-size-micro: 11px;
+  --ds-track-display: -0.01em;
+  --ds-track-eyebrow: 0.07em;
+  --ds-track-body: 0;
+  --ds-weight-display: 650;
+  --ds-weight-heading: 650;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 600;
+  --ds-radius-sm: 3px;
+  --ds-radius-md: 6px;
+  --ds-radius-lg: 6px;
+  --ds-radius-pill: 99px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: none;
+  --ds-shadow-md: none;
+  --ds-shadow-lg: none;
+  --ds-space-1: 3px;
+  --ds-space-2: 5px;
+  --ds-space-3: 8px;
+  --ds-space-4: 10px;
+  --ds-space-5: 14px;
+  --ds-space-6: 22px;
+  --ds-space-7: 30px;
+  --ds-space-8: 44px;
+  --ds-maxw: none;
+  --ds-dur-fast: 120ms;
+  --ds-dur-base: 120ms;
+  --ds-dur-slow: 200ms;
+  --ds-ease-standard: linear;
+  --ds-ease-enter: ease-out;
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #0F1016;
+  --ds-bg2: #1F2230;
+  --ds-surface: #171922;
+  --ds-surface2: #1F2230;
+  --ds-ink: #EDEDF2;
+  --ds-ink2: #B4B6C4;
+  --ds-muted: #82859A;
+  --ds-line: #2B2F3D;
+  --ds-line-strong: #3D4254;
+  --ds-accent: #9A90FF;
+  --ds-accent2: #E0B25C;
+  --ds-ok: #6FCB99;
+  --ds-warn: #E0B25C;
+  --ds-danger: #EC8874;
+  --ds-info: #9599AB;
+  --ds-on-accent: #0F1016;
+  --ds-accent-soft: #262242;
+  --ds-ok-soft: #14291F;
+  --ds-warn-soft: #2C2415;
+  --ds-block-soft: #2E1A16;
+  --ds-unk-soft: #21242F;
+  --ds-ok-soft: #14291F;
+  --ds-warn-soft: #2C2415;
+  --ds-danger-soft: #2E1A16;
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #0F1016;
+  --ds-bg2: #1F2230;
+  --ds-surface: #171922;
+  --ds-surface2: #1F2230;
+  --ds-ink: #EDEDF2;
+  --ds-ink2: #B4B6C4;
+  --ds-muted: #82859A;
+  --ds-line: #2B2F3D;
+  --ds-line-strong: #3D4254;
+  --ds-accent: #9A90FF;
+  --ds-accent2: #E0B25C;
+  --ds-ok: #6FCB99;
+  --ds-warn: #E0B25C;
+  --ds-danger: #EC8874;
+  --ds-info: #9599AB;
+  --ds-on-accent: #0F1016;
+  --ds-accent-soft: #262242;
+  --ds-ok-soft: #14291F;
+  --ds-warn-soft: #2C2415;
+  --ds-block-soft: #2E1A16;
+  --ds-unk-soft: #21242F;
+  --ds-ok-soft: #14291F;
+  --ds-warn-soft: #2C2415;
+  --ds-danger-soft: #2E1A16;
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: var(--ds-bg);
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 規格控制台 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-card { box-shadow: none; border-left: 3px solid var(--ds-edge, var(--ds-line-strong)); transition: border-color .12s, background .12s; }
+:root .ds-card:hover { border-color: var(--ds-line-strong); }
+:root .ds-card[aria-pressed="true"] { background: var(--ds-accent-soft); border-color: var(--ds-accent); }
+:root .ds-pill { display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:600;
+  padding:1px 7px 1px 5px; border-radius:3px; white-space:nowrap; }
+:root .ds-pill::before { content:""; width:6px; height:6px; flex:none; background: currentColor; }
+:root .ds-pill--ok::before { border-radius:50%; }
+:root .ds-pill--warn::before { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+:root .ds-pill--block::before { clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%); }
+:root .ds-pill--unk::before { background:none; border:1.5px solid currentColor; border-radius:50%; }
+:root .ds-eyebrow { font-size:11px; font-weight:650; letter-spacing:.07em; text-transform:uppercase; color: var(--ds-muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,185 @@
+/* ============================================================
+   深夜實驗室（Midnight Lab）— 深藍底、薄荷綠螢光、等寬字與座標網格。技術感但不冰冷。
+   來源：AI 與互動媒體特論投影片 版型 A｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/midnight-lab.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #EEF3FA;
+  --ds-bg2: #E3EBF5;
+  --ds-surface: #FFFFFF;
+  --ds-surface2: #F1F5FB;
+  --ds-ink: #0B1120;
+  --ds-ink2: #26354E;
+  --ds-muted: #5A6C88;
+  --ds-line: rgba(11,17,32,.14);
+  --ds-accent: #0E8F7C;
+  --ds-accent2: #A8760A;
+  --ds-ok: #0E8F7C;
+  --ds-warn: #A8760A;
+  --ds-danger: #C24634;
+  --ds-info: #0E7C8F;
+  --ds-on-accent: #FFFFFF;
+  --ds-accent-rgb: 91,227,203;
+  --ds-glow: rgba(91,227,203,.10);
+  --ds-glow-warm: rgba(246,190,79,.06);
+  --ds-grid-line: rgba(150,175,210,.05);
+
+  --ds-font-sans: 'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', 'Segoe UI', sans-serif;
+  --ds-font-display: 'Noto Sans TC', 'Segoe UI', sans-serif;
+  --ds-font-mono: 'Cascadia Code', Consolas, 'JetBrains Mono', monospace;
+  --ds-size-base: 16px;
+  --ds-leading: 1.6;
+  --ds-size-h1: clamp(32px, 6vw, 74px);
+  --ds-size-h2: clamp(24px, 3.5vw, 42px);
+  --ds-size-h3: 21px;
+  --ds-size-body: 16px;
+  --ds-size-small: 14px;
+  --ds-size-micro: 12px;
+  --ds-track-display: -0.01em;
+  --ds-track-eyebrow: 0.18em;
+  --ds-track-body: 0;
+  --ds-weight-display: 900;
+  --ds-weight-heading: 900;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 700;
+  --ds-radius-sm: 8px;
+  --ds-radius-md: 14px;
+  --ds-radius-lg: 14px;
+  --ds-radius-pill: 999px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: 0 2px 8px rgba(0,0,0,.3);
+  --ds-shadow-md: 0 8px 28px rgba(0,0,0,.4);
+  --ds-shadow-lg: 0 18px 70px rgba(0,0,0,.55);
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 12px;
+  --ds-space-4: 18px;
+  --ds-space-5: 26px;
+  --ds-space-6: 40px;
+  --ds-space-7: 58px;
+  --ds-space-8: 74px;
+  --ds-maxw: 1120px;
+  --ds-dur-fast: 120ms;
+  --ds-dur-base: 200ms;
+  --ds-dur-slow: 360ms;
+  --ds-ease-standard: cubic-bezier(.4,0,.2,1);
+  --ds-ease-enter: cubic-bezier(.16,1,.3,1);
+  --ds-ease-exit: cubic-bezier(.4,0,1,1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #0B1120;
+  --ds-bg2: #101A30;
+  --ds-surface: #152039;
+  --ds-surface2: #1B2846;
+  --ds-ink: #E9F0FB;
+  --ds-ink2: #C3D2E8;
+  --ds-muted: #96A8C6;
+  --ds-line: rgba(150,175,210,.17);
+  --ds-accent: #5BE3CB;
+  --ds-accent2: #F6BE4F;
+  --ds-ok: #5BE3CB;
+  --ds-warn: #F6BE4F;
+  --ds-danger: #FF7A6B;
+  --ds-info: #7DE9D6;
+  --ds-on-accent: #0B1120;
+
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #0B1120;
+  --ds-bg2: #101A30;
+  --ds-surface: #152039;
+  --ds-surface2: #1B2846;
+  --ds-ink: #E9F0FB;
+  --ds-ink2: #C3D2E8;
+  --ds-muted: #96A8C6;
+  --ds-line: rgba(150,175,210,.17);
+  --ds-accent: #5BE3CB;
+  --ds-accent2: #F6BE4F;
+  --ds-ok: #5BE3CB;
+  --ds-warn: #F6BE4F;
+  --ds-danger: #FF7A6B;
+  --ds-info: #7DE9D6;
+  --ds-on-accent: #0B1120;
+
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: radial-gradient(900px 500px at 85% -10%, rgba(91,227,203,.10), transparent 60%), radial-gradient(700px 400px at -5% 110%, rgba(246,190,79,.06), transparent 55%), repeating-linear-gradient(0deg, transparent 0 47px, rgba(150,175,210,.05) 47px 48px), repeating-linear-gradient(90deg, transparent 0 47px, rgba(150,175,210,.05) 47px 48px), linear-gradient(180deg, #101A30, #0B1120);
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 深夜實驗室 的識別特徵（不可省略，省了就不是這個風格）── */
+:root { background:
+  radial-gradient(900px 500px at 85% -10%, rgba(91,227,203,.10), transparent 60%),
+  radial-gradient(700px 400px at -5% 110%, rgba(246,190,79,.06), transparent 55%),
+  repeating-linear-gradient(0deg, transparent 0 47px, rgba(150,175,210,.05) 47px 48px),
+  repeating-linear-gradient(90deg, transparent 0 47px, rgba(150,175,210,.05) 47px 48px),
+  linear-gradient(180deg, var(--ds-bg2), var(--ds-bg)); }
+:root .ds-h1, :root .ds-h2 { font-weight: 900; }
+:root .ds-eyebrow { font-family: var(--ds-font-mono); text-transform: uppercase; }
+:root .ds-bignum { font-family: var(--ds-font-mono); font-size: 96px; line-height: 1; font-weight: 900;
+  color: transparent; -webkit-text-stroke: 2px rgba(91,227,203,.55); }
+:root .ds-card:hover { border-color: var(--ds-accent); box-shadow: 0 0 0 1px var(--ds-accent); }
+
+@keyframes ds-scan { from { clip-path: inset(0 0 100% 0); opacity: .4 } to { clip-path: inset(0 0 0 0); opacity: 1 } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

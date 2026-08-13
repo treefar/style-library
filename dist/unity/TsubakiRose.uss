@@ -1,0 +1,74 @@
+/* 薔薇與椿（Tsubaki & Rose）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/tsubaki-rose.json
+   
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #f4ecd8;
+  --ds-surface: #ece1c4;
+  --ds-surface2: #d8c896;
+  --ds-ink: #1a1310;
+  --ds-ink2: #2b2018;
+  --ds-muted: #6a5a44;
+  --ds-line: #8a6a2a;
+  --ds-accent: #c8102e;
+  --ds-accent2: #c9a14a;
+  --ds-ok: #4a6a48;
+  --ds-warn: #c9a14a;
+  --ds-danger: #8b1a1a;
+}
+
+.ds-dark {
+  --ds-bg: #1a1310;
+  --ds-surface: #2b2018;
+  --ds-surface2: #3a2c20;
+  --ds-ink: #f4ecd8;
+  --ds-ink2: #ece1c4;
+  --ds-muted: #a8926a;
+  --ds-line: #8a6a2a;
+  --ds-accent: #c8102e;
+  --ds-accent2: #e8c878;
+  --ds-ok: #6a8a58;
+  --ds-warn: #e8c878;
+  --ds-danger: #8b1a1a;
+}
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 19px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 0;
+  padding: 52px 78px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 0;
+  padding: 22px 52px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #f4ecd8;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 999px;
+  padding: 14px 34px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：方角、1px 邊框；紅色光暈用 Additive 外光暈貼圖。Klee One 與 Shippori Mincho B1 需匯入 SDF。 */

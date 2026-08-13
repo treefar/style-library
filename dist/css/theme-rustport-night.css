@@ -1,0 +1,164 @@
+/* ============================================================
+   鏽港夜行（Rustport Night）— 暖橘燈火配深紫夜色，奶油色 3px 描邊框。高解析像素 JRPG 的完整 HUD。
+   來源：Claude Design 專案「風來之國風格遊戲介面」→ 成品《鏽港夜行 Pixel RPG Interface》｜抽取日 2026-08-11
+   由 tools/build.mjs 從 styles/rustport-night.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #14122a;
+  --ds-bg2: #0b0a18;
+  --ds-surface: #231a33;
+  --ds-surface2: #2f2340;
+  --ds-ink: #f4dcae;
+  --ds-ink2: #7a6a8c;
+  --ds-muted: #7a6a8c;
+  --ds-line: #f4dcae;
+  --ds-accent: #ef8a3c;
+  --ds-accent2: #48b3a4;
+  --ds-ok: #79c25c;
+  --ds-warn: #f6c65b;
+  --ds-danger: #d8483e;
+  --ds-info: #48b3a4;
+  --ds-on-accent: #120f1e;
+  --ds-deep: #0b0a18;
+  --ds-panel2: #2f2340;
+  --ds-cream: #f4dcae;
+  --ds-ink-deep: #120f1e;
+  --ds-red: #d8483e;
+  --ds-gold: #f6c65b;
+  --ds-teal: #48b3a4;
+  --ds-green: #79c25c;
+  --ds-slot-bg: #1a1430;
+  --ds-border-soft: #4a3a5e;
+  --ds-window-glow: 0 0 12px 2px rgba(246,198,91,.35);
+  --ds-lamp-glow: 0 0 28px 12px rgba(239,138,60,.32);
+  --ds-heart: #d8483e;
+  --ds-stamina: #79c25c;
+  --ds-energy: #48b3a4;
+  --ds-coin: #f6c65b;
+
+  --ds-font-sans: 'Noto Sans TC', sans-serif;
+  --ds-font-display: 'Silkscreen', 'Noto Sans TC', monospace;
+  --ds-font-mono: 'Silkscreen', monospace;
+  --ds-size-base: 14px;
+  --ds-leading: 1.6;
+  --ds-size-h1: 28px;
+  --ds-size-h2: 20px;
+  --ds-size-h3: 16px;
+  --ds-size-body: 14px;
+  --ds-size-small: 13px;
+  --ds-size-micro: 10px;
+  --ds-track-display: 1px;
+  --ds-track-eyebrow: 1px;
+  --ds-track-body: 0;
+  --ds-weight-display: 700;
+  --ds-weight-heading: 700;
+  --ds-weight-body: 500;
+  --ds-weight-strong: 700;
+  --ds-radius-sm: 0;
+  --ds-radius-md: 0;
+  --ds-radius-lg: 0;
+  --ds-radius-pill: 0;
+  --ds-border-width: 3px;
+  --ds-shadow-sm: 0 0 0 1px rgba(244,220,174,.35);
+  --ds-shadow-md: 0 0 0 3px #120f1e, 3px 3px 0 3px rgba(0,0,0,.45);
+  --ds-shadow-lg: 0 0 0 6px #0b0a18, 0 0 0 9px #2b2340, 0 24px 60px rgba(0,0,0,.7);
+  --ds-space-1: 4px;
+  --ds-space-2: 5px;
+  --ds-space-3: 6px;
+  --ds-space-4: 10px;
+  --ds-space-5: 14px;
+  --ds-space-6: 20px;
+  --ds-space-7: 32px;
+  --ds-space-8: 52px;
+  --ds-maxw: none;
+  --ds-dur-fast: 250ms;
+  --ds-dur-base: 350ms;
+  --ds-dur-slow: 600ms;
+  --ds-ease-standard: steps(4);
+  --ds-ease-enter: steps(8);
+  --ds-ease-exit: steps(4);
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: #14122a;
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 鏽港夜行 的識別特徵（不可省略，省了就不是這個風格）── */
+:root { image-rendering: pixelated; }
+:root .ds-card { border-width: 3px; border-radius: 0; border-color: var(--ds-cream);
+  box-shadow: 0 0 0 3px var(--ds-ink-deep), 3px 3px 0 3px rgba(0,0,0,.45); }
+:root .ds-btn { border-width: 3px; border-radius: 0; background: var(--ds-slot-bg);
+  border-color: var(--ds-border-soft); color: var(--ds-cream); font-weight: 700; }
+:root .ds-btn:hover { border-color: var(--ds-cream); }
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-cream); }
+:root .ds-slot { width: 52px; height: 52px; background: var(--ds-slot-bg); border: 3px solid var(--ds-cream);
+  box-shadow: 0 0 0 3px var(--ds-ink-deep); display: grid; place-items: center; }
+:root .ds-bar { width: 132px; height: 10px; background: var(--ds-ink-deep); border: 3px solid var(--ds-ink-deep);
+  box-shadow: 0 0 0 1px rgba(244,220,174,.35); }
+:root .ds-tag { font-family: var(--ds-font-display); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--ds-muted); }
+:root .ds-stat { display: flex; justify-content: space-between; font-family: var(--ds-font-display); font-size: 11px;
+  color: var(--ds-muted); border-bottom: 1px dashed var(--ds-border-soft); padding-bottom: 4px; }
+:root .ds-lamp { box-shadow: 0 0 28px 12px rgba(239,138,60,.32); }
+:root .ds-chip { border-width: 3px; border-radius: 0; }
+@keyframes ds-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+
+@keyframes ds-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,30 @@
+{
+  "styleId": "witch-night",
+  "styleName": "夜巫金光",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Cinzel（英）／Noto Serif TC（中）",
+    "body": "Noto Serif TC",
+    "mono": "'Cormorant Garamond', 'Noto Serif TC', serif"
+  },
+  "colors": {
+    "background": "#1a1d2e",
+    "ink": "#e8e2d0",
+    "accent": "#d4af37",
+    "accent2": "#6b5689",
+    "muted": "#6b6a78",
+    "line": "rgba(26, 29, 46, 0.16)",
+    "surface": "#fffdf6"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "深藍紫底加兩處光暈。標題 Cinzel 大寫加字距，重要頁面套金框。道具或項目用五支語意色分類並附圖例。列印會很吃墨，投影用為主。",
+  "motionNote": "燭火呼吸：金色光暈的透明度在 0.25 到 0.45 之間緩慢起伏，週期 2.4 秒，永不停止。這個微弱的呼吸感是這套「有魔法在運作」的來源。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

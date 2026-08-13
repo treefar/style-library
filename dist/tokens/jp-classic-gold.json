@@ -1,0 +1,165 @@
+{
+  "id": "jp-classic-gold",
+  "category": "game",
+  "name": "墨金古典",
+  "nameEn": "JP Classic Gold",
+  "tagline": "墨色底配金與朱銅，毛筆漢字標題加等寬字機構感。日式古典 RPG 的正統派頭。",
+  "source": {
+    "from": "Claude Design 專案「日式古典遊戲風」",
+    "path": "_source/日式古典遊戲風/deck-tc.html（深色金調 deck 版型，樣式內嵌）",
+    "extracted": "2026-08-10",
+    "note": "同專案另有 dq3.html，是勇者鬥惡龍式的經典指令視窗變體。"
+  },
+  "supportsDark": true,
+  "darkNote": "墨底是這套的前提。需要淺底時請改用「和紙墨繪」的生紙態或「薔薇與椿」。",
+  "defaultMode": "dark",
+  "color": {
+    "dark": {
+      "bg": "#0a0807",
+      "bg2": "#120e0a",
+      "surface": "#1b1510",
+      "surface2": "#2a2218",
+      "ink": "#f0e7d2",
+      "ink2": "#9e927a",
+      "muted": "#6a614f",
+      "line": "#2a2218",
+      "accent": "#e6b85c",
+      "accent2": "#c47a4a",
+      "ok": "#8fae6a",
+      "warn": "#e6b85c",
+      "danger": "#d46a5a",
+      "info": "#9e927a",
+      "onAccent": "#0a0807"
+    }
+  },
+  "extraColors": {
+    "line2": "#3a2e20",
+    "bgMid": "#1b1510"
+  },
+  "semantics": null,
+  "type": {
+    "sans": "'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif",
+    "display": "'Noto Serif TC', 'Songti TC', 'PMingLiU', 'STSong', serif",
+    "brush": "'Yuji Syuku', 'Yuji Mai', 'Noto Serif TC', 'Songti TC', serif",
+    "brushBold": "'Yuji Boku', 'Yuji Syuku', 'Noto Serif TC', serif",
+    "mono": "'JetBrains Mono', ui-monospace, Menlo, monospace",
+    "latin": "'Cormorant Garamond', 'Noto Serif TC', serif",
+    "webfont": "https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Yuji+Mai&family=Yuji+Boku&family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap",
+    "baseSize": "20px",
+    "leading": "1.75",
+    "scale": {
+      "h1": "96px",
+      "h2": "58px",
+      "h3": "32px",
+      "body": "20px",
+      "small": "16px",
+      "micro": "12px"
+    },
+    "tracking": {
+      "display": "0.02em",
+      "eyebrow": "0.24em",
+      "body": "0.02em"
+    },
+    "weight": {
+      "display": "800",
+      "heading": "800",
+      "body": "400",
+      "strong": "700"
+    },
+    "note": "六種字族各有職責：漢字標題用明體 800（行高壓到 0.95）、毛筆體用在題字與引文、等寬字用在頁眉頁尾與編號、無襯線用在內文、Cormorant 用在拉丁文與數字。這套的機構感來自「等寬字框住毛筆字」的對比，不要全部用毛筆體。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "#2a2218"
+    },
+    "shadow": {
+      "sm": "none",
+      "md": "inset 0 0 0 1px #3a2e20",
+      "lg": "0 24px 60px rgba(0,0,0,.6)"
+    },
+    "space": [
+      "6px",
+      "12px",
+      "20px",
+      "32px",
+      "40px",
+      "60px",
+      "90px",
+      "140px"
+    ],
+    "maxWidth": "1920px",
+    "note": "方角，兩階線色（line #2a2218 內部分隔、line-2 #3a2e20 外框）。陰影幾乎不用，層次靠三階底色（bg-0/1/2）與兩階線色。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "120ms",
+      "base": "260ms",
+      "slow": "600ms"
+    },
+    "easing": {
+      "standard": "steps(2)",
+      "enter": "ease-out",
+      "exit": "ease-in"
+    },
+    "signature": "指令視窗的開闔：由中央向上下展開（scaleY 0 → 1），用 steps 或極短的 linear，模擬老遊戲的視窗開啟。文字逐字顯示，游標 ▶ 每 0.5 秒閃一次。",
+    "keyframes": "@keyframes ds-window-open { from { transform: scaleY(0) } to { transform: scaleY(1) } }\n@keyframes ds-cursor-blink { 50% { opacity: 0 } }",
+    "hover": "金框亮起，120ms 硬切。",
+    "reducedMotion": "視窗直接顯示，游標停在常亮。"
+  },
+  "surface": {
+    "pageBackground": "#0a0807",
+    "signature": "頁首（.chrome）與頁尾（.footer）各一條等寬字大寫小字帶，左右各貼齊 60px 邊界、上下 40px。這兩條字帶把內容框成「典籍內頁」的感覺，是這套最省事也最有效的識別。"
+  },
+  "components": {
+    "button": "方角、1px line-2 框、透明底、等寬字大寫字距 .12em；hover 換金框金字。",
+    "card": "bg-2 底、1px line 框、方角；重要項目左緣加 2px 金邊。",
+    "heading": "漢字大標（.h-kanji）：明體 800、行高 0.95、字距 .02em；上方一行金色等寬 eyebrow、字距 .24em、大寫。",
+    "chip": "方角小札，金框金字或朱銅框。",
+    "table": "命令視窗式：1px line 外框、內部橫線分隔、左欄等寬字編號、右欄明體項目名。",
+    "callout": "朱銅色左邊粗線 ＋ bg-2 底。",
+    "commandWindow": "DQ 式指令視窗（見 dq3.html）：方角雙線外框、等寬字選項、游標用 ▶ 符號，選中項目反白。"
+  },
+  "assets": {
+    "illustration": "浮世繪、水墨、家紋。深色底上的金線稿最貼合。",
+    "icon": "家紋、刀劍、卷軸、勾玉。實心單色金或朱銅。",
+    "texture": "極輕的墨紋，不要用現代雜訊。金色可加細微的箔片斑駁。",
+    "imagePrompt": "japanese classic RPG UI, deep charcoal black background, antique gold and copper red accents, brush calligraphy kanji title, thin double-line command window frame, ukiyo-e ink illustration, restrained and formal",
+    "audio": "琴與尺八、太鼓。指令音用短促木聲，確認用低音，取消用高音。",
+    "ui": "指令視窗是這套的主角。選項要有明確的游標與反白，資訊分層靠視窗嵌套而不是顏色。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "方角、1px 邊框；雙線視窗框用 9-slice。Yuji 系列字型只涵蓋日文，繁體要確認缺字並準備 Noto Serif TC 備援。",
+    "materials": "金色低粗糙度高金屬度；墨面全霧面。",
+    "postprocess": "Bloom 只給金色且強度低；vignette 中等；不要加色差。"
+  },
+  "pptx": {
+    "titleFont": "Yuji Syuku（題字）／Noto Serif TC Black（漢字標題）",
+    "bodyFont": "Noto Sans TC",
+    "bg": "#0a0807",
+    "ink": "#f0e7d2",
+    "accent": "#e6b85c",
+    "accent2": "#c47a4a",
+    "layoutNotes": "1920×1080。上下各一條等寬字帶（頁眉 40px、頁尾 40px，左右內縮 60px）。標題用明體 800、行高 0.95，上方配金色等寬 eyebrow。清單頁做成指令視窗樣式。列印吃墨，投影用為主。"
+  },
+  "useFor": [
+    "日式古典 RPG UI",
+    "劇本與世界觀設定集",
+    "和風題材投影片",
+    "遊戲企劃書",
+    "武俠或時代劇"
+  ],
+  "avoid": [
+    "現代商務簡報",
+    "兒童向明亮內容",
+    "西式科幻"
+  ]
+}

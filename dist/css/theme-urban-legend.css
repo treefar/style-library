@@ -1,0 +1,206 @@
+/* ============================================================
+   怪異事件簿（Urban Legend Dossier）— 深黑配血紅與螢光綠，雜訊與掃描線可調。三套主題：現場、檔案、賽博。
+   來源：Claude Design 專案「都市傳說解體中心遊戲風格模版」｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/urban-legend.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #08080a;
+  --ds-bg2: #0e0d10;
+  --ds-surface: #15131a;
+  --ds-surface2: #1c1a22;
+  --ds-ink: #ece7d8;
+  --ds-ink2: #b9b2a3;
+  --ds-muted: #6e685c;
+  --ds-line: #2a2630;
+  --ds-accent: #c8202a;
+  --ds-accent2: #2dff8a;
+  --ds-ok: #2dff8a;
+  --ds-warn: #f5b13a;
+  --ds-danger: #c8202a;
+  --ds-info: #d8cfb9;
+  --ds-on-accent: #ece7d8;
+  --ds-bg3: #1c1a22;
+  --ds-line2: #3a3340;
+  --ds-ink3: #443f37;
+  --ds-blood-deep: #7a121a;
+  --ds-blood-glow: #ff3a44;
+  --ds-neon-deep: #14b35d;
+  --ds-amber: #f5b13a;
+  --ds-paper: #d8cfb9;
+  --ds-dossier-bg: #1a1611;
+  --ds-dossier-ink: #ebdfc4;
+  --ds-dossier-blood: #b8351e;
+  --ds-dossier-neon: #6b8a3a;
+  --ds-dossier-amber: #d99a2b;
+  --ds-dossier-paper: #e8dcb8;
+  --ds-blood: #b8351e;
+  --ds-neon: #6b8a3a;
+  --ds-amber: #d99a2b;
+  --ds-paper: #e8dcb8;
+
+  --ds-font-sans: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --ds-font-display: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', serif;
+  --ds-font-mono: 'JetBrains Mono', 'Courier New', ui-monospace, monospace;
+  --ds-size-base: 18px;
+  --ds-leading: 1.7;
+  --ds-size-h1: 72px;
+  --ds-size-h2: 44px;
+  --ds-size-h3: 26px;
+  --ds-size-body: 18px;
+  --ds-size-small: 15px;
+  --ds-size-micro: 12px;
+  --ds-track-display: 0.04em;
+  --ds-track-eyebrow: 0.2em;
+  --ds-track-body: 0.01em;
+  --ds-weight-display: 700;
+  --ds-weight-heading: 700;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 700;
+  --ds-radius-sm: 0;
+  --ds-radius-md: 2px;
+  --ds-radius-lg: 4px;
+  --ds-radius-pill: 999px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: none;
+  --ds-shadow-md: 0 0 12px rgba(200,32,42,.25);
+  --ds-shadow-lg: 0 0 30px rgba(45,255,138,.2);
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 14px;
+  --ds-space-4: 20px;
+  --ds-space-5: 32px;
+  --ds-space-6: 48px;
+  --ds-space-7: 64px;
+  --ds-space-8: 96px;
+  --ds-maxw: 1280px;
+  --ds-dur-fast: 80ms;
+  --ds-dur-base: 220ms;
+  --ds-dur-slow: 600ms;
+  --ds-ease-standard: steps(3, end);
+  --ds-ease-enter: ease-out;
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #08080a;
+  --ds-bg2: #0e0d10;
+  --ds-surface: #15131a;
+  --ds-surface2: #1c1a22;
+  --ds-ink: #ece7d8;
+  --ds-ink2: #b9b2a3;
+  --ds-muted: #6e685c;
+  --ds-line: #2a2630;
+  --ds-accent: #c8202a;
+  --ds-accent2: #2dff8a;
+  --ds-ok: #2dff8a;
+  --ds-warn: #f5b13a;
+  --ds-danger: #c8202a;
+  --ds-info: #d8cfb9;
+  --ds-on-accent: #ece7d8;
+  --ds-blood: #c8202a;
+  --ds-neon: #2dff8a;
+  --ds-amber: #f5b13a;
+  --ds-paper: #d8cfb9;
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #08080a;
+  --ds-bg2: #0e0d10;
+  --ds-surface: #15131a;
+  --ds-surface2: #1c1a22;
+  --ds-ink: #ece7d8;
+  --ds-ink2: #b9b2a3;
+  --ds-muted: #6e685c;
+  --ds-line: #2a2630;
+  --ds-accent: #c8202a;
+  --ds-accent2: #2dff8a;
+  --ds-ok: #2dff8a;
+  --ds-warn: #f5b13a;
+  --ds-danger: #c8202a;
+  --ds-info: #d8cfb9;
+  --ds-on-accent: #ece7d8;
+  --ds-blood: #c8202a;
+  --ds-neon: #2dff8a;
+  --ds-amber: #f5b13a;
+  --ds-paper: #d8cfb9;
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: #08080a;
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 怪異事件簿 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-scanline { position: relative; }
+:root .ds-scanline::after { content:""; position:absolute; inset:0; pointer-events:none; opacity:.5;
+  background: repeating-linear-gradient(0deg, rgba(0,0,0,.25) 0 1px, transparent 1px 3px); }
+:root .ds-redacted { background: currentColor; color: transparent; cursor: help; }
+:root .ds-redacted:hover { background: transparent; color: inherit; }
+:root .ds-tape { background: repeating-linear-gradient(45deg, var(--ds-warn) 0 18px, #000 18px 36px); color: #000; }
+:root .ds-eyebrow { font-family: var(--ds-font-mono); }
+:root .ds-card { box-shadow: none; }
+:root .ds-card--alert { box-shadow: 0 0 12px rgba(200,32,42,.25); border-color: var(--ds-accent); }
+:root .ds-btn--system { color: var(--ds-accent2); border-color: var(--ds-accent2); }
+@keyframes ds-glitch { 0%,92%,100% { transform:none; filter:none } 94% { transform: translateX(-3px); filter: hue-rotate(20deg) } 96% { transform: translateX(4px) } 98% { transform: translateX(-2px) } }
+
+@keyframes ds-glitch { 0%,92%,100% { transform: none; filter: none } 94% { transform: translateX(-3px); filter: hue-rotate(20deg) } 96% { transform: translateX(4px) } 98% { transform: translateX(-2px) } }
+@keyframes ds-scanline { from { background-position: 0 0 } to { background-position: 0 100% } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

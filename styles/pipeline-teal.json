@@ -1,0 +1,210 @@
+{
+  "id": "pipeline-teal",
+  "category": "doc",
+  "name": "管線青",
+  "nameEn": "Pipeline Teal",
+  "emoji": "🛠️",
+  "tagline": "青綠主色配四色語意軌道。專門畫流程：本地／雲端／把關／分家一眼分得出來。",
+  "source": {
+    "from": "AI 影片一條龍製作管線圖",
+    "path": "Artifact 89880c6c",
+    "extracted": "2026-08-10"
+  },
+  "useFor": [
+    "流程圖與管線圖",
+    "技術選型對照",
+    "多路線比較",
+    "開發文件",
+    "決策樹與檢查清單"
+  ],
+  "avoid": [
+    "情感訴求的主視覺",
+    "只有單一線性內容的短頁"
+  ],
+  "supportsDark": true,
+  "color": {
+    "light": {
+      "bg": "#e9edf3",
+      "bg2": "#f2f5fa",
+      "surface": "#ffffff",
+      "surface2": "#f2f5fa",
+      "ink": "#141c27",
+      "ink2": "#576576",
+      "muted": "#576576",
+      "line": "#d5dde7",
+      "lineStrong": "#8494a6",
+      "accent": "#0a7d9e",
+      "accent2": "#0a8f7e",
+      "ok": "#0a8f7e",
+      "warn": "#b06a00",
+      "danger": "#cf1e63",
+      "info": "#6b46d6",
+      "onAccent": "#ffffff"
+    },
+    "dark": {
+      "bg": "#080b11",
+      "bg2": "#19212f",
+      "surface": "#121826",
+      "surface2": "#19212f",
+      "ink": "#e6edf6",
+      "ink2": "#93a2b8",
+      "muted": "#5f6f85",
+      "line": "#26324a",
+      "lineStrong": "#5f6f85",
+      "accent": "#46c6e6",
+      "accent2": "#37e0c8",
+      "ok": "#37e0c8",
+      "warn": "#f6b93f",
+      "danger": "#ff5c93",
+      "info": "#a78bfa",
+      "onAccent": "#080b11"
+    }
+  },
+  "extraColors": {
+    "localSoft": "#dcf3ef",
+    "cloudSoft": "#f8ead0",
+    "gateSoft": "#fbdfe9",
+    "divergeSoft": "#e8e1fb",
+    "localSoftDark": "rgba(55,224,200,.13)",
+    "cloudSoftDark": "rgba(246,185,63,.13)",
+    "gateSoftDark": "rgba(255,92,147,.14)",
+    "divergeSoftDark": "rgba(167,139,250,.15)",
+    "grid": "rgba(10,125,158,.06)",
+    "gridDark": "rgba(70,198,230,.06)"
+  },
+  "semantics": {
+    "local": {
+      "meaning": "本地執行、免費、可離線",
+      "light": "#0a8f7e",
+      "dark": "#37e0c8"
+    },
+    "cloud": {
+      "meaning": "雲端付費、成品品質",
+      "light": "#b06a00",
+      "dark": "#f6b93f"
+    },
+    "gate": {
+      "meaning": "人工把關閘門，過不了就別往下",
+      "light": "#cf1e63",
+      "dark": "#ff5c93"
+    },
+    "diverge": {
+      "meaning": "此處分家，各路線走法不同",
+      "light": "#6b46d6",
+      "dark": "#a78bfa"
+    },
+    "note": "這四色是這套風格的核心資產。換題材時可以重新定義四個語意，但不要超過四個，也不要只用顏色而不寫圖例。"
+  },
+  "type": {
+    "sans": "'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "display": "'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif",
+    "mono": "ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace",
+    "webfont": "https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800&display=swap",
+    "baseSize": "16px",
+    "leading": "1.6",
+    "scale": {
+      "h1": "clamp(1.55rem, 4.2vw, 2.35rem)",
+      "h2": "1.35rem",
+      "h3": "1.06rem",
+      "body": "0.9rem",
+      "small": "0.82rem",
+      "micro": "0.68rem"
+    },
+    "tracking": {
+      "display": "-0.01em",
+      "eyebrow": "0.22em",
+      "body": "0.01em"
+    },
+    "weight": {
+      "display": "800",
+      "heading": "800",
+      "body": "400",
+      "strong": "700"
+    },
+    "note": "字重跳很開：標題 800、標籤 700、內文 400，中間不用 500/600。單位用 rem，整套可以靠改根字級一次縮放。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "7px",
+      "md": "14px",
+      "lg": "16px",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "var(--ds-line)"
+    },
+    "shadow": {
+      "sm": "0 1px 2px rgba(20,30,45,.06)",
+      "md": "0 1px 2px rgba(20,30,45,.06), 0 8px 24px rgba(20,30,45,.07)",
+      "lg": "0 4px 10px rgba(20,30,45,.08), 0 18px 44px rgba(20,30,45,.10)"
+    },
+    "space": [
+      "4px",
+      "6px",
+      "10px",
+      "14px",
+      "18px",
+      "26px",
+      "34px",
+      "60px"
+    ],
+    "maxWidth": "1120px",
+    "note": "卡片 14px、大面板 16px、小標籤 7px。深色模式的陰影要換成 rgba(0,0,0,.3) 那組，不然會看不見。"
+  },
+  "surface": {
+    "pageBackground": "var(--ds-bg)",
+    "signature": "頁首疊 40px 網格並用 mask 讓它由上而下淡出；主流程左側一條垂直漸層線（accent → line → gate），把 12 個階段串起來。"
+  },
+  "components": {
+    "button": "surface 底、1px line、圓角 9px、字重 600、0.82rem；hover 邊框轉 lineStrong。",
+    "card": "surface 底、1px line、圓角 14px、內距 14px 16px、md 陰影；分家階段左緣加 3px diverge 粗邊。",
+    "heading": "區段標題上方一行 sec-title：0.74rem、字距 .2em、大寫、accent 色、字重 800。",
+    "chip": "surface 底、1px line、圓角 999px、0.78rem，前面掛一個 8px 語意色圓點。",
+    "table": "改用 row 佈局：左名稱字重 700、右值靠右，跨欄放一行 0.8rem muted 說明。",
+    "callout": "虛線邊框（1px dashed line）＋ surface 底 ＋ 圓角 14px，用來放註腳與查證日期。",
+    "tabs": "surface2 底的容器內放 4px 內距，選中的分頁換成 surface 底 ＋ 陰影，並讓左側小圓點換成該路線的代表色。",
+    "stage": "階段列：左邊 40px 圓形序號（2px 邊框、tabular-nums），右邊卡片；序號背後串一條垂直線。",
+    "rail": "軌道列：左側 64px 語意標籤（0.68rem 大寫字重 800、圓角 7px、語意 soft 底色），右側說明文字。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "150ms",
+      "base": "180ms",
+      "slow": "300ms"
+    },
+    "easing": {
+      "standard": "ease",
+      "enter": "ease-out",
+      "exit": "ease-in"
+    },
+    "signature": "展開細節：把關與踩雷區塊用 hidden 切換，箭頭 › 旋轉 90 度（200ms），內容不做高度動畫以免抖動。",
+    "keyframes": "@keyframes ds-arrow { to { transform: rotate(90deg) } }",
+    "hover": "卡片 border-color 轉 lineStrong 180ms；連結標籤 translateY(-1px)。",
+    "reducedMotion": "全域 * { transition: none !important }，這套原本就有寫。"
+  },
+  "assets": {
+    "illustration": "不用插圖，用軌道圖與階段卡。真的需要圖時畫等寬字的 ASCII 流程。",
+    "icon": "語意色圓點（8px）為主；符號用 ★ ◇ ↗ 這類字元。",
+    "texture": "40px 網格，只出現在頁首並向下淡出，不鋪滿全頁。",
+    "imagePrompt": "technical pipeline diagram, teal and amber semantic rails, numbered circular stage nodes connected by a vertical gradient line, clean cards with 1px borders, light blue-grey background, subtle grid header, information design",
+    "audio": "無。這是閱讀型文件。",
+    "ui": "每個階段都要有『把關重點』與『踩雷』兩段，缺一不可；每個外部工具都給可點的官方連結並標註查證日期。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "適合做 Editor 的流程精靈：圓角 14px、語意四色用四個 USS class；序號圓圈用 border-radius 50%。",
+    "materials": "不適用（文件型風格）。",
+    "postprocess": "無。"
+  },
+  "pptx": {
+    "titleFont": "Noto Sans TC ExtraBold",
+    "bodyFont": "Noto Sans TC",
+    "bg": "#e9edf3",
+    "ink": "#141c27",
+    "accent": "#0a7d9e",
+    "accent2": "#0a8f7e",
+    "layoutNotes": "適合流程與選型簡報：一頁一階段，左側大圓序號，右側雙軌對照（兩色標籤）。圖例頁必放，四個語意色都要寫出定義。"
+  }
+}

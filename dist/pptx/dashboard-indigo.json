@@ -1,0 +1,30 @@
+{
+  "styleId": "dashboard-indigo",
+  "styleName": "靛藍儀表板",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Microsoft JhengHei Bold",
+    "body": "Microsoft JhengHei",
+    "mono": "ui-monospace, 'Cascadia Code', Consolas, 'Courier New', monospace"
+  },
+  "colors": {
+    "background": "#F5F6FB",
+    "ink": "#151924",
+    "accent": "#5647E6",
+    "accent2": "#4636D6",
+    "muted": "#7B8398",
+    "line": "#E2E5F0",
+    "surface": "#FFFFFF"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "適合規劃書型簡報：每章一頁 §編號＋標題＋一句導言；里程碑用橫向六節點軌道；狀態頁用紅黃綠三卡並排。卡片一律 14px 圓角配柔和雙層陰影。",
+  "motionNote": "封面上浮：opacity 0 → 1 同時 translateY(10px) → 0，600ms ease，只用在頁面第一屏。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

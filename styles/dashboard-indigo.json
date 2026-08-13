@@ -1,0 +1,184 @@
+{
+  "id": "dashboard-indigo",
+  "category": "doc",
+  "name": "靛藍儀表板",
+  "nameEn": "Dashboard Indigo",
+  "emoji": "🚦",
+  "tagline": "淺藍灰底、靛紫主色、柔和陰影與 14px 圓角。紅黃綠燈是核心語彙。",
+  "source": {
+    "from": "遊戲專題進度控管系統規劃書",
+    "path": "Artifact e4d40ea4",
+    "extracted": "2026-08-10"
+  },
+  "useFor": [
+    "系統規劃書",
+    "產品提案",
+    "進度追蹤與管理介面",
+    "教學平台前台",
+    "路線圖與里程碑頁"
+  ],
+  "avoid": [
+    "需要強烈個性的主視覺",
+    "遊戲內 UI"
+  ],
+  "supportsDark": true,
+  "color": {
+    "light": {
+      "bg": "#F5F6FB",
+      "bg2": "#EEF0F8",
+      "surface": "#FFFFFF",
+      "surface2": "#EEF0F8",
+      "ink": "#151924",
+      "ink2": "#474F63",
+      "muted": "#7B8398",
+      "line": "#E2E5F0",
+      "lineStrong": "#CFD4E4",
+      "accent": "#5647E6",
+      "accent2": "#4636D6",
+      "ok": "#1E9D56",
+      "warn": "#C9820F",
+      "danger": "#D6382F",
+      "info": "#4636D6",
+      "onAccent": "#FFFFFF"
+    },
+    "dark": {
+      "bg": "#0C1017",
+      "bg2": "#1B2231",
+      "surface": "#141A26",
+      "surface2": "#1B2231",
+      "ink": "#E9ECF5",
+      "ink2": "#A9B1C4",
+      "muted": "#6E7890",
+      "line": "#262F3F",
+      "lineStrong": "#34404F",
+      "accent": "#8E82FF",
+      "accent2": "#A79CFF",
+      "ok": "#3ED07F",
+      "warn": "#E6AA4A",
+      "danger": "#F06A61",
+      "info": "#A79CFF",
+      "onAccent": "#0C1017"
+    }
+  },
+  "extraColors": {
+    "accentSoft": "#ECEAFD",
+    "okSoft": "#E2F4E9",
+    "warnSoft": "#FAF0DC",
+    "critSoft": "#FBE6E4",
+    "accentSoftDark": "#1E1E38",
+    "okSoftDark": "#12271C",
+    "warnSoftDark": "#2A2312",
+    "critSoftDark": "#2C1614"
+  },
+  "type": {
+    "sans": "'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', 'Segoe UI', system-ui, sans-serif",
+    "display": "'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', 'Segoe UI', sans-serif",
+    "mono": "ui-monospace, 'Cascadia Code', Consolas, 'Courier New', monospace",
+    "webfont": null,
+    "baseSize": "16px",
+    "leading": "1.78",
+    "scale": {
+      "h1": "clamp(30px, 5.5vw, 44px)",
+      "h2": "clamp(21px, 3.4vw, 27px)",
+      "h3": "17px",
+      "body": "16px",
+      "small": "14.5px",
+      "micro": "11px"
+    },
+    "tracking": {
+      "display": "-0.5px",
+      "eyebrow": "0.18em",
+      "body": "0.1px"
+    },
+    "weight": {
+      "display": "700",
+      "heading": "700",
+      "body": "400",
+      "strong": "650"
+    },
+    "note": "行高 1.78 很鬆，是這套好讀的關鍵，不要壓回 1.5。eyebrow 用等寬字 12px 大寫 accent2 色。段落文字用 ink2 而不是 ink，只有粗體才回到 ink。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "6px",
+      "md": "12px",
+      "lg": "14px",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "var(--ds-line)"
+    },
+    "shadow": {
+      "sm": "0 1px 2px rgba(20,25,45,.04)",
+      "md": "0 1px 2px rgba(20,25,45,.04), 0 8px 24px rgba(20,25,45,.05)",
+      "lg": "0 4px 8px rgba(20,25,45,.06), 0 16px 40px rgba(20,25,45,.08)"
+    },
+    "space": [
+      "4px",
+      "8px",
+      "12px",
+      "16px",
+      "22px",
+      "30px",
+      "46px",
+      "72px"
+    ],
+    "maxWidth": "900px",
+    "note": "陰影是雙層的（近距離 1px ＋ 遠距離 24px），單層會變廉價。深色模式要換成 rgba(0,0,0,.3) 那組。"
+  },
+  "surface": {
+    "pageBackground": "var(--ds-bg)",
+    "signature": "紅黃綠三顆 LED 圓點，每顆外圈套一圈 4-5px 的同色淡光（box-shadow: 0 0 0 4px var(--soft)）。"
+  },
+  "components": {
+    "button": "圓角 12px、accent 填色、白字、md 陰影；次要動作用 surface 底加 1px line。",
+    "card": "surface 底、1px line、圓角 14px、內距 20px、md 陰影。",
+    "heading": "章節用 §01 編號：等寬字 13px、accent2 色，與標題基線對齊放在左側。",
+    "chip": "surface 底、1px line、圓角 999px、7px 14px 內距、md 陰影；內含一個等寬小標籤（k）與粗體值。",
+    "table": "外層 1px 邊框、圓角 14px、md 陰影；thead 等寬 11px 大寫、底 surface2。",
+    "callout": "surface 底、1px line、左邊 3px accent 粗邊、圓角 10px、md 陰影。",
+    "milestone": "橫向 roadmap：46px 圓形節點（2px accent 外框、等寬字序號），節點串在一條 2px 漸層線上（lineStrong → accent → lineStrong）。",
+    "signal": "紅黃綠燈卡：14px 圓點 ＋ 外圈 5px 淡光 ＋ 標題 ＋ 一句判定說明。判燈規則必須寫出來。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "150ms",
+      "base": "250ms",
+      "slow": "600ms"
+    },
+    "easing": {
+      "standard": "ease",
+      "enter": "ease",
+      "exit": "ease-in"
+    },
+    "signature": "封面上浮：opacity 0 → 1 同時 translateY(10px) → 0，600ms ease，只用在頁面第一屏。",
+    "keyframes": "@keyframes ds-rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }",
+    "hover": "卡片陰影從 md 升到 lg，150ms；不做位移。",
+    "reducedMotion": "封面動畫直接關閉（animation: none）。"
+  },
+  "assets": {
+    "illustration": "不用插圖，用結構圖：資料表卡片、里程碑軌道、燈號矩陣。",
+    "icon": "1.5px 線稿或實心小圓點；核取用 ▢ 這種字元也可以。",
+    "texture": "無紋理，靠陰影做層次。",
+    "imagePrompt": "clean SaaS dashboard illustration, light blue-grey background, indigo accent, soft double-layer shadows, 14px rounded cards, traffic light status dots, generous line height, professional and calm",
+    "audio": "通知音短促清脆；警示（紅燈）用兩短音，不要長鳴。",
+    "ui": "任何自動判定都要能被使用者調整，並在畫面上寫出判定規則；紅燈一定要附可執行的下一步。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "圓角 14px、雙層陰影在 UI Toolkit 要用兩層 VisualElement 疊，或直接用 9-slice 陰影貼圖。",
+    "materials": "UI 為主；若有 3D，用霧面淺色材質配靛紫強調色。",
+    "postprocess": "不加後製，保持乾淨。"
+  },
+  "pptx": {
+    "titleFont": "Microsoft JhengHei Bold",
+    "bodyFont": "Microsoft JhengHei",
+    "bg": "#F5F6FB",
+    "ink": "#151924",
+    "accent": "#5647E6",
+    "accent2": "#4636D6",
+    "layoutNotes": "適合規劃書型簡報：每章一頁 §編號＋標題＋一句導言；里程碑用橫向六節點軌道；狀態頁用紅黃綠三卡並排。卡片一律 14px 圓角配柔和雙層陰影。"
+  }
+}

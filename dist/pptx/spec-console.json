@@ -1,0 +1,30 @@
+{
+  "styleId": "spec-console",
+  "styleName": "規格控制台",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Segoe UI Semibold",
+    "body": "Microsoft JhengHei",
+    "mono": "ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', monospace"
+  },
+  "colors": {
+    "background": "#F6F6F8",
+    "ink": "#1A1A22",
+    "accent": "#4B3FC4",
+    "accent2": "#8A6416",
+    "muted": "#75758A",
+    "line": "#DCDCE4",
+    "surface": "#FFFFFF"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "不適合當主視覺，適合當『規格頁』與『對照表頁』：滿版表格、每列左緣一條語意色細邊、狀態標籤同時用形狀與顏色。字級可小到 14pt，因為這種頁是給人湊近看的。",
+  "motionNote": "幾乎不動。只有 border-color 與 background 在 120ms 內變化，沒有位移、沒有縮放。工具介面的可信度來自穩定。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

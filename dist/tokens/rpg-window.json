@@ -1,0 +1,187 @@
+{
+  "id": "rpg-window",
+  "category": "doc",
+  "name": "RPG 訊息視窗",
+  "nameEn": "RPG Window",
+  "tagline": "金褐描邊的深色訊息框，等寬字標題與閃爍游標。工具文件也能有角色。",
+  "source": {
+    "from": "RPG Maker Hub 使用手冊",
+    "path": "Artifact 280defbc",
+    "extracted": "2026-08-10"
+  },
+  "supportsDark": true,
+  "darkNote": "",
+  "defaultMode": "light",
+  "color": {
+    "light": {
+      "bg": "#f1f2f6",
+      "bg2": "#e8eaf1",
+      "surface": "#ffffff",
+      "surface2": "#f7f8fb",
+      "ink": "#1b1e2b",
+      "ink2": "#565c70",
+      "muted": "#8b90a3",
+      "line": "#e2e4ec",
+      "lineStrong": "#cfd2df",
+      "accent": "#9c6a12",
+      "accent2": "#c79438",
+      "ok": "#2c8a58",
+      "warn": "#9a6f18",
+      "danger": "#b0472f",
+      "info": "#c79438",
+      "onAccent": "#ffffff"
+    },
+    "dark": {
+      "bg": "#0f1118",
+      "bg2": "#0a0c11",
+      "surface": "#171a24",
+      "surface2": "#1c1f2b",
+      "ink": "#e8e9f1",
+      "ink2": "#a3a8bb",
+      "muted": "#767c91",
+      "line": "#262a37",
+      "lineStrong": "#333848",
+      "accent": "#e0a94a",
+      "accent2": "#b6853a",
+      "ok": "#5fc98e",
+      "warn": "#e0b25a",
+      "danger": "#e28a70",
+      "info": "#e0a94a",
+      "onAccent": "#0f1118"
+    }
+  },
+  "extraColors": {
+    "panel": "#1c2030",
+    "panelInk": "#f0ead8",
+    "panelLine": "#c79438",
+    "panelTag": "#e7d7b0",
+    "okBg": "#e4f1ea",
+    "okLine": "#b6dcc5",
+    "warnBg": "#f6ecd6",
+    "warnLine": "#e2c88a",
+    "blockedBg": "#f6e5df",
+    "blockedLine": "#e6bfb2"
+  },
+  "semantics": null,
+  "type": {
+    "sans": "system-ui, -apple-system, 'Segoe UI', 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', Roboto, sans-serif",
+    "display": "ui-monospace, 'Cascadia Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace",
+    "mono": "ui-monospace, 'Cascadia Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Noto Sans Mono', monospace",
+    "webfont": null,
+    "baseSize": "17px",
+    "leading": "1.7",
+    "scale": {
+      "h1": "clamp(30px, 6vw, 50px)",
+      "h2": "clamp(20px, 3.2vw, 26px)",
+      "h3": "16.5px",
+      "body": "17px",
+      "small": "14.5px",
+      "micro": "11.5px"
+    },
+    "tracking": {
+      "display": "0.02em",
+      "eyebrow": "0.16em",
+      "body": "0"
+    },
+    "weight": {
+      "display": "700",
+      "heading": "700",
+      "body": "400",
+      "strong": "650"
+    },
+    "note": "標題字（wordmark）用等寬字，這是最關鍵的一條。章節 kicker、表頭、狀態標籤全部等寬大寫；只有內文用系統黑體。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "5px",
+      "md": "10px",
+      "lg": "14px",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "var(--ds-line)"
+    },
+    "shadow": {
+      "sm": "0 1px 0 rgba(255,255,255,.05) inset",
+      "md": "0 18px 40px -24px rgba(0,0,0,.5)",
+      "lg": "0 24px 60px -30px rgba(0,0,0,.6)"
+    },
+    "space": [
+      "4px",
+      "8px",
+      "14px",
+      "18px",
+      "26px",
+      "40px",
+      "60px",
+      "80px"
+    ],
+    "maxWidth": "1080px",
+    "note": "訊息視窗是唯一的 14px 大圓角元件，其餘一律 10px。雙層邊框（外框 1.5px 金褐、內縮 6px 再一圈 1px 半透明金）是這套的簽名。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "150ms",
+      "base": "250ms",
+      "slow": "400ms"
+    },
+    "easing": {
+      "standard": "ease",
+      "enter": "ease-out",
+      "exit": "ease-in"
+    },
+    "signature": "打字機游標：標語尾端一個 ▶ 符號用 steps(1) 每 1.1 秒閃一次，模擬 RPG 對話框等待輸入。",
+    "keyframes": "@keyframes ds-blink { 50% { opacity: 0 } }",
+    "hover": "連結與導覽項目：文字轉 accent，左邊 2px 直線邊框同步轉 accent2，150ms。",
+    "reducedMotion": "游標停在常亮狀態，不閃爍。"
+  },
+  "surface": {
+    "pageBackground": "var(--ds-bg)",
+    "signature": "頁首固定放一個深色訊息視窗：linear-gradient(180deg, rgba(255,255,255,.04), rgba(0,0,0,.10)) 疊在 #1c2030 上，1.5px 金褐外框、內縮 6px 再一圈 rgba(199,148,56,.38) 內框、圓角 14px。"
+  },
+  "components": {
+    "button": "surface 底、1px line 邊框、圓角 10px；主要動作填 accent 底、白字。",
+    "card": "surface 底、1px line、圓角 10px；標題列用等寬字 12px 大寫 accent 色。",
+    "heading": "h2 上方放一行 kicker：等寬字 11.5px、大寫、字距 .16em、accent 色。",
+    "chip": "等寬字 12px、字重 600、圓角 999px、三種語意各自帶 bg 與 line（ok/warn/blocked）。",
+    "table": "外框 1px 圓角 10px；thead 等寬字 11.5px 大寫、底 surface2；hover 整列換底色。",
+    "callout": "surface2 底、1px 邊框、左邊 3px accent2 粗邊、圓角 10px；左側掛一個等寬字圖記（i、⛔、◷）。",
+    "steps": "有序清單改成流程：左側 30px 圓形序號（等寬字、1.5px accent2 外框、surface 底），序號串在一條 1.5px 垂直線上，最後一項的線設成 transparent。"
+  },
+  "assets": {
+    "illustration": "像素或低多邊形皆可，重點是金褐與深藍紫的配色紀律；插圖一律放進訊息框內。",
+    "icon": "等寬字元或全形符號當圖示（▶ ⛔ ◷ ◑ ⛃），比向量圖更貼合這個風格。",
+    "texture": "面板上疊一層 4% 白到 10% 黑的垂直漸層，做出塑膠面板的反光。",
+    "imagePrompt": "retro JRPG UI panel, deep indigo navy panel with warm brass gold border, double-line frame, parchment cream text, subtle inner glow, 16-bit era menu aesthetic, crisp and clean",
+    "audio": "文字逐字顯示的細碎音、確認的低音『咚』、取消的高音。BGM 走小編制管弦或 chiptune。",
+    "ui": "狀態一律用三色標籤（✅ 可用／⚠️ 需注意／⛔ 受阻）並附一句原因，不留下無說明的紅燈。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "訊息框用 9-slice 貼圖做雙層金框最省事；圓角 10px、等寬字需匯入 Cascadia Mono SDF。",
+    "materials": "面板用半透明深色 ＋ 邊緣自發光金屬色。",
+    "postprocess": "輕微 Bloom 讓金色邊框發亮，強度 0.3 以下。"
+  },
+  "pptx": {
+    "titleFont": "Cascadia Mono（英文標題）／Microsoft JhengHei（中文）",
+    "bodyFont": "Microsoft JhengHei",
+    "bg": "#f1f2f6",
+    "ink": "#1b1e2b",
+    "accent": "#9c6a12",
+    "accent2": "#c79438",
+    "layoutNotes": "封面整頁放一個深藍紫訊息視窗（#1c2030），金框雙線，標題等寬字反白。內頁淺底：每頁上方一行等寬大寫 kicker（金褐），流程頁用左側圓形序號串直線。"
+  },
+  "useFor": [
+    "工具與套件使用手冊",
+    "遊戲內說明與 Wiki",
+    "開發日誌",
+    "遊戲企劃書",
+    "教學文件"
+  ],
+  "avoid": [
+    "正式學術論文",
+    "行政公文"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "styleId": "rpg-window",
+  "styleName": "RPG 訊息視窗",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Cascadia Mono（英文標題）／Microsoft JhengHei（中文）",
+    "body": "Microsoft JhengHei",
+    "mono": "ui-monospace, 'Cascadia Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Noto Sans Mono', monospace"
+  },
+  "colors": {
+    "background": "#f1f2f6",
+    "ink": "#1b1e2b",
+    "accent": "#9c6a12",
+    "accent2": "#c79438",
+    "muted": "#8b90a3",
+    "line": "#e2e4ec",
+    "surface": "#ffffff"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "封面整頁放一個深藍紫訊息視窗（#1c2030），金框雙線，標題等寬字反白。內頁淺底：每頁上方一行等寬大寫 kicker（金褐），流程頁用左側圓形序號串直線。",
+  "motionNote": "打字機游標：標語尾端一個 ▶ 符號用 steps(1) 每 1.1 秒閃一次，模擬 RPG 對話框等待輸入。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

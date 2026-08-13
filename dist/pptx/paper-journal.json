@@ -1,0 +1,30 @@
+{
+  "styleId": "paper-journal",
+  "styleName": "紙上期刊",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Noto Serif TC",
+    "body": "Noto Sans TC",
+    "mono": "'Cascadia Code', Consolas, 'JetBrains Mono', monospace"
+  },
+  "colors": {
+    "background": "#F5F4EC",
+    "ink": "#232B21",
+    "accent": "#2F6B4F",
+    "accent2": "#BC4F2C",
+    "muted": "#67705E",
+    "line": "rgba(35,43,33,.16)",
+    "surface": "#FDFCF6"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "1280x720。內縮 24px 雙線書口；每頁頂端一行 eyebrow（磚紅、字距 .3em），標題明體 42px，內文黑體 21px。頁尾左右各一行 13px 灰字：左邊課程名、右邊頁碼。章節頁用 148px 的斜體數字。",
+  "motionNote": "翻頁感：內容從 opacity 0、translateY(8px) 進場，不要縮放、不要彈跳。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

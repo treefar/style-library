@@ -1,0 +1,30 @@
+{
+  "styleId": "sumi-getsufuu",
+  "styleName": "和紙墨繪",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Yuji Syuku（日式漢字）／Noto Serif TC（繁體備援）",
+    "body": "Shippori Mincho B1 或 Noto Serif TC",
+    "mono": "'Shippori Mincho B1', serif"
+  },
+  "colors": {
+    "background": "#14100c",
+    "ink": "#e7d9b8",
+    "accent": "#c8341d",
+    "accent2": "#c9a04a",
+    "muted": "#5e4a32",
+    "line": "#9a8868",
+    "surface": "#f0e8d3"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "墨夜底為主，章節頁可切血月底。標題用書法體配朱印，eyebrow 用金色 24px 字距。內文生成色 20pt、行高 1.75。和紙紋理要做進母版背景，不能只用純色。",
+  "motionNote": "金光橫掃（shimmer-pan）：金色元件上有一道極淡的高光每 3 秒橫掃一次。搭配 float-up（靈魂或花瓣緩慢上升）與 pulse-gold（金色呼吸）。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

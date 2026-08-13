@@ -1,0 +1,179 @@
+{
+  "id": "midnight-lab",
+  "category": "doc",
+  "name": "深夜實驗室",
+  "nameEn": "Midnight Lab",
+  "tagline": "深藍底、薄荷綠螢光、等寬字與座標網格。技術感但不冰冷。",
+  "source": {
+    "from": "AI 與互動媒體特論投影片 版型 A",
+    "path": "Artifact 428a9020（版型樣本）內 data-deck=\"a\"",
+    "extracted": "2026-08-10"
+  },
+  "supportsDark": true,
+  "darkNote": "本身就是深色風格。淺色模式是反向推導出來的相容版，優先用深色。",
+  "defaultMode": "dark",
+  "color": {
+    "dark": {
+      "bg": "#0B1120",
+      "bg2": "#101A30",
+      "surface": "#152039",
+      "surface2": "#1B2846",
+      "ink": "#E9F0FB",
+      "ink2": "#C3D2E8",
+      "muted": "#96A8C6",
+      "line": "rgba(150,175,210,.17)",
+      "accent": "#5BE3CB",
+      "accent2": "#F6BE4F",
+      "ok": "#5BE3CB",
+      "warn": "#F6BE4F",
+      "danger": "#FF7A6B",
+      "info": "#7DE9D6",
+      "onAccent": "#0B1120"
+    },
+    "light": {
+      "bg": "#EEF3FA",
+      "bg2": "#E3EBF5",
+      "surface": "#FFFFFF",
+      "surface2": "#F1F5FB",
+      "ink": "#0B1120",
+      "ink2": "#26354E",
+      "muted": "#5A6C88",
+      "line": "rgba(11,17,32,.14)",
+      "accent": "#0E8F7C",
+      "accent2": "#A8760A",
+      "ok": "#0E8F7C",
+      "warn": "#A8760A",
+      "danger": "#C24634",
+      "info": "#0E7C8F",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  "extraColors": {
+    "accentRgb": "91,227,203",
+    "glow": "rgba(91,227,203,.10)",
+    "glowWarm": "rgba(246,190,79,.06)",
+    "gridLine": "rgba(150,175,210,.05)"
+  },
+  "semantics": null,
+  "type": {
+    "sans": "'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', 'Segoe UI', sans-serif",
+    "display": "'Noto Sans TC', 'Segoe UI', sans-serif",
+    "mono": "'Cascadia Code', Consolas, 'JetBrains Mono', monospace",
+    "webfont": "https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap",
+    "baseSize": "16px",
+    "leading": "1.6",
+    "scale": {
+      "h1": "clamp(32px, 6vw, 74px)",
+      "h2": "clamp(24px, 3.5vw, 42px)",
+      "h3": "21px",
+      "body": "16px",
+      "small": "14px",
+      "micro": "12px"
+    },
+    "tracking": {
+      "display": "-0.01em",
+      "eyebrow": "0.18em",
+      "body": "0"
+    },
+    "weight": {
+      "display": "900",
+      "heading": "900",
+      "body": "400",
+      "strong": "700"
+    },
+    "note": "eyebrow、編號、數據一律等寬字並轉大寫。標題用 900，不要 700，粗細落差就是層次。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "8px",
+      "md": "14px",
+      "lg": "14px",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "var(--ds-line)"
+    },
+    "shadow": {
+      "sm": "0 2px 8px rgba(0,0,0,.3)",
+      "md": "0 8px 28px rgba(0,0,0,.4)",
+      "lg": "0 18px 70px rgba(0,0,0,.55)"
+    },
+    "space": [
+      "4px",
+      "8px",
+      "12px",
+      "18px",
+      "26px",
+      "40px",
+      "58px",
+      "74px"
+    ],
+    "maxWidth": "1120px",
+    "note": "圓角 14px 是這套的骨架尺寸，卡片、面板、按鈕都用它，只有 chip 用 pill。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "120ms",
+      "base": "200ms",
+      "slow": "360ms"
+    },
+    "easing": {
+      "standard": "cubic-bezier(.4,0,.2,1)",
+      "enter": "cubic-bezier(.16,1,.3,1)",
+      "exit": "cubic-bezier(.4,0,1,1)"
+    },
+    "signature": "掃描線進場：元素以 clip-path inset 由上而下揭開，同時 accent 色的細光帶掠過一次。",
+    "keyframes": "@keyframes ds-scan { from { clip-path: inset(0 0 100% 0); opacity: .4 } to { clip-path: inset(0 0 0 0); opacity: 1 } }",
+    "hover": "邊框色 line → accent，並讓 box-shadow 加一圈 0 0 0 1px accent，不做位移。",
+    "reducedMotion": "取消 clip-path 揭開，只留 opacity。"
+  },
+  "surface": {
+    "pageBackground": "radial-gradient(900px 500px at 85% -10%, rgba(91,227,203,.10), transparent 60%), radial-gradient(700px 400px at -5% 110%, rgba(246,190,79,.06), transparent 55%), repeating-linear-gradient(0deg, transparent 0 47px, rgba(150,175,210,.05) 47px 48px), repeating-linear-gradient(90deg, transparent 0 47px, rgba(150,175,210,.05) 47px 48px), linear-gradient(180deg, #101A30, #0B1120)",
+    "signature": "48px 座標網格 ＋ 右上薄荷光暈 ＋ 左下暖黃光暈。三層缺一不可，只留網格會太乾。"
+  },
+  "components": {
+    "button": "surface 底、1px line 邊框、圓角 14px；主要動作用 accent 填滿並把文字改成 bg 色（深字亮底）。",
+    "card": "surface 底、1px line 邊框、圓角 14px、內距 20px 22px。hover 時邊框亮起不位移。",
+    "heading": "大標描邊字：color transparent ＋ -webkit-text-stroke 2px rgba(91,227,203,.55)，用在章節編號這種大數字上。",
+    "chip": "surface2 底、1px line、圓角 pill；重點 chip 邊框與文字換成 accent。",
+    "table": "無外框，靠 1px 橫線分列；thead 用等寬字、大寫、muted 色。",
+    "callout": "左邊 5px accent 粗邊 ＋ surface 底 ＋ 圓角 14px。"
+  },
+  "assets": {
+    "illustration": "線框圖、示意圖、資料視覺化。用薄荷綠當主要資料色，暖黃只標「注意」。",
+    "icon": "1.5px 線稿，端點方角，允許發光外圈。",
+    "texture": "48px 座標網格、掃描線、極輕的雜訊顆粒。",
+    "imagePrompt": "dark navy technical diagram, mint green accent lines on deep blue, 48px coordinate grid, subtle glow, monospace labels, clean vector schematic, no photorealism",
+    "audio": "介面音走短促電子音，帶一點延遲殘響；避免機械按鍵聲。BGM 用低頻 pad 與 arpeggio。",
+    "ui": "數據一律等寬字加 tabular-nums；狀態靠 accent 與 accent2 兩色即可，不要再加第三色。"
+  },
+  "unity": {
+    "colorSpace": "Linear（必要，否則光暈會髒）",
+    "uiToolkit": "border-radius 14px、1px 邊框；網格背景用 tiling texture 或 shader，不要用一堆 VisualElement 疊。",
+    "materials": "Emissive 材質配 accent 色，強度控制在 1.5 以內。",
+    "postprocess": "Bloom（threshold 高一點只讓 accent 發光）＋ 輕微 vignette ＋ film grain。"
+  },
+  "pptx": {
+    "titleFont": "Noto Sans TC Black",
+    "bodyFont": "Noto Sans TC",
+    "bg": "#0B1120",
+    "ink": "#E9F0FB",
+    "accent": "#5BE3CB",
+    "accent2": "#F6BE4F",
+    "layoutNotes": "1280x720 深底。背景放 48px 網格與兩處光暈。eyebrow 用等寬大寫薄荷綠；章節頁的大數字用描邊字（僅外框、內部透空）。列印前要提醒改用淺色版本。"
+  },
+  "useFor": [
+    "技術簡報",
+    "工具與系統介面",
+    "開發者文件",
+    "科幻或賽博題材遊戲 UI",
+    "資料儀表板"
+  ],
+  "avoid": [
+    "需要溫暖親切感的招生文宣",
+    "兒童向內容",
+    "紙本印刷（深底吃墨）"
+  ]
+}

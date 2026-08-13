@@ -1,0 +1,184 @@
+/* ============================================================
+   第十三格（The Thirteenth Frame）— 暗底冷光青配暖金，金萱襯線加細顆粒。安靜到讓人不安的視覺小說調性。
+   來源：Claude Design 專案「恐怖風投影片」｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/thirteenth-frame.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #0a0a12;
+  --ds-bg2: #050509;
+  --ds-surface: #12121c;
+  --ds-surface2: #1a1420;
+  --ds-ink: #e8e4d8;
+  --ds-ink2: #a8a49a;
+  --ds-muted: #7a766e;
+  --ds-line: rgba(232, 228, 216, 0.3);
+  --ds-accent: #8fb8c8;
+  --ds-accent2: #c9a961;
+  --ds-ok: #8fb8c8;
+  --ds-warn: #c9a961;
+  --ds-danger: #8b1a1a;
+  --ds-info: #a8a49a;
+  --ds-on-accent: #0a0a12;
+  --ds-bg-deep: #050509;
+  --ds-ink-ghost: rgba(232, 228, 216, 0.3);
+  --ds-accent-soft: rgba(143, 184, 200, 0.15);
+  --ds-cover-glow: #1a1420;
+  --ds-grain-intensity: 0.12;
+
+  --ds-font-sans: 'Noto Sans TC', 'PingFang TC', sans-serif;
+  --ds-font-display: 'jf-jinxuan-std', 'jf 金萱', 'JinXuan', 'Noto Serif TC', 'PingFang TC', serif;
+  --ds-font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --ds-size-base: 19px;
+  --ds-leading: 1.85;
+  --ds-size-h1: 64px;
+  --ds-size-h2: 40px;
+  --ds-size-h3: 24px;
+  --ds-size-body: 19px;
+  --ds-size-small: 15px;
+  --ds-size-micro: 14px;
+  --ds-track-display: 0.08em;
+  --ds-track-eyebrow: 0.18em;
+  --ds-track-body: 0.02em;
+  --ds-weight-display: 400;
+  --ds-weight-heading: 400;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 500;
+  --ds-radius-sm: 0;
+  --ds-radius-md: 0;
+  --ds-radius-lg: 0;
+  --ds-radius-pill: 999px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: none;
+  --ds-shadow-md: none;
+  --ds-shadow-lg: 0 40px 120px rgba(0,0,0,.7);
+  --ds-space-1: 8px;
+  --ds-space-2: 14px;
+  --ds-space-3: 16px;
+  --ds-space-4: 24px;
+  --ds-space-5: 48px;
+  --ds-space-6: 64px;
+  --ds-space-7: 96px;
+  --ds-space-8: 140px;
+  --ds-maxw: 1440px;
+  --ds-dur-fast: 300ms;
+  --ds-dur-base: 800ms;
+  --ds-dur-slow: 2000ms;
+  --ds-ease-standard: ease;
+  --ds-ease-enter: cubic-bezier(.16,1,.3,1);
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #0a0a12;
+  --ds-bg2: #050509;
+  --ds-surface: #12121c;
+  --ds-surface2: #1a1420;
+  --ds-ink: #e8e4d8;
+  --ds-ink2: #a8a49a;
+  --ds-muted: #7a766e;
+  --ds-line: rgba(232, 228, 216, 0.3);
+  --ds-accent: #8fb8c8;
+  --ds-accent2: #c9a961;
+  --ds-ok: #8fb8c8;
+  --ds-warn: #c9a961;
+  --ds-danger: #8b1a1a;
+  --ds-info: #a8a49a;
+  --ds-on-accent: #0a0a12;
+
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #0a0a12;
+  --ds-bg2: #050509;
+  --ds-surface: #12121c;
+  --ds-surface2: #1a1420;
+  --ds-ink: #e8e4d8;
+  --ds-ink2: #a8a49a;
+  --ds-muted: #7a766e;
+  --ds-line: rgba(232, 228, 216, 0.3);
+  --ds-accent: #8fb8c8;
+  --ds-accent2: #c9a961;
+  --ds-ok: #8fb8c8;
+  --ds-warn: #c9a961;
+  --ds-danger: #8b1a1a;
+  --ds-info: #a8a49a;
+  --ds-on-accent: #0a0a12;
+
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: #0a0a12;
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 第十三格 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-card { box-shadow: none; border-color: var(--ds-line); background: transparent; }
+:root .ds-meta { display:flex; align-items:center; gap:14px; font-family: var(--ds-font-mono);
+  font-size:14px; letter-spacing:.18em; color: var(--ds-ink2); }
+:root .ds-meta i { width:40px; height:1px; background: var(--ds-line); display:block; flex:none; }
+:root .ds-cover { background: radial-gradient(ellipse at center, #1a1420 0%, var(--ds-bg) 40%, var(--ds-bg2) 100%); }
+:root .ds-h1, :root .ds-h2 { font-family: var(--ds-font-display); font-weight: 400; }
+:root .ds-latin { font-family: 'Cormorant Garamond', Georgia, serif; letter-spacing: .6em; }
+:root .ds-callout { background: rgba(143,184,200,.15); border: none; border-left: 1px solid var(--ds-accent); }
+
+@keyframes ds-fade-slow { from { opacity: 0 } to { opacity: 1 } }
+@keyframes ds-flicker { 0%,96%,100% { opacity: 1 } 97% { opacity: .3 } 98% { opacity: .9 } 99% { opacity: .4 } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

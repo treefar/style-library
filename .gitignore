@@ -1,0 +1,10 @@
+# 本機設定
+.claude/
+
+# Claude Design 匯出的原始檔與 zip：150 MB，是參考資料不是網站內容
+_source/
+
+# 合併前的兩座舊庫，備查用
+_archive/
+
+node_modules/

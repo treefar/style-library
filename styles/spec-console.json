@@ -1,0 +1,186 @@
+{
+  "id": "spec-console",
+  "category": "doc",
+  "name": "規格控制台",
+  "nameEn": "Spec Console",
+  "emoji": "🎛️",
+  "tagline": "冷灰底、靛紫主色、14px 小字。資訊密度最高，狀態同時用顏色與形狀編碼。",
+  "source": {
+    "from": "Unity Project Composer",
+    "path": "Artifact 3fc02342",
+    "extracted": "2026-08-10"
+  },
+  "useFor": [
+    "工具介面",
+    "設定與挑選器",
+    "相容性與清單比對",
+    "後台管理",
+    "資料密集的操作頁"
+  ],
+  "avoid": [
+    "主視覺與海報",
+    "需要情緒感染力的頁面",
+    "投影片封面"
+  ],
+  "supportsDark": true,
+  "color": {
+    "light": {
+      "bg": "#F6F6F8",
+      "bg2": "#EFEFF3",
+      "surface": "#FFFFFF",
+      "surface2": "#EFEFF3",
+      "ink": "#1A1A22",
+      "ink2": "#4A4A58",
+      "muted": "#75758A",
+      "line": "#DCDCE4",
+      "lineStrong": "#C3C3CF",
+      "accent": "#4B3FC4",
+      "accent2": "#8A6416",
+      "ok": "#2F7D57",
+      "warn": "#8A6416",
+      "danger": "#A6402D",
+      "info": "#5E6270",
+      "onAccent": "#FFFFFF"
+    },
+    "dark": {
+      "bg": "#0F1016",
+      "bg2": "#1F2230",
+      "surface": "#171922",
+      "surface2": "#1F2230",
+      "ink": "#EDEDF2",
+      "ink2": "#B4B6C4",
+      "muted": "#82859A",
+      "line": "#2B2F3D",
+      "lineStrong": "#3D4254",
+      "accent": "#9A90FF",
+      "accent2": "#E0B25C",
+      "ok": "#6FCB99",
+      "warn": "#E0B25C",
+      "danger": "#EC8874",
+      "info": "#9599AB",
+      "onAccent": "#0F1016"
+    }
+  },
+  "extraColors": {
+    "accentSoft": "#E9E7FA",
+    "okSoft": "#E2F1E9",
+    "warnSoft": "#F7EEDA",
+    "blockSoft": "#F8E5E1",
+    "unkSoft": "#E8E9ED",
+    "accentSoftDark": "#262242",
+    "okSoftDark": "#14291F",
+    "warnSoftDark": "#2C2415",
+    "blockSoftDark": "#2E1A16",
+    "unkSoftDark": "#21242F"
+  },
+  "type": {
+    "sans": "ui-sans-serif, system-ui, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif",
+    "display": "ui-sans-serif, system-ui, 'Segoe UI', 'Noto Sans TC', sans-serif",
+    "mono": "ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', monospace",
+    "webfont": null,
+    "baseSize": "14px",
+    "leading": "1.55",
+    "scale": {
+      "h1": "15px",
+      "h2": "14px",
+      "h3": "13.5px",
+      "body": "14px",
+      "small": "12px",
+      "micro": "11px"
+    },
+    "tracking": {
+      "display": "-0.01em",
+      "eyebrow": "0.07em",
+      "body": "0"
+    },
+    "weight": {
+      "display": "650",
+      "heading": "650",
+      "body": "400",
+      "strong": "600"
+    },
+    "note": "字級刻意小且落差小（11 到 15px），層次靠顏色深淺（ink / ink2 / muted 三階）與字重 650，不靠放大字。ID、版號、數量一律等寬字。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "3px",
+      "md": "6px",
+      "lg": "6px",
+      "pill": "99px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "var(--ds-line)"
+    },
+    "shadow": {
+      "sm": "none",
+      "md": "none",
+      "lg": "none"
+    },
+    "space": [
+      "3px",
+      "5px",
+      "8px",
+      "10px",
+      "14px",
+      "22px",
+      "30px",
+      "44px"
+    ],
+    "maxWidth": "none",
+    "note": "完全不用陰影，層次只靠 1px 邊框與 surface 深淺。圓角 6px，狀態小標籤 3px。"
+  },
+  "surface": {
+    "pageBackground": "var(--ds-bg)",
+    "signature": "可選卡片左緣一條 3px 語意色直邊（--edge），一眼掃出可用／需驗證／有風險／阻擋。"
+  },
+  "components": {
+    "button": "surface 底、1px line、圓角 6px；主要動作填 accent 白字；disabled 用 surface2 底、muted 字、cursor not-allowed。",
+    "card": "surface 底、1px line、左緣 3px 語意色、圓角 6px、內距 12px 13px；選中時底色換 accentSoft、邊框換 accent。",
+    "heading": "面板標題：11px、字重 650、大寫、letter-spacing .07em、muted 色，下方 1px 分隔線。",
+    "chip": "圓角 99px、1px line、3px 11px 內距、12px 字；按下時反白（ink 底、bg 字）。",
+    "table": "以 row 佈局取代 table：左標籤 muted、右值 600 字重靠右，字級 12.5px。",
+    "callout": "pre 區塊：surface2 底、1px line、圓角 6px、等寬 11.5px。",
+    "statusPill": "11px 字重 600、圓角 3px，前面掛一個 6px 形狀點：可用=圓、注意=三角、阻擋=菱形、未知=空心圓。形狀與顏色同時編碼，色盲也能分辨。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "120ms",
+      "base": "120ms",
+      "slow": "200ms"
+    },
+    "easing": {
+      "standard": "linear",
+      "enter": "ease-out",
+      "exit": "ease-in"
+    },
+    "signature": "幾乎不動。只有 border-color 與 background 在 120ms 內變化，沒有位移、沒有縮放。工具介面的可信度來自穩定。",
+    "keyframes": "（無）",
+    "hover": "border-color: line → lineStrong，僅此而已。",
+    "reducedMotion": "本來就符合，無須額外處理。"
+  },
+  "assets": {
+    "illustration": "不放插圖。需要圖解時用 1px 線框的結構圖。",
+    "icon": "極簡幾何形狀（圓、三角、菱形、方），單色，12px 網格。",
+    "texture": "無。純色平面。",
+    "imagePrompt": "minimal software tool interface, cool grey background, indigo accent, dense small text, thin 1px borders, no shadows, no illustration, functional dashboard, high information density",
+    "audio": "無音效。若必要，只在錯誤時給一個極短的低頻提示。",
+    "ui": "每個判定都要能講出理由；未知不得標成可用，一律用『需驗證』並附原因字串。這是這套風格的行為準則，不只是外觀。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "最適合 Editor 視窗：border-radius 6px、1px 邊框、13-14px 字。用 EditorGUIUtility.isProSkin 切換明暗兩組色。",
+    "materials": "不適用（純 UI 風格）。",
+    "postprocess": "不加任何後製。"
+  },
+  "pptx": {
+    "titleFont": "Segoe UI Semibold",
+    "bodyFont": "Microsoft JhengHei",
+    "bg": "#F6F6F8",
+    "ink": "#1A1A22",
+    "accent": "#4B3FC4",
+    "accent2": "#8A6416",
+    "layoutNotes": "不適合當主視覺，適合當『規格頁』與『對照表頁』：滿版表格、每列左緣一條語意色細邊、狀態標籤同時用形狀與顏色。字級可小到 14pt，因為這種頁是給人湊近看的。"
+  }
+}

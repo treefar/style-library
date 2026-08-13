@@ -1,0 +1,164 @@
+{
+  "id": "comic-edition",
+  "category": "doc",
+  "name": "漫畫特刊",
+  "nameEn": "Comic Edition",
+  "tagline": "美式漫畫分格加網點紙。黑框粗、對比強、看得見聲音。",
+  "source": {
+    "from": "樹德動遊系網 COMIC EDITION",
+    "path": "Desktop/最新網頁/styles.css",
+    "extracted": "2026-08-10"
+  },
+  "supportsDark": false,
+  "darkNote": "刻意不做深色模式：紙質與網點是這個風格的骨架，反白後語意會垮掉。",
+  "defaultMode": "light",
+  "color": {
+    "light": {
+      "bg": "#f4ecd8",
+      "bg2": "#ece2c6",
+      "surface": "#fffaf0",
+      "surface2": "#ece2c6",
+      "ink": "#0f0d0a",
+      "ink2": "#1a1714",
+      "muted": "#5a5148",
+      "line": "#0f0d0a",
+      "accent": "#e63946",
+      "accent2": "#1d4ed8",
+      "ok": "#1d4ed8",
+      "warn": "#ffd60a",
+      "danger": "#e63946",
+      "info": "#ff70a6",
+      "onAccent": "#fffaf0"
+    }
+  },
+  "extraColors": {
+    "halftone": "rgba(15, 13, 10, 0.18)",
+    "accentYellow": "#ffd60a",
+    "accentPink": "#ff70a6",
+    "paperGrain": "rgba(15,13,10,0.02)"
+  },
+  "semantics": null,
+  "type": {
+    "sans": "'Noto Sans TC', system-ui, sans-serif",
+    "display": "'Bangers', 'Bowlby One', 'Reggae One', 'Noto Sans TC', sans-serif",
+    "mono": "'Cascadia Mono', Consolas, monospace",
+    "handwriting": "'Zen Kurenaido', 'Noto Sans TC', sans-serif",
+    "webfont": "https://fonts.googleapis.com/css2?family=Bangers&family=Bowlby+One&family=Noto+Sans+TC:wght@400;500;700;900&family=Zen+Kurenaido&family=Reggae+One&display=swap",
+    "baseSize": "17px",
+    "leading": "1.6",
+    "scale": {
+      "h1": "clamp(38px, 7vw, 72px)",
+      "h2": "clamp(26px, 4vw, 40px)",
+      "h3": "21px",
+      "body": "17px",
+      "small": "14px",
+      "micro": "12px"
+    },
+    "tracking": {
+      "display": "0.02em",
+      "eyebrow": "0.18em",
+      "body": "0"
+    },
+    "weight": {
+      "display": "400",
+      "heading": "900",
+      "body": "400",
+      "strong": "700"
+    },
+    "note": "標題一律用 Bangers 或 Bowlby One 這類漫畫字體，中文標題退回 Noto Sans TC 900 並加粗描邊，不要用襯線。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "5px",
+      "style": "solid",
+      "color": "var(--ds-ink)"
+    },
+    "shadow": {
+      "sm": "3px 3px 0 var(--ds-ink)",
+      "md": "6px 6px 0 var(--ds-ink)",
+      "lg": "10px 10px 0 var(--ds-ink)"
+    },
+    "space": [
+      "4px",
+      "8px",
+      "12px",
+      "16px",
+      "24px",
+      "32px",
+      "48px",
+      "64px"
+    ],
+    "maxWidth": "1120px",
+    "note": "圓角一律 0，陰影是實心偏移不是模糊，這兩點是漫畫感的來源，不可改。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "80ms",
+      "base": "140ms",
+      "slow": "240ms"
+    },
+    "easing": {
+      "standard": "steps(3, end)",
+      "enter": "cubic-bezier(.2,1.4,.4,1)",
+      "exit": "ease-in"
+    },
+    "signature": "POW 進場：元素從 scale(.7) rotate(-6deg) 彈到 scale(1) rotate(0)，用 steps(3) 讓它像翻頁而不是滑順動畫。",
+    "keyframes": "@keyframes ds-pow { 0% { transform: scale(.7) rotate(-6deg); opacity: 0 } 60% { transform: scale(1.06) rotate(2deg); opacity: 1 } 100% { transform: none } }",
+    "hover": "translate(-2px, -2px) 並把陰影加大，放開時回位，模擬紙張浮起。",
+    "reducedMotion": "全部關閉位移與旋轉，只保留 opacity 淡入。"
+  },
+  "surface": {
+    "pageBackground": "radial-gradient(rgba(15,13,10,0.18) 1px, transparent 1.4px) 0 0/14px 14px, radial-gradient(rgba(15,13,10,0.18) 1px, transparent 1.4px) 7px 7px/14px 14px, #f4ecd8",
+    "overlay": "repeating-linear-gradient(45deg, rgba(15,13,10,0.02) 0 2px, transparent 2px 4px), repeating-linear-gradient(-45deg, rgba(15,13,10,0.02) 0 2px, transparent 2px 4px)",
+    "overlayBlend": "multiply"
+  },
+  "components": {
+    "button": "背景 accent、文字 surface、5px 黑框、圓角 0、實心偏移陰影 3px 3px 0；hover 時位移 2px 並把陰影縮成 1px（像按下去）。",
+    "card": "白紙底 #fffaf0，5px 黑框畫在 ::before 浮層上並套 SVG feTurbulence 手繪抖動濾鏡，內容不受濾鏡影響。",
+    "heading": "大寫英文用 Bangers，中文用 Noto Sans TC 900；標題可加 3px 白描邊再加黑陰影做出貼紙感。",
+    "chip": "圓角 999px、2px 黑框、底色用四支輔色輪替，字重 700。",
+    "table": "整表 5px 黑框，thead 底色 ink、字色 paper，列與列之間 2px 黑線，不用斑馬紋。",
+    "callout": "對話框造型：4px 黑框加一個 CSS 三角形當尖角，底色 accentYellow。"
+  },
+  "assets": {
+    "illustration": "粗黑外框、平塗色塊、網點做陰影。不用漸層、不用柔光。",
+    "icon": "3px 等粗線稿，端點方角，尺寸 24px 網格。",
+    "texture": "網點（halftone）14px 間距、紙纖維斜線 45 度雙向、邊角可加輕微污漬。",
+    "imagePrompt": "american comic book panel art, bold black ink outlines, halftone dot shading, flat limited palette of cream paper, crimson red, cobalt blue and yellow, high contrast, screen-printed texture, no gradients",
+    "audio": "打擊感音效：短促、有紙張與印刷質感，UI 點擊用「翻頁」而不是「嗶」。BGM 走銅管與鼓組的英雄主題。",
+    "ui": "狀態靠形狀與粗細表達，不只靠顏色；重要資訊直接放進對話框。"
+  },
+  "unity": {
+    "colorSpace": "Gamma 也可接受，這個風格不吃 HDR。",
+    "uiToolkit": "border-width 5px、border-radius 0、字型 Bangers SDF；Unity 不支援 SVG 濾鏡，手繪抖動邊改用 9-slice 貼圖。",
+    "materials": "Unlit / Flat 為主，禁止 PBR 金屬與光澤。",
+    "postprocess": "不加 Bloom；可加 posterize 與 halftone 全螢幕效果。"
+  },
+  "pptx": {
+    "titleFont": "Bangers（英）／Noto Sans TC Black（中）",
+    "bodyFont": "Noto Sans TC",
+    "bg": "#f4ecd8",
+    "ink": "#0f0d0a",
+    "accent": "#e63946",
+    "accent2": "#1d4ed8",
+    "layoutNotes": "每頁當一格漫畫：粗黑外框佔滿版心，標題壓在頁面左上角並旋轉 -3 度；重點句放進對話框。頁碼寫成分格編號（03/24）。"
+  },
+  "useFor": [
+    "活動網頁",
+    "招生文宣",
+    "社群貼文圖",
+    "熱血向遊戲 UI",
+    "學生作品展"
+  ],
+  "avoid": [
+    "長篇論文",
+    "資料密集儀表板",
+    "需要冷靜語氣的行政文件"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "styleId": "klein-blue",
+  "styleName": "克萊因藍",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Noto Sans TC Black",
+    "body": "Noto Sans TC",
+    "mono": "'Cascadia Code', Consolas, monospace"
+  },
+  "colors": {
+    "background": "#002FA7",
+    "ink": "#FFFFFF",
+    "accent": "#FF8A3D",
+    "accent2": "#FFD23F",
+    "muted": "#B9C6F2",
+    "line": "rgba(255,255,255,.25)",
+    "surface": "rgba(255,255,255,.08)"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "1280x720 滿版藍。eyebrow 前面固定放 34x10px 橘色方塊。卡片頂端 4px 橘槓。章節頁大數字只留白色描邊、內部透空。列印會非常吃墨，投影用為主。",
+  "motionNote": "色塊擦除：元素用 clip-path inset 由左向右擦開，像油漆刷過去，全程無淡入。",
+  "printSafe": false,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

@@ -1,0 +1,187 @@
+/* ============================================================
+   典籍金箔（Capcom Codex）— 羊皮紙配金箔線框，Cinzel 大寫襯線加紋章徽記。卡普空式的中世紀典籍派頭。
+   來源：Claude Design 專案「卡普空風格」｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/capcom-codex.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #f4ead8;
+  --ds-bg2: #efe2bf;
+  --ds-surface: #efe2bf;
+  --ds-surface2: #e6d4ad;
+  --ds-ink: #1c1308;
+  --ds-ink2: #3a2a16;
+  --ds-muted: #5a3a14;
+  --ds-line: #5a3a14;
+  --ds-accent: #8a5a1a;
+  --ds-accent2: #b88a3a;
+  --ds-ok: #4a5a3a;
+  --ds-warn: #b88a3a;
+  --ds-danger: #6a1a1a;
+  --ds-info: #4a5a3a;
+  --ds-on-accent: #f4ead8;
+  --ds-cream: #efe2bf;
+  --ds-burgundy: #6a1a1a;
+  --ds-sage: #4a5a3a;
+  --ds-gold-deep: #5a3a14;
+  --ds-gold-bright: #b88a3a;
+
+  --ds-font-sans: 'Noto Sans TC', 'PingFang TC', sans-serif;
+  --ds-font-display: 'Cinzel', 'Noto Serif TC', serif;
+  --ds-font-mono: 'Cormorant Unicase', 'Cinzel', serif;
+  --ds-size-base: 20px;
+  --ds-leading: 1.7;
+  --ds-size-h1: 82px;
+  --ds-size-h2: 52px;
+  --ds-size-h3: 30px;
+  --ds-size-body: 20px;
+  --ds-size-small: 16px;
+  --ds-size-micro: 13px;
+  --ds-track-display: 0.06em;
+  --ds-track-eyebrow: 0.5em;
+  --ds-track-body: 0.01em;
+  --ds-weight-display: 600;
+  --ds-weight-heading: 600;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 600;
+  --ds-radius-sm: 0;
+  --ds-radius-md: 0;
+  --ds-radius-lg: 0;
+  --ds-radius-pill: 50%;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: inset 0 0 0 4px #f4ead8;
+  --ds-shadow-md: 0 0 0 4px rgba(0,0,0,0.4);
+  --ds-shadow-lg: 0 40px 120px rgba(0,0,0,0.6);
+  --ds-space-1: 6px;
+  --ds-space-2: 14px;
+  --ds-space-3: 24px;
+  --ds-space-4: 36px;
+  --ds-space-5: 56px;
+  --ds-space-6: 80px;
+  --ds-space-7: 120px;
+  --ds-space-8: 160px;
+  --ds-maxw: 1080px;
+  --ds-dur-fast: 200ms;
+  --ds-dur-base: 320ms;
+  --ds-dur-slow: 420ms;
+  --ds-ease-standard: ease;
+  --ds-ease-enter: cubic-bezier(.2,.8,.2,1);
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #1a1208;
+  --ds-bg2: #1a120a;
+  --ds-surface: #2a1e10;
+  --ds-surface2: #3a2a16;
+  --ds-ink: #e6d4ad;
+  --ds-ink2: #c9b890;
+  --ds-muted: #8a7a55;
+  --ds-line: #5a3a14;
+  --ds-accent: #b88a3a;
+  --ds-accent2: #e6c87a;
+  --ds-ok: #6b8a5a;
+  --ds-warn: #e6c87a;
+  --ds-danger: #a0342a;
+  --ds-info: #7a8a6a;
+  --ds-on-accent: #1a1208;
+
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #1a1208;
+  --ds-bg2: #1a120a;
+  --ds-surface: #2a1e10;
+  --ds-surface2: #3a2a16;
+  --ds-ink: #e6d4ad;
+  --ds-ink2: #c9b890;
+  --ds-muted: #8a7a55;
+  --ds-line: #5a3a14;
+  --ds-accent: #b88a3a;
+  --ds-accent2: #e6c87a;
+  --ds-ok: #6b8a5a;
+  --ds-warn: #e6c87a;
+  --ds-danger: #a0342a;
+  --ds-info: #7a8a6a;
+  --ds-on-accent: #1a1208;
+
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: #f4ead8;
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 典籍金箔 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-frame { position: relative; }
+:root .ds-frame::before { content:""; position:absolute; inset:36px; border:1px solid var(--ds-line); opacity:.55; pointer-events:none; }
+:root .ds-h1, :root .ds-h2 { font-family: var(--ds-font-display); text-transform: uppercase; }
+:root .ds-eyebrow { font-family: var(--ds-font-display); letter-spacing: .5em; }
+:root .ds-cartouche { display:inline-flex; align-items:center; justify-content:center; padding:14px 60px;
+  background: var(--ds-cream); border:1px solid var(--ds-line);
+  box-shadow: inset 0 0 0 4px var(--ds-bg), inset 0 0 0 5px var(--ds-accent);
+  clip-path: polygon(0 50%, 24px 0, calc(100% - 24px) 0, 100% 50%, calc(100% - 24px) 100%, 24px 100%);
+  font-family: var(--ds-font-display); letter-spacing: 6px; font-weight: 600; }
+:root .ds-medallion { width:96px; height:96px; border-radius:50%; border:1px solid var(--ds-accent);
+  display:grid; place-items:center; font-family: var(--ds-font-display); }
+:root .ds-card { box-shadow: inset 0 0 0 4px var(--ds-bg); }
+
+@keyframes ds-rise { from { opacity: 0; transform: translateY(24px) } to { opacity: 1; transform: none } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,74 @@
+/* 深夜實驗室（Midnight Lab）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/midnight-lab.json
+   注意：line 原值是半透明，已轉成 #RRGGBBAA。疊在什麼背景上會影響觀感，請實際看過再定案。
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #EEF3FA;
+  --ds-surface: #FFFFFF;
+  --ds-surface2: #F1F5FB;
+  --ds-ink: #0B1120;
+  --ds-ink2: #26354E;
+  --ds-muted: #5A6C88;
+  --ds-line: #0B112024;
+  --ds-accent: #0E8F7C;
+  --ds-accent2: #A8760A;
+  --ds-ok: #0E8F7C;
+  --ds-warn: #A8760A;
+  --ds-danger: #C24634;
+}
+
+.ds-dark {
+  --ds-bg: #0B1120;
+  --ds-surface: #152039;
+  --ds-surface2: #1B2846;
+  --ds-ink: #E9F0FB;
+  --ds-ink2: #C3D2E8;
+  --ds-muted: #96A8C6;
+  --ds-line: #96AFD22B;
+  --ds-accent: #5BE3CB;
+  --ds-accent2: #F6BE4F;
+  --ds-ok: #5BE3CB;
+  --ds-warn: #F6BE4F;
+  --ds-danger: #FF7A6B;
+}
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 16px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 14px;
+  padding: 26px 40px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 14px;
+  padding: 12px 26px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #FFFFFF;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 999px;
+  padding: 8px 18px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：border-radius 14px、1px 邊框；網格背景用 tiling texture 或 shader，不要用一堆 VisualElement 疊。 */

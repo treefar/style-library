@@ -1,0 +1,170 @@
+{
+  "id": "muse-dash",
+  "category": "game",
+  "name": "糖果流行",
+  "nameEn": "Muse Dash / Candy Pop",
+  "tagline": "二次元節奏遊戲的繽紛感。泡泡糖粉配薄荷青，粗墨框加 7px 實心陰影，圓角大到 34px。",
+  "source": {
+    "from": "Claude Design 專案「muse dash風格」",
+    "path": "_source/muse dash風格/muse.css（原生設計系統，非逆向）",
+    "extracted": "2026-08-10",
+    "note": "同專案內另有可玩的節奏小遊戲 play.html，含角色四態幀切換與音效池，是這套風格的動態範例。"
+  },
+  "supportsDark": false,
+  "darkNote": "奶油粉底與半色調點點是這套的骨架，反白後糖果感會整個消失。需要深色請改用其他風格。",
+  "defaultMode": "light",
+  "color": {
+    "light": {
+      "bg": "#fff4fa",
+      "bg2": "#eefaff",
+      "surface": "#ffffff",
+      "surface2": "#eefaff",
+      "ink": "#2b1b3d",
+      "ink2": "#6b5a7e",
+      "muted": "#6b5a7e",
+      "line": "#2b1b3d",
+      "accent": "#ff3d97",
+      "accent2": "#1fd0d6",
+      "ok": "#1fd0d6",
+      "warn": "#ffd23f",
+      "danger": "#ff7a7a",
+      "info": "#8b54e6",
+      "onAccent": "#ffffff"
+    }
+  },
+  "extraColors": {
+    "pinkSoft": "#ff7fb8",
+    "coral": "#ff7a7a",
+    "cyanDeep": "#0fb6c4",
+    "grape": "#8b54e6",
+    "grapeDeep": "#6f3fd6",
+    "lemon": "#ffd23f",
+    "sky": "#49b8ff",
+    "halftonePink": "rgba(255,61,151,.13)",
+    "halftoneCyan": "rgba(31,208,214,.16)",
+    "halftoneGrape": "rgba(139,84,230,.16)"
+  },
+  "semantics": null,
+  "type": {
+    "sans": "'Noto Sans TC', 'Fredoka', sans-serif",
+    "display": "'Fredoka', 'Noto Sans TC', sans-serif",
+    "mono": "'Baloo 2', 'Fredoka', sans-serif",
+    "webfont": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap",
+    "baseSize": "26px",
+    "leading": "1.6",
+    "scale": {
+      "h1": "108px",
+      "h2": "72px",
+      "h3": "40px",
+      "body": "26px",
+      "small": "22px",
+      "micro": "18px"
+    },
+    "tracking": {
+      "display": "0.01em",
+      "eyebrow": "0.16em",
+      "body": "0"
+    },
+    "weight": {
+      "display": "700",
+      "heading": "700",
+      "body": "500",
+      "strong": "600"
+    },
+    "note": "Fredoka 只有拉丁字母，中文標題會退回 Noto Sans TC 黑體，於是英文圓體、中文黑體並存。要真正統一就把中文標題改用 Zen Maru Gothic 這類圓體 CJK——這是這套已知且待決的問題，別假裝沒事。數字一律用 Baloo 2。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "14px",
+      "md": "22px",
+      "lg": "34px",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "4px",
+      "style": "solid",
+      "color": "var(--ds-ink)"
+    },
+    "shadow": {
+      "sm": "4px 4px 0 var(--ds-ink)",
+      "md": "7px 7px 0 var(--ds-ink)",
+      "lg": "0 18px 40px rgba(43,27,61,.18)"
+    },
+    "space": [
+      "8px",
+      "10px",
+      "14px",
+      "20px",
+      "28px",
+      "44px",
+      "72px",
+      "110px"
+    ],
+    "maxWidth": "1920px",
+    "note": "圓角大、邊框粗（4px）、陰影是實心偏移不是模糊——三者缺一就變成普通扁平設計。陰影顏色可以換成 cyan-deep／pink／grape 來配合卡片主色。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "120ms",
+      "base": "220ms",
+      "slow": "420ms"
+    },
+    "easing": {
+      "standard": "cubic-bezier(.2,.9,.3,1.2)",
+      "enter": "cubic-bezier(.2,.9,.3,1.4)",
+      "exit": "ease-in"
+    },
+    "signature": "彈跳進場：scale(.86) → 1.04 → 1，帶一點旋轉。命中回饋要「頓一下再放大」，這是節奏遊戲的 game juice 來源。",
+    "keyframes": "@keyframes ds-pop { 0% { transform: scale(.86); opacity: 0 } 60% { transform: scale(1.04); opacity: 1 } 100% { transform: none } }",
+    "hover": "translateY(-3px) 並把實心陰影加大到 10px，像貼紙翹起來。",
+    "reducedMotion": "取消縮放與位移，只留 opacity。"
+  },
+  "surface": {
+    "pageBackground": "#fff4fa",
+    "signature": "半色調點點：radial-gradient(色 2.4px, transparent 2.6px) / 26px 26px。粉底配粉點、藍底配青點、彩色章節頁配白點。章節頁用 radial-gradient 大色塊（粉／青／紫三選一）。"
+  },
+  "components": {
+    "button": "圓角 22px、4px 墨框、7px 實心陰影；按下時位移 3px 並把陰影縮小。",
+    "card": "貼紙卡：白底、4px 墨框、圓角 22px、7px 7px 0 墨色陰影。柔和版（.soft）改成無框加 0 18px 40px 的柔影。",
+    "heading": "h1 108px / h2 72px，配一行 kicker：Fredoka 600、24px、字距 .16em、大寫、粉色。",
+    "chip": "膠囊標籤，圓角 999px、實心色底或墨框。",
+    "table": "少用表格；要用就整表包進貼紙卡裡。",
+    "callout": "彩色章節底 ＋ 白色半色調點，文字全部反白（.on-color）。",
+    "outlineText": "描邊字：color transparent ＋ -webkit-text-stroke 3px 墨色，用在超大標題。"
+  },
+  "assets": {
+    "illustration": "貼紙描邊 chibi 風：粗墨外框、平塗、半色調上陰影。⚠️ 已知踩雷：這個專案的遊戲內動作幀（幾何小人風）與封面立繪（貼紙 chibi 風）是兩種畫風，重生成時要把立繪餵進去當風格參考。",
+    "icon": "圓潤實心圖示，星星與音符是這套的固定裝飾符號。",
+    "texture": "26px 半色調點點，依底色換點的顏色。",
+    "imagePrompt": "kawaii sticker illustration, thick navy outline, halftone dot shading, bubblegum pink mint cyan grape purple lemon yellow palette, chibi character, rhythm game energy, flat colors, star and music note decorations",
+    "audio": "節奏遊戲音效：PERFECT／GREAT／MISS 各自專屬音、Fever 進場音、里程碑音。用多實例音池避免連打吃音。BGM 要標明 BPM（這個專案內部節拍器是 100 BPM，對不上會聽起來漂）。",
+    "ui": "命中回饋要同時給視覺（角色換幀）、聽覺（音效）、動態（頓挫縮放）三層，缺一層就沒手感。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "圓角 22px、4px 邊框；實心偏移陰影用第二個 VisualElement 位移堆疊，或 9-slice 貼圖。Fredoka 與 Baloo 2 需匯入 SDF。",
+    "materials": "Unlit 平塗，禁止金屬與粗糙度。",
+    "postprocess": "可加輕微 Bloom 讓亮粉與青色發光；Fever 狀態才開強 Bloom。"
+  },
+  "pptx": {
+    "titleFont": "Fredoka（英）／Noto Sans TC Black（中）",
+    "bodyFont": "Noto Sans TC",
+    "bg": "#fff4fa",
+    "ink": "#2b1b3d",
+    "accent": "#ff3d97",
+    "accent2": "#1fd0d6",
+    "layoutNotes": "1920×1080，內距 96×110px。封面與章節頁用整片彩色 radial-gradient（粉／青／紫輪替）配白色反白字；內頁奶油粉底加半色調點。卡片一律 4px 墨框＋7px 實心陰影。標題 108px、內文 26px，字級落差要夠大。"
+  },
+  "useFor": [
+    "音樂或節奏遊戲 UI",
+    "學生向活潑投影片",
+    "招生與社群圖",
+    "休閒手遊介面",
+    "貼紙塗鴉風網頁"
+  ],
+  "avoid": [
+    "學術論文",
+    "正式公文",
+    "恐怖或嚴肅題材"
+  ]
+}

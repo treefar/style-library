@@ -1,0 +1,30 @@
+{
+  "styleId": "rustport-night",
+  "styleName": "鏽港夜行",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Silkscreen（英）／Noto Sans TC Black（中）",
+    "body": "Noto Sans TC",
+    "mono": "'Silkscreen', monospace"
+  },
+  "colors": {
+    "background": "#14122a",
+    "ink": "#f4dcae",
+    "accent": "#ef8a3c",
+    "accent2": "#48b3a4",
+    "muted": "#7a6a8c",
+    "line": "#f4dcae",
+    "surface": "#231a33"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "深紫底。標題英文用 Silkscreen 加 1px 字距。重點區塊套三層框（奶油邊＋深墨外框＋偏移黑影）。資源或進度用 132×10px 的像素條表示。適合做遊戲介面提案，不適合純文字簡報。",
+  "motionNote": "資源條變化用 width .35s steps(8)——分八格跳動而不是平滑滑動；淡入用 opacity .25s steps(4)。場景中的燈與角色用 bob 上下浮動 4px。",
+  "printSafe": false,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

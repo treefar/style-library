@@ -1,0 +1,182 @@
+{
+  "id": "tsubaki-rose",
+  "category": "game",
+  "name": "薔薇與椿",
+  "nameEn": "Tsubaki & Rose",
+  "tagline": "椿紅配和紙金，楷書體與墨滴動畫。大正浪漫的濃烈與克制。",
+  "source": {
+    "from": "Claude Design 專案「薔薇與樁風格遊戲介面」",
+    "path": "_source/薔薇與樁風格遊戲介面/薔薇與椿.html（token 由 JS 寫在 :root inline style，供 Tweaks 即時改寫）",
+    "extracted": "2026-08-10"
+  },
+  "supportsDark": true,
+  "darkNote": "",
+  "defaultMode": "light",
+  "color": {
+    "light": {
+      "bg": "#f4ecd8",
+      "bg2": "#ece1c4",
+      "surface": "#ece1c4",
+      "surface2": "#d8c896",
+      "ink": "#1a1310",
+      "ink2": "#2b2018",
+      "muted": "#6a5a44",
+      "line": "#8a6a2a",
+      "accent": "#c8102e",
+      "accent2": "#c9a14a",
+      "ok": "#4a6a48",
+      "warn": "#c9a14a",
+      "danger": "#8b1a1a",
+      "info": "#5a6a80",
+      "onAccent": "#f4ecd8"
+    },
+    "dark": {
+      "bg": "#1a1310",
+      "bg2": "#0e0a08",
+      "surface": "#2b2018",
+      "surface2": "#3a2c20",
+      "ink": "#f4ecd8",
+      "ink2": "#ece1c4",
+      "muted": "#a8926a",
+      "line": "#8a6a2a",
+      "accent": "#c8102e",
+      "accent2": "#e8c878",
+      "ok": "#6a8a58",
+      "warn": "#e8c878",
+      "danger": "#8b1a1a",
+      "info": "#7a8aa0",
+      "onAccent": "#f4ecd8"
+    }
+  },
+  "extraColors": {
+    "rose": "#8b1a1a",
+    "tsubaki": "#c8102e",
+    "washi2": "#ece1c4",
+    "washi3": "#d8c896",
+    "gold2": "#e8c878",
+    "goldDeep": "#8a6a2a"
+  },
+  "semantics": null,
+  "type": {
+    "sans": "'Noto Sans TC', system-ui, sans-serif",
+    "display": "'Shippori Mincho B1', 'Noto Serif TC', 'Yuji Syuku', serif",
+    "mono": "'Klee One', 'Yuji Mai', 'Noto Serif TC', serif",
+    "webfont": "https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Klee+One:wght@400;600&family=Noto+Sans+TC:wght@400;700;900&family=Shippori+Mincho+B1:wght@400;600;700;800&family=Yuji+Mai&family=Yuji+Syuku&display=swap",
+    "baseSize": "19px",
+    "leading": "1.8",
+    "scale": {
+      "h1": "88px",
+      "h2": "52px",
+      "h3": "28px",
+      "body": "19px",
+      "small": "15px",
+      "micro": "12px"
+    },
+    "tracking": {
+      "display": "0.12em",
+      "eyebrow": "0.25em",
+      "body": "0.02em"
+    },
+    "weight": {
+      "display": "700",
+      "heading": "600",
+      "body": "400",
+      "strong": "700"
+    },
+    "note": "Klee One 是楷書體，專門用在對白與手寫感的文字；Shippori Mincho B1 用在標題與正文。按鈕文字字距一定要拉到 .25em，這是這套的儀式感來源。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "rgba(255,255,255,0.08)"
+    },
+    "shadow": {
+      "sm": "0 0 0 0 rgba(200,16,46,.6)",
+      "md": "0 0 24px 8px rgba(200,16,46,.45)",
+      "lg": "0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.04)"
+    },
+    "space": [
+      "6px",
+      "14px",
+      "22px",
+      "34px",
+      "52px",
+      "78px",
+      "112px",
+      "160px"
+    ],
+    "maxWidth": "1440px",
+    "note": "圓角一律 0。紅色光暈（rgba(200,16,46,.45)）是強調用的，不是常態；平時只有 1px 極淡白框。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "120ms",
+      "base": "320ms",
+      "slow": "900ms"
+    },
+    "easing": {
+      "standard": "ease",
+      "enter": "cubic-bezier(.2,.9,.2,1.2)",
+      "exit": "ease-in"
+    },
+    "signature": "斬擊三連：bam-in（標題從大縮到定位並閃白）→ shake（畫面短促抖動）→ flash（全白一瞬）。這三個一起用才是這套的高潮演出，單用一個會不夠力。平時則有 petal-fall（花瓣飄落）與 ink-drip（墨滴）當環境動畫。",
+    "keyframes": "@keyframes ds-bam { 0% { transform: scale(2.4); opacity: 0 } 60% { transform: scale(.94); opacity: 1 } 100% { transform: none } }\n@keyframes ds-shake { 0%,100% { transform: none } 20% { transform: translate(-6px,3px) } 40% { transform: translate(5px,-4px) } 60% { transform: translate(-4px,-2px) } 80% { transform: translate(3px,4px) } }\n@keyframes ds-petal-fall { from { transform: translateY(-10%) rotate(0) } to { transform: translateY(110vh) rotate(320deg) } }",
+    "hover": "transform 位移 2px ＋ 底色轉椿紅，120ms。",
+    "reducedMotion": "取消 shake 與 flash（有光敏感風險），花瓣改為靜態裝飾。"
+  },
+  "surface": {
+    "pageBackground": "#f4ecd8",
+    "signature": "和紙底（.washi）＝ 兩層 radial-gradient 點紋（7px 與 13px 兩種間距錯位）＋ 一層上下暗角的 linear-gradient。點紋顏色是褐色系的 8% 與 5% 透明度，不是灰色。"
+  },
+  "components": {
+    "button": "墨底和紙字、字距 .25em、字重 700、方角、1px 極淡白框；hover 時 transform 位移並換椿紅底。",
+    "card": "和紙底、1px 金深框、方角；重點卡加紅色光暈。",
+    "heading": "直排或橫排皆可。橫排時標題前後各放一朵椿花或薔薇符號。",
+    "chip": "方角小札，椿紅或金色。",
+    "table": "無外框，1px 金深橫線；表頭楷書體。",
+    "callout": "墨底反白區塊，左邊一條椿紅粗邊。",
+    "dialogue": "視覺小說對話框：和紙底、楷書體（Klee One）、打字機游標，逐字顯示。"
+  },
+  "assets": {
+    "illustration": "大正浪漫插畫：濃烈的紅、細緻的線、和洋混搭的服裝。角色立繪為主。",
+    "icon": "椿花、薔薇、家紋、扇。實心單色。",
+    "texture": "和紙點紋（褐色系，非灰）、金箔、墨滴。",
+    "imagePrompt": "taisho romance illustration, camellia crimson and rose red, aged washi paper with warm brown speckle, gold leaf accents, art nouveau linework, elegant kimono character portrait, dramatic but restrained",
+    "audio": "三味線與鋼琴混搭。斬擊音要短促帶金屬尾韻，花瓣場景配風鈴。",
+    "ui": "對白用楷書體逐字顯示；重要抉擇用 bam-in 三連演出。紅色是情緒開關，平時要克制。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "方角、1px 邊框；紅色光暈用 Additive 外光暈貼圖。Klee One 與 Shippori Mincho B1 需匯入 SDF。",
+    "materials": "和紙高粗糙度；金色低粗糙度；紅色平塗。",
+    "postprocess": "Bloom 給紅與金；斬擊時用短促的 chromatic aberration 與白閃（注意光敏感警告）。"
+  },
+  "pptx": {
+    "titleFont": "Shippori Mincho B1 或 Noto Serif TC Black",
+    "bodyFont": "Noto Serif TC",
+    "bg": "#f4ecd8",
+    "ink": "#1a1310",
+    "accent": "#c8102e",
+    "accent2": "#c9a14a",
+    "layoutNotes": "和紙底加褐色點紋。標題字距拉到 .12em 以上，前後放椿花符號。強調頁改墨底反白配椿紅。按鈕與標籤一律方角、字距 .25em。"
+  },
+  "useFor": [
+    "大正或昭和題材遊戲",
+    "視覺小說介面",
+    "戲劇與展演主視覺",
+    "和風戀愛或懸疑",
+    "角色立繪展示頁"
+  ],
+  "avoid": [
+    "科技或商務簡報",
+    "兒童向內容",
+    "需要冷靜中性的文件"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "mario-8bit",
+  "category": "game",
+  "name": "8-bit 磚塊世界",
+  "nameEn": "Mario 8-bit",
+  "tagline": "NES 原始色票、4px 像素格、內陰影做出立體磚塊。所有動畫都用 steps()，不准平滑。",
+  "source": {
+    "from": "Claude Design 專案「mario風格個人網」",
+    "path": "_source/mario風格個人網/styles.css（原生設計系統）",
+    "extracted": "2026-08-10",
+    "note": "同系列另有「maro3個人網頁另一版」，是同一套的變體。"
+  },
+  "supportsDark": false,
+  "darkNote": "NES 色票本身就是固定的一組，天空藍是它的識別。改成深色會變成別的遊戲。夜間場景請改用 sky-deep #3858B8 當底。",
+  "defaultMode": "light",
+  "color": {
+    "light": {
+      "bg": "#5C94FC",
+      "bg2": "#3858B8",
+      "surface": "#FFF8E0",
+      "surface2": "#C8884C",
+      "ink": "#201810",
+      "ink2": "#5c3810",
+      "muted": "#4c2810",
+      "line": "#201810",
+      "accent": "#C84C0C",
+      "accent2": "#FCBC00",
+      "ok": "#00A800",
+      "warn": "#FCBC00",
+      "danger": "#C84C0C",
+      "info": "#5C94FC",
+      "onAccent": "#FFF8E0"
+    }
+  },
+  "extraColors": {
+    "skyDeep": "#3858B8",
+    "ground": "#00A800",
+    "groundDark": "#006800",
+    "dirt": "#A04830",
+    "dirtDark": "#682818",
+    "brickDark": "#7C2C0C",
+    "brickLight": "#E97840",
+    "goldDark": "#A87800",
+    "goldLight": "#FFE060",
+    "pipeLight": "#80D010",
+    "cloud": "#FFFFFF",
+    "pixel": "4px"
+  },
+  "semantics": null,
+  "type": {
+    "sans": "'DotGothic16', 'Press Start 2P', monospace",
+    "display": "'Press Start 2P', monospace",
+    "mono": "'VT323', 'DotGothic16', monospace",
+    "webfont": "https://fonts.googleapis.com/css2?family=Press+Start+2P&family=DotGothic16&family=VT323&display=swap",
+    "baseSize": "16px",
+    "leading": "1.6",
+    "scale": {
+      "h1": "28px",
+      "h2": "20px",
+      "h3": "14px",
+      "body": "16px",
+      "small": "12px",
+      "micro": "10px"
+    },
+    "tracking": {
+      "display": "2px",
+      "eyebrow": "2px",
+      "body": "0"
+    },
+    "weight": {
+      "display": "400",
+      "heading": "400",
+      "body": "400",
+      "strong": "400"
+    },
+    "note": "Press Start 2P 只有拉丁字母且沒有字重可調，中文一律用 DotGothic16。字級要小（10 到 28px），放大會糊掉像素。字重永遠是 400，粗體靠 text-shadow 描邊做。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "2px",
+      "lg": "24px 24px 8px 8px",
+      "pill": "50%"
+    },
+    "border": {
+      "width": "4px",
+      "style": "solid",
+      "color": "#201810"
+    },
+    "shadow": {
+      "sm": "inset 0 4px 0 #FFE060, inset 0 -4px 0 #A87800",
+      "md": "inset 0 6px 0 #E97840, inset 0 -6px 0 #7C2C0C, inset 6px 0 0 #E97840, inset -6px 0 0 #7C2C0C",
+      "lg": "32px 32px 0 #201810, -32px 32px 0 #201810"
+    },
+    "space": [
+      "4px",
+      "8px",
+      "12px",
+      "16px",
+      "32px",
+      "64px",
+      "128px",
+      "192px"
+    ],
+    "maxWidth": "none",
+    "note": "所有尺寸都是 4px（--pixel）的倍數，沒有例外。立體感全部用四邊 inset 陰影做：上與左打亮色、下與右打暗色。不要用模糊陰影。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "120ms",
+      "base": "300ms",
+      "slow": "1200ms"
+    },
+    "easing": {
+      "standard": "steps(2)",
+      "enter": "steps(4)",
+      "exit": "steps(2)",
+      "linear": "linear"
+    },
+    "signature": "一切都是 steps()。金幣旋轉 coin-spin 1.2s steps(4) infinite；按鈕回饋 transform .12s steps(2)；淡入 opacity .3s steps(4)。用 ease 就破功了。",
+    "keyframes": "@keyframes ds-coin-spin { 0%,100% { transform: scaleX(1) } 25% { transform: scaleX(.4) } 50% { transform: scaleX(.1) } 75% { transform: scaleX(.4) } }\n@keyframes ds-pop { 0% { transform: translateY(0) } 50% { transform: translateY(-16px) } 100% { transform: translateY(0) } }",
+    "hover": "元素往上跳 4px（一個像素單位），用 steps(2)。",
+    "reducedMotion": "停掉雲飄與金幣旋轉，保留按下回饋。"
+  },
+  "surface": {
+    "pageBackground": "#5C94FC",
+    "signature": "地面：128px 高的泥土帶，用 repeating-linear-gradient 畫 32px 磚縫再加兩顆 radial-gradient 小點當碎石。天空放白色純色雲塊（無漸層），水平緩慢飄移。"
+  },
+  "components": {
+    "button": "問號磚（qblock）造型：64×64、金底、4px 墨框、四邊 inset 立體陰影；按下時 transform 用 steps(2) 彈一下。",
+    "card": "木牌（sign）：#C8884C 底、4px 墨框、inset 上亮下暗，內文 Press Start 2P 10px、行高 1.6。",
+    "heading": "區域橫幅（zone-banner）：紙色字加五向 4px 墨色 text-shadow 做出像素描邊，字距 2px。",
+    "chip": "金幣：24×32、金底、4px 框、border-radius 2px，coin-spin 動畫 steps(4)。",
+    "table": "少用。要列資料就做成連續的木牌。",
+    "callout": "水管（pipe）造型：128px 寬、4px 框、inset 8px 亮綠當高光。",
+    "hud": "固定在左上、Press Start 2P 14px、紙色字加 4px 墨色偏移陰影，像記分板。"
+  },
+  "assets": {
+    "illustration": "NES 規格像素圖：限色、無反鋸齒、4px 網格對齊。放大時一律用 image-rendering: pixelated。",
+    "icon": "8×8 或 16×16 像素圖示，單像素線條。",
+    "texture": "磚縫、碎石點、雲塊，全部用 CSS 漸層畫，不用圖檔。",
+    "imagePrompt": "NES 8-bit pixel art, limited palette of sky blue, grass green, brick orange and gold, hard pixel edges, no anti-aliasing, 4px grid alignment, side-scrolling platformer scene",
+    "audio": "chiptune 方波與雜訊通道。跳躍、金幣、通關各一個短音，不要有殘響。",
+    "ui": "互動要有「可撞擊感」：點了會跳、會出金幣、會加分。把導覽做成關卡地圖比做成選單更貼合。"
+  },
+  "unity": {
+    "colorSpace": "Gamma（像素風不需要 Linear）",
+    "uiToolkit": "邊框 4px、圓角 0-2px；立體感用 9-slice 貼圖比 inset 陰影好做。字型 Press Start 2P 與 DotGothic16 匯入時 Filter Mode 設 Point、關閉 Compression。",
+    "materials": "Unlit、Point filter、無 mipmap。Pixels Per Unit 統一，不可各素材不同。",
+    "postprocess": "全部關閉。Bloom 與抗鋸齒會毀掉像素邊緣。"
+  },
+  "pptx": {
+    "titleFont": "Press Start 2P（英）／DotGothic16（中）",
+    "bodyFont": "DotGothic16",
+    "bg": "#5C94FC",
+    "ink": "#201810",
+    "accent": "#C84C0C",
+    "accent2": "#FCBC00",
+    "layoutNotes": "天空藍滿版底，下方 128px 泥土帶當頁尾。標題做成區域橫幅（紙色字加墨色像素描邊）。重點項目用問號磚或木牌承載。字級小（14 到 28pt），寧可多頁也不要放大字。所有元素座標對齊 4px 網格。"
+  },
+  "useFor": [
+    "像素風遊戲 UI",
+    "個人網頁與作品集",
+    "課程遊戲化介面",
+    "學生作業展示",
+    "懷舊主題活動"
+  ],
+  "avoid": [
+    "正式學術場合",
+    "需要細膩漸層的視覺",
+    "資訊密集的文件"
+  ]
+}

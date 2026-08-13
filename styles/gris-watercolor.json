@@ -1,0 +1,201 @@
+{
+  "id": "gris-watercolor",
+  "category": "game",
+  "name": "水彩由灰轉彩",
+  "nameEn": "GRIS Watercolor",
+  "emoji": "🎨",
+  "tagline": "紙張質感、極簡留白、優雅襯線。每個章節一個主色，從灰慢慢長出顏色。",
+  "source": {
+    "from": "Claude Design 專案「GRIS風格」與「GRIS風格 (Template)」",
+    "path": "_source/GRIS風格 (Template)/styles.css（原生設計系統，取較新的 Template 版）",
+    "extracted": "2026-08-10",
+    "note": "兩個專案幾乎相同，差別只在 ink-soft／ink-faint 與 eyebrow 字重。這裡採 Template 版。"
+  },
+  "useFor": [
+    "情緒向或藝術向遊戲",
+    "課程與賞析投影片",
+    "作品集",
+    "美術設定集",
+    "需要高級感的提案"
+  ],
+  "avoid": [
+    "資料密集的儀表板",
+    "熱鬧的活動文宣",
+    "需要強烈行動呼籲的頁面"
+  ],
+  "supportsDark": false,
+  "defaultMode": "light",
+  "darkNote": "紙張本身就是這套的主體。要暗場時不是反白，而是把章節主色換成低明度那一階。",
+  "color": {
+    "light": {
+      "bg": "#ece5d9",
+      "bg2": "#e3dbcc",
+      "surface": "#fffdf6",
+      "surface2": "#e3dbcc",
+      "ink": "#2c2823",
+      "ink2": "#564e43",
+      "muted": "#756c5e",
+      "line": "#d8cfbd",
+      "accent": "#2f7596",
+      "accent2": "#bd564a",
+      "ok": "#6f9266",
+      "warn": "#dbab44",
+      "danger": "#bd564a",
+      "info": "#9a948a",
+      "onAccent": "#fffdf6"
+    }
+  },
+  "extraColors": {
+    "paperDeep": "#e3dbcc",
+    "paperEdge": "#d8cfbd",
+    "bodyInk": "#443d34",
+    "chapterGrey": "#9a948a",
+    "chapterRed": "#bd564a",
+    "chapterGreen": "#6f9266",
+    "chapterBlue": "#2f7596",
+    "chapterYellow": "#dbab44",
+    "chapterSoft": "#b9b3a8",
+    "washBlue": "#7da8bd",
+    "washRose": "#d59289",
+    "washGold": "#e6c97e",
+    "washSage": "#a3bd9b"
+  },
+  "semantics": {
+    "grey": {
+      "meaning": "第一章：失色、起點",
+      "light": "#9a948a",
+      "dark": "#9a948a"
+    },
+    "red": {
+      "meaning": "第二章：憤怒、力量",
+      "light": "#bd564a",
+      "dark": "#bd564a"
+    },
+    "green": {
+      "meaning": "第三章：生長、希望",
+      "light": "#6f9266",
+      "dark": "#6f9266"
+    },
+    "blue": {
+      "meaning": "第四章：沉靜、深潛（GRIS 標誌色）",
+      "light": "#2f7596",
+      "dark": "#2f7596"
+    },
+    "yellow": {
+      "meaning": "第五章：光、完成",
+      "light": "#dbab44",
+      "dark": "#dbab44"
+    },
+    "note": "章節色靠 --c 與 --c-soft 兩個變數驅動整頁的水彩暈染與強調色。換章節只換這兩個值，其餘一律不動——這是這套風格的核心機制。"
+  },
+  "type": {
+    "sans": "'Noto Sans TC', system-ui, sans-serif",
+    "display": "'Noto Serif TC', 'Cormorant', Georgia, serif",
+    "mono": "'Cormorant', 'Noto Serif TC', Georgia, serif",
+    "webfont": "https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+TC:wght@300;400;500;700&family=Noto+Sans+TC:wght@400;500&display=swap",
+    "baseSize": "31px",
+    "leading": "1.72",
+    "scale": {
+      "h1": "132px",
+      "h2": "76px",
+      "h3": "44px",
+      "body": "31px",
+      "small": "23px",
+      "micro": "19px"
+    },
+    "tracking": {
+      "display": "0.02em",
+      "eyebrow": "0.34em",
+      "body": "0"
+    },
+    "weight": {
+      "display": "400",
+      "heading": "400",
+      "body": "300",
+      "strong": "500"
+    },
+    "note": "內文用 300 細襯線是這套優雅感的來源，不要加粗。eyebrow 與標籤用無襯線 500、字距拉到 .34em 大寫。數字與拉丁文用 Cormorant 斜體。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "2px",
+      "md": "5px 5px 0 0",
+      "lg": "8px",
+      "pill": "50%"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "#d8cfbd"
+    },
+    "shadow": {
+      "sm": "none",
+      "md": "none",
+      "lg": "0 30px 70px -34px rgba(50,42,34,.5)"
+    },
+    "space": [
+      "8px",
+      "16px",
+      "22px",
+      "32px",
+      "48px",
+      "72px",
+      "110px",
+      "150px"
+    ],
+    "maxWidth": "1920px",
+    "note": "幾乎沒有圓角也幾乎沒有陰影。分隔用 1px 紙緣色細線，或用 linear-gradient(90deg, 章節色, transparent) 的漸隱橫線。留白比任何裝飾都重要。"
+  },
+  "surface": {
+    "pageBackground": "#ece5d9",
+    "signature": "水彩暈染：用章節色的低透明度 radial-gradient 疊在紙面上，邊緣不規則。頁尾左右各一行無襯線大寫字距 .22em 的小字。1920×1080 版面，左右內距 150px。"
+  },
+  "components": {
+    "button": "極簡：無底色、僅 1px 章節色下底線，hover 時底線加粗。",
+    "card": "不用卡片。要分區就用 1px 紙緣色橫線與大量留白。",
+    "heading": "h2 上方一行 eyebrow：無襯線 500、29px、字距 .34em、大寫、章節色，左邊帶一段短橫線。",
+    "chip": "少用。需要時做成無框的小字標籤。",
+    "table": "fact-row 兩欄式：左欄 230px 無襯線大寫小標（章節色），右欄襯線正文，行間 1px 紙緣線分隔。",
+    "callout": "用 lede 大字（38px 襯線 300）取代框線提示框。",
+    "statNum": "大數字用 Cormorant 300、152px、章節色，下方配無襯線大寫標籤。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "300ms",
+      "base": "700ms",
+      "slow": "1600ms"
+    },
+    "easing": {
+      "standard": "ease-out",
+      "enter": "cubic-bezier(.16,1,.3,1)",
+      "exit": "ease-in"
+    },
+    "signature": "水彩暈開（bleed）：色塊以 blur 與 scale 緩慢擴散，配合文字分層淡入（rise1 到 rise5，每層延遲 120ms）。環境動畫（雲飄、草搖、光點浮動）要慢到幾乎察覺不到。",
+    "keyframes": "@keyframes ds-bleed { from { opacity: 0; transform: scale(.92); filter: blur(18px) } to { opacity: .55; transform: none; filter: blur(10px) } }\n@keyframes ds-rise { from { opacity: 0; transform: translateY(26px) } to { opacity: 1; transform: none } }",
+    "hover": "幾乎不做 hover 效果。互動元素只改文字顏色。",
+    "reducedMotion": "全部改為最終狀態直接顯示。原專案有寫「進場動畫安全網」：投影片成為作用中之後補上 .revealed class 直接套最終狀態，避免截圖或背景分頁時卡在 0% 隱藏幀——這個處理要一併帶走。"
+  },
+  "assets": {
+    "illustration": "水彩、色鉛筆、留白剪影。人物小、場景大，靠尺度對比說話。",
+    "icon": "幾乎不用圖示。必要時用 1px 線稿。",
+    "texture": "紙纖維與水彩暈染邊緣。避免顆粒雜訊（那是印刷感，不是水彩感）。",
+    "imagePrompt": "watercolor illustration on textured paper, muted desaturated palette slowly gaining colour, tiny figure in vast minimal landscape, soft bleeding edges, generous negative space, elegant and melancholic, GRIS-like art direction",
+    "audio": "鋼琴與弦樂單音，長殘響。UI 幾乎無音效，只有極輕的紙張摩擦聲。",
+    "ui": "一頁一個重點，字級落差極大（132px 對 31px）。資訊少到讓人願意停下來看。"
+  },
+  "unity": {
+    "colorSpace": "Linear（必要，水彩疊色才不會濁）",
+    "uiToolkit": "圓角極小、1px 邊框；水彩暈染用貼圖或 shader，不要用 UI Toolkit 硬疊。Cormorant 需匯入 SDF。",
+    "materials": "霧面、低飽和；水彩效果靠貼圖與 alpha 疊加。",
+    "postprocess": "極輕 Bloom、輕微色差、紙張紋理 overlay。禁止銳利化。"
+  },
+  "pptx": {
+    "titleFont": "Noto Serif TC Light（中）／Cormorant（英與數字）",
+    "bodyFont": "Noto Serif TC Light",
+    "bg": "#ece5d9",
+    "ink": "#2c2823",
+    "accent": "#2f7596",
+    "accent2": "#bd564a",
+    "layoutNotes": "1920×1080，左右內距 150px、頁尾 64px。每個章節換一個主色（灰→紅→綠→青→黃），主色驅動 eyebrow、橫線漸隱與大數字。內文襯線 300 字重、31pt、行高 1.72。留白至少佔版面一半，不要塞滿。"
+  }
+}

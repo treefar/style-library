@@ -1,0 +1,456 @@
+{
+  "generated": "由 tools/build.mjs 產生",
+  "count": 20,
+  "categories": [
+    {
+      "key": "doc",
+      "label": "文件與介面",
+      "note": "從既有作品逆向抽取，色值都實際用過",
+      "count": 8
+    },
+    {
+      "key": "game",
+      "label": "遊戲題材",
+      "note": "來自 claude.ai Claude Design 專案的原生設計系統",
+      "count": 12
+    }
+  ],
+  "styles": [
+    {
+      "id": "comic-edition",
+      "category": "doc",
+      "name": "漫畫特刊",
+      "nameEn": "Comic Edition",
+      "emoji": "💥",
+      "tagline": "美式漫畫分格加網點紙。黑框粗、對比強、看得見聲音。",
+      "useFor": [
+        "活動網頁",
+        "招生文宣",
+        "社群貼文圖",
+        "熱血向遊戲 UI",
+        "學生作品展"
+      ],
+      "avoid": [
+        "長篇論文",
+        "資料密集儀表板",
+        "需要冷靜語氣的行政文件"
+      ],
+      "supportsDark": false,
+      "source": "樹德動遊系網 COMIC EDITION"
+    },
+    {
+      "id": "dashboard-indigo",
+      "category": "doc",
+      "name": "靛藍儀表板",
+      "nameEn": "Dashboard Indigo",
+      "emoji": "🚦",
+      "tagline": "淺藍灰底、靛紫主色、柔和陰影與 14px 圓角。紅黃綠燈是核心語彙。",
+      "useFor": [
+        "系統規劃書",
+        "產品提案",
+        "進度追蹤與管理介面",
+        "教學平台前台",
+        "路線圖與里程碑頁"
+      ],
+      "avoid": [
+        "需要強烈個性的主視覺",
+        "遊戲內 UI"
+      ],
+      "supportsDark": true,
+      "source": "遊戲專題進度控管系統規劃書"
+    },
+    {
+      "id": "klein-blue",
+      "category": "doc",
+      "name": "克萊因藍",
+      "nameEn": "Klein Blue",
+      "emoji": "🔷",
+      "tagline": "整片國際克萊因藍配橘與黃。零圓角、超粗字、直角色塊。最有膽的一套。",
+      "useFor": [
+        "演講主視覺",
+        "展覽與海報",
+        "品牌提案",
+        "宣言型單頁",
+        "作品集封面"
+      ],
+      "avoid": [
+        "長篇閱讀",
+        "資料表格密集頁",
+        "需要多層次資訊的儀表板"
+      ],
+      "supportsDark": false,
+      "source": "AI 與互動媒體特論投影片 版型 C"
+    },
+    {
+      "id": "midnight-lab",
+      "category": "doc",
+      "name": "深夜實驗室",
+      "nameEn": "Midnight Lab",
+      "emoji": "🧪",
+      "tagline": "深藍底、薄荷綠螢光、等寬字與座標網格。技術感但不冰冷。",
+      "useFor": [
+        "技術簡報",
+        "工具與系統介面",
+        "開發者文件",
+        "科幻或賽博題材遊戲 UI",
+        "資料儀表板"
+      ],
+      "avoid": [
+        "需要溫暖親切感的招生文宣",
+        "兒童向內容",
+        "紙本印刷（深底吃墨）"
+      ],
+      "supportsDark": true,
+      "source": "AI 與互動媒體特論投影片 版型 A"
+    },
+    {
+      "id": "paper-journal",
+      "category": "doc",
+      "name": "紙上期刊",
+      "nameEn": "Paper Journal",
+      "emoji": "📖",
+      "tagline": "米色紙、森綠與磚紅、明體標題。學術場合最不會出事的一套。",
+      "useFor": [
+        "課程投影片",
+        "論文與研究計畫",
+        "系務正式文件",
+        "研討會海報",
+        "書面報告"
+      ],
+      "avoid": [
+        "需要熱鬧氣氛的招生活動",
+        "動作遊戲 UI"
+      ],
+      "supportsDark": true,
+      "source": "AI 與互動媒體特論 18 週投影片 版型 B ＋ 課程總覽頁"
+    },
+    {
+      "id": "pipeline-teal",
+      "category": "doc",
+      "name": "管線青",
+      "nameEn": "Pipeline Teal",
+      "emoji": "🛠️",
+      "tagline": "青綠主色配四色語意軌道。專門畫流程：本地／雲端／把關／分家一眼分得出來。",
+      "useFor": [
+        "流程圖與管線圖",
+        "技術選型對照",
+        "多路線比較",
+        "開發文件",
+        "決策樹與檢查清單"
+      ],
+      "avoid": [
+        "情感訴求的主視覺",
+        "只有單一線性內容的短頁"
+      ],
+      "supportsDark": true,
+      "source": "AI 影片一條龍製作管線圖"
+    },
+    {
+      "id": "rpg-window",
+      "category": "doc",
+      "name": "RPG 訊息視窗",
+      "nameEn": "RPG Window",
+      "emoji": "⚔️",
+      "tagline": "金褐描邊的深色訊息框，等寬字標題與閃爍游標。工具文件也能有角色。",
+      "useFor": [
+        "工具與套件使用手冊",
+        "遊戲內說明與 Wiki",
+        "開發日誌",
+        "遊戲企劃書",
+        "教學文件"
+      ],
+      "avoid": [
+        "正式學術論文",
+        "行政公文"
+      ],
+      "supportsDark": true,
+      "source": "RPG Maker Hub 使用手冊"
+    },
+    {
+      "id": "spec-console",
+      "category": "doc",
+      "name": "規格控制台",
+      "nameEn": "Spec Console",
+      "emoji": "🎛️",
+      "tagline": "冷灰底、靛紫主色、14px 小字。資訊密度最高，狀態同時用顏色與形狀編碼。",
+      "useFor": [
+        "工具介面",
+        "設定與挑選器",
+        "相容性與清單比對",
+        "後台管理",
+        "資料密集的操作頁"
+      ],
+      "avoid": [
+        "主視覺與海報",
+        "需要情緒感染力的頁面",
+        "投影片封面"
+      ],
+      "supportsDark": true,
+      "source": "Unity Project Composer"
+    },
+    {
+      "id": "capcom-codex",
+      "category": "game",
+      "name": "典籍金箔",
+      "nameEn": "Capcom Codex",
+      "emoji": "📜",
+      "tagline": "羊皮紙配金箔線框，Cinzel 大寫襯線加紋章徽記。卡普空式的中世紀典籍派頭。",
+      "useFor": [
+        "奇幻或中世紀題材遊戲 UI",
+        "設定集與圖鑑",
+        "正式感的學術投影片",
+        "角色檔案卡",
+        "獎項與證書"
+      ],
+      "avoid": [
+        "科幻與賽博題材",
+        "兒童向內容",
+        "需要輕快感的活動文宣"
+      ],
+      "supportsDark": true,
+      "source": "Claude Design 專案「卡普空風格」"
+    },
+    {
+      "id": "crt-console",
+      "category": "game",
+      "name": "CRT 主機介面",
+      "nameEn": "Subway Nocturne / CRT Console",
+      "emoji": "📺",
+      "tagline": "像素 RPG 主機介面，一套骨架四種題材皮膚。掃描線、4x 像素、打字機對白。",
+      "useFor": [
+        "像素 RPG 的 HUD 與選單",
+        "遊戲內主機介面（血量、道具、地圖、對話）",
+        "多題材共用一套 UI 骨架",
+        "復古遊戲教學 demo",
+        "遊戲企劃的介面提案"
+      ],
+      "avoid": [
+        "正式文件與投影片",
+        "需要高解析度精緻感的場合",
+        "非遊戲類網頁"
+      ],
+      "supportsDark": false,
+      "source": "Claude Design 專案「動物森友會遊戲介面」→ 成品《地下鐵之夜 SUBWAY NOCTURNE》"
+    },
+    {
+      "id": "gris-watercolor",
+      "category": "game",
+      "name": "水彩由灰轉彩",
+      "nameEn": "GRIS Watercolor",
+      "emoji": "🎨",
+      "tagline": "紙張質感、極簡留白、優雅襯線。每個章節一個主色，從灰慢慢長出顏色。",
+      "useFor": [
+        "情緒向或藝術向遊戲",
+        "課程與賞析投影片",
+        "作品集",
+        "美術設定集",
+        "需要高級感的提案"
+      ],
+      "avoid": [
+        "資料密集的儀表板",
+        "熱鬧的活動文宣",
+        "需要強烈行動呼籲的頁面"
+      ],
+      "supportsDark": false,
+      "source": "Claude Design 專案「GRIS風格」與「GRIS風格 (Template)」"
+    },
+    {
+      "id": "jp-classic-gold",
+      "category": "game",
+      "name": "墨金古典",
+      "nameEn": "JP Classic Gold",
+      "emoji": "⛩️",
+      "tagline": "墨色底配金與朱銅，毛筆漢字標題加等寬字機構感。日式古典 RPG 的正統派頭。",
+      "useFor": [
+        "日式古典 RPG UI",
+        "劇本與世界觀設定集",
+        "和風題材投影片",
+        "遊戲企劃書",
+        "武俠或時代劇"
+      ],
+      "avoid": [
+        "現代商務簡報",
+        "兒童向明亮內容",
+        "西式科幻"
+      ],
+      "supportsDark": true,
+      "source": "Claude Design 專案「日式古典遊戲風」"
+    },
+    {
+      "id": "mario-8bit",
+      "category": "game",
+      "name": "8-bit 磚塊世界",
+      "nameEn": "Mario 8-bit",
+      "emoji": "🍄",
+      "tagline": "NES 原始色票、4px 像素格、內陰影做出立體磚塊。所有動畫都用 steps()，不准平滑。",
+      "useFor": [
+        "像素風遊戲 UI",
+        "個人網頁與作品集",
+        "課程遊戲化介面",
+        "學生作業展示",
+        "懷舊主題活動"
+      ],
+      "avoid": [
+        "正式學術場合",
+        "需要細膩漸層的視覺",
+        "資訊密集的文件"
+      ],
+      "supportsDark": false,
+      "source": "Claude Design 專案「mario風格個人網」"
+    },
+    {
+      "id": "muse-dash",
+      "category": "game",
+      "name": "糖果流行",
+      "nameEn": "Muse Dash / Candy Pop",
+      "emoji": "🍬",
+      "tagline": "二次元節奏遊戲的繽紛感。泡泡糖粉配薄荷青，粗墨框加 7px 實心陰影，圓角大到 34px。",
+      "useFor": [
+        "音樂或節奏遊戲 UI",
+        "學生向活潑投影片",
+        "招生與社群圖",
+        "休閒手遊介面",
+        "貼紙塗鴉風網頁"
+      ],
+      "avoid": [
+        "學術論文",
+        "正式公文",
+        "恐怖或嚴肅題材"
+      ],
+      "supportsDark": false,
+      "source": "Claude Design 專案「muse dash風格」"
+    },
+    {
+      "id": "rustport-night",
+      "category": "game",
+      "name": "鏽港夜行",
+      "nameEn": "Rustport Night",
+      "emoji": "🏮",
+      "tagline": "暖橘燈火配深紫夜色，奶油色 3px 描邊框。高解析像素 JRPG 的完整 HUD。",
+      "useFor": [
+        "像素 JRPG 的遊戲內 HUD",
+        "對話系統與分支選項介面",
+        "背包與道具欄",
+        "溫暖末世或港口題材",
+        "視覺小說的遊戲化介面"
+      ],
+      "avoid": [
+        "正式文件",
+        "冷色科技題材",
+        "需要大量文字閱讀的頁面"
+      ],
+      "supportsDark": false,
+      "source": "Claude Design 專案「風來之國風格遊戲介面」→ 成品《鏽港夜行 Pixel RPG Interface》"
+    },
+    {
+      "id": "sumi-getsufuu",
+      "category": "game",
+      "name": "和紙墨繪",
+      "nameEn": "Sumi-e Getsufuu",
+      "emoji": "🏮",
+      "tagline": "朱紅、金與和紙纖維。紙底三態可切換：生紙、墨夜、血月。書法體標題。",
+      "useFor": [
+        "和風動作或忍者題材遊戲",
+        "妖怪與民俗題材",
+        "劇本與設定集",
+        "祭典活動視覺",
+        "日式恐怖"
+      ],
+      "avoid": [
+        "科技產品簡報",
+        "西式奇幻",
+        "兒童向明亮內容"
+      ],
+      "supportsDark": true,
+      "source": "Claude Design 專案「月風魔傳-不朽之月」"
+    },
+    {
+      "id": "thirteenth-frame",
+      "category": "game",
+      "name": "第十三格",
+      "nameEn": "The Thirteenth Frame",
+      "emoji": "🕯️",
+      "tagline": "暗底冷光青配暖金，金萱襯線加細顆粒。安靜到讓人不安的視覺小說調性。",
+      "useFor": [
+        "視覺小說與敘事遊戲",
+        "心理恐怖題材",
+        "劇本朗讀與試片",
+        "沉靜的專題簡報",
+        "文學向作品集"
+      ],
+      "avoid": [
+        "兒童向內容",
+        "熱鬧的活動宣傳",
+        "需要高資訊密度的儀表板"
+      ],
+      "supportsDark": true,
+      "source": "Claude Design 專案「恐怖風投影片」"
+    },
+    {
+      "id": "tsubaki-rose",
+      "category": "game",
+      "name": "薔薇與椿",
+      "nameEn": "Tsubaki & Rose",
+      "emoji": "🌺",
+      "tagline": "椿紅配和紙金，楷書體與墨滴動畫。大正浪漫的濃烈與克制。",
+      "useFor": [
+        "大正或昭和題材遊戲",
+        "視覺小說介面",
+        "戲劇與展演主視覺",
+        "和風戀愛或懸疑",
+        "角色立繪展示頁"
+      ],
+      "avoid": [
+        "科技或商務簡報",
+        "兒童向內容",
+        "需要冷靜中性的文件"
+      ],
+      "supportsDark": true,
+      "source": "Claude Design 專案「薔薇與樁風格遊戲介面」"
+    },
+    {
+      "id": "urban-legend",
+      "category": "game",
+      "name": "怪異事件簿",
+      "nameEn": "Urban Legend Dossier",
+      "emoji": "🔦",
+      "tagline": "深黑配血紅與螢光綠，雜訊與掃描線可調。三套主題：現場、檔案、賽博。",
+      "useFor": [
+        "都市傳說或懸疑調查遊戲",
+        "恐怖題材 UI",
+        "檔案與線索介面",
+        "校園怪談企劃",
+        "推理類教學素材"
+      ],
+      "avoid": [
+        "招生與正式行政文件",
+        "兒童向內容",
+        "輕鬆的活動宣傳"
+      ],
+      "supportsDark": true,
+      "source": "Claude Design 專案「都市傳說解體中心遊戲風格模版」"
+    },
+    {
+      "id": "witch-night",
+      "category": "game",
+      "name": "夜巫金光",
+      "nameEn": "Night Witch",
+      "emoji": "🌙",
+      "tagline": "深藍紫夜色配月光羊皮與金線光暈。藥草綠、藥水粉、魔法青三支輔色。",
+      "useFor": [
+        "奇幻或魔女題材遊戲 UI",
+        "道具與配方介面",
+        "繪本風網頁",
+        "設定集",
+        "夜間主題的活動頁"
+      ],
+      "avoid": [
+        "需要明亮輕快感的招生文宣",
+        "資料密集的表格頁",
+        "科技感題材"
+      ],
+      "supportsDark": true,
+      "source": "Claude Design 專案「林中小女巫風格遊戲介面」"
+    }
+  ]
+}

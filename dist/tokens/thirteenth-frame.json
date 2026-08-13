@@ -1,0 +1,165 @@
+{
+  "id": "thirteenth-frame",
+  "category": "game",
+  "name": "第十三格",
+  "nameEn": "The Thirteenth Frame",
+  "tagline": "暗底冷光青配暖金，金萱襯線加細顆粒。安靜到讓人不安的視覺小說調性。",
+  "source": {
+    "from": "Claude Design 專案「恐怖風投影片」",
+    "path": "_source/恐怖風投影片/styles.css（原生設計系統，〈第十三格〉視覺小說樣式）",
+    "extracted": "2026-08-10"
+  },
+  "supportsDark": true,
+  "darkNote": "沒有淺色版，暗場是這套的前提。主色（冷光青／暖金／血紅）可透過 Tweaks 切換，但底色永遠是近黑。",
+  "defaultMode": "dark",
+  "color": {
+    "dark": {
+      "bg": "#0a0a12",
+      "bg2": "#050509",
+      "surface": "#12121c",
+      "surface2": "#1a1420",
+      "ink": "#e8e4d8",
+      "ink2": "#a8a49a",
+      "muted": "#7a766e",
+      "line": "rgba(232, 228, 216, 0.3)",
+      "accent": "#8fb8c8",
+      "accent2": "#c9a961",
+      "ok": "#8fb8c8",
+      "warn": "#c9a961",
+      "danger": "#8b1a1a",
+      "info": "#a8a49a",
+      "onAccent": "#0a0a12"
+    }
+  },
+  "extraColors": {
+    "bgDeep": "#050509",
+    "inkGhost": "rgba(232, 228, 216, 0.3)",
+    "accentSoft": "rgba(143, 184, 200, 0.15)",
+    "coverGlow": "#1a1420",
+    "grainIntensity": "0.12"
+  },
+  "semantics": null,
+  "type": {
+    "sans": "'Noto Sans TC', 'PingFang TC', sans-serif",
+    "display": "'jf-jinxuan-std', 'jf 金萱', 'JinXuan', 'Noto Serif TC', 'PingFang TC', serif",
+    "mono": "ui-monospace, 'SF Mono', Menlo, Consolas, monospace",
+    "latin": "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+    "webfont": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif+TC:wght@300;400;500&display=swap",
+    "baseSize": "19px",
+    "leading": "1.85",
+    "scale": {
+      "h1": "64px",
+      "h2": "40px",
+      "h3": "24px",
+      "body": "19px",
+      "small": "15px",
+      "micro": "14px"
+    },
+    "tracking": {
+      "display": "0.08em",
+      "eyebrow": "0.18em",
+      "body": "0.02em"
+    },
+    "weight": {
+      "display": "400",
+      "heading": "400",
+      "body": "400",
+      "strong": "500"
+    },
+    "note": "中文用金萱（jf-jinxuan-std，本地字型，沒裝會退回 Noto Serif TC），英文用 Cormorant Garamond。整套沒有粗體標題——字重最高 500，靠字距與留白建立層次。英文封面字距可以拉到 0.6em。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "rgba(232, 228, 216, 0.3)"
+    },
+    "shadow": {
+      "sm": "none",
+      "md": "none",
+      "lg": "0 40px 120px rgba(0,0,0,.7)"
+    },
+    "space": [
+      "8px",
+      "14px",
+      "16px",
+      "24px",
+      "48px",
+      "64px",
+      "96px",
+      "140px"
+    ],
+    "maxWidth": "1440px",
+    "note": "方角、無陰影。分隔一律用 1px 的 ink-ghost 細線（30% 透明度的米白）。留白極大，一頁只放一件事。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "300ms",
+      "base": "800ms",
+      "slow": "2000ms"
+    },
+    "easing": {
+      "standard": "ease",
+      "enter": "cubic-bezier(.16,1,.3,1)",
+      "exit": "ease-in"
+    },
+    "signature": "所有轉場都慢到接近靜止。文字淡入 800ms、場景轉換 2000ms。恐懼來自「等待」與「太安靜」，不是來自快速動作。唯一的快動作是驚嚇時的瞬間切黑（80ms）。",
+    "keyframes": "@keyframes ds-fade-slow { from { opacity: 0 } to { opacity: 1 } }\n@keyframes ds-flicker { 0%,96%,100% { opacity: 1 } 97% { opacity: .3 } 98% { opacity: .9 } 99% { opacity: .4 } }",
+    "hover": "只改文字或框線顏色，300ms，不做位移。",
+    "reducedMotion": "關閉 flicker（光敏感），淡入縮短為 200ms。"
+  },
+  "surface": {
+    "pageBackground": "#0a0a12",
+    "signature": "封面用 radial-gradient(ellipse at center, #1a1420 0%, #0a0a12 40%, #050509 100%) 做出中央微光。整頁疊 0.12 強度的顆粒（grain），這個數值不要調高，太明顯就變成雜訊而不是氛圍。"
+  },
+  "components": {
+    "button": "方角、1px ghost 線框、透明底、字距 .18em；hover 時框線轉冷光青。",
+    "card": "少用卡片。要分區就用細線與留白。",
+    "heading": "頁首固定放一組 meta：等寬字 14px、字距 .18em，格式為「編號（冷光青）— 40px 細橫線 — 總數（60% 透明）｜ 分類標籤（大寫，左邊一條 1px 分隔線）」。",
+    "chip": "極簡標籤，1px 框、無底色。",
+    "table": "無外框，僅 ghost 細線；表頭用等寬字大寫。",
+    "callout": "冷光青 15% 透明度的底 ＋ 左邊 1px 青線。",
+    "dialogue": "視覺小說對白：金萱襯線、行高 1.85、逐字顯示，說話者名稱用暖金色小字置於上方。"
+  },
+  "assets": {
+    "illustration": "高對比黑白照片或單色插圖，大量陰影。人臉要不完整（切邊、失焦、背光）。",
+    "icon": "幾乎不用。必要時用細線稿或標點符號。",
+    "texture": "0.12 強度細顆粒（必要）、極輕的暗角。不要用血跡或蜘蛛網這種廉價恐怖符號。",
+    "imagePrompt": "psychological horror visual novel background, near-black composition, single cold cyan light source, warm gold candle accent, fine film grain, high contrast shadow, empty room, unsettling stillness, no gore",
+    "audio": "環境底噪與長殘響。恐怖來自「聲音突然消失」而不是尖叫。翻頁與腳步聲要極輕。",
+    "ui": "一頁一句話。留白與等待時間本身就是演出的一部分，不要為了填滿版面而加內容。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "方角、1px 邊框；金萱是本地商用字型，Unity 專案要確認授權後才嵌入 SDF，否則退 Noto Serif TC。",
+    "materials": "全霧面、低反射。光源少而集中。",
+    "postprocess": "film grain（0.12 對應約 Unity 的 0.15 intensity）、重 vignette、輕微色差。Bloom 極低，只讓單一光源微微暈開。"
+  },
+  "pptx": {
+    "titleFont": "金萱（若未安裝則 Noto Serif TC Light）",
+    "bodyFont": "Noto Serif TC Light",
+    "bg": "#0a0a12",
+    "ink": "#e8e4d8",
+    "accent": "#8fb8c8",
+    "accent2": "#c9a961",
+    "layoutNotes": "近黑底。每頁左上放 meta 列（編號—橫線—總數｜分類）。封面用中央微光的 radial-gradient 配 0.6em 字距的英文標題。一頁一句話，字級 40pt 以上，其餘全是留白。列印幾乎不可行，投影專用。"
+  },
+  "useFor": [
+    "視覺小說與敘事遊戲",
+    "心理恐怖題材",
+    "劇本朗讀與試片",
+    "沉靜的專題簡報",
+    "文學向作品集"
+  ],
+  "avoid": [
+    "兒童向內容",
+    "熱鬧的活動宣傳",
+    "需要高資訊密度的儀表板"
+  ]
+}

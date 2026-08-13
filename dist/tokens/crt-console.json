@@ -1,0 +1,168 @@
+{
+  "id": "crt-console",
+  "category": "game",
+  "name": "CRT 主機介面",
+  "nameEn": "Subway Nocturne / CRT Console",
+  "tagline": "像素 RPG 主機介面，一套骨架四種題材皮膚。掃描線、4x 像素、打字機對白。",
+  "source": {
+    "from": "Claude Design 專案「動物森友會遊戲介面」→ 成品《地下鐵之夜 SUBWAY NOCTURNE》",
+    "path": "_source/動物森友會遊戲介面/game-data.jsx（THEMES 四套色票）、game-screens.jsx（元件）、tweaks-panel.jsx",
+    "extracted": "2026-08-11",
+    "note": "專案名叫動物森友會，但成品不是動森風。Claude 判斷「愛心血量、便當、地下鐵地圖、CRT 像素風跟動森的溫和生活感差距很大」，改做原創的像素 RPG 主機介面，再用四種題材皮膚做跨風格探索。命名以成品為準。"
+  },
+  "supportsDark": false,
+  "darkNote": "四套皮膚全部是深色底。這是 CRT 螢幕的前提，沒有淺色版。",
+  "defaultMode": "dark",
+  "color": {
+    "dark": {
+      "bg": "#0d1024",
+      "bg2": "#161a36",
+      "surface": "#1e2447",
+      "surface2": "#242a52",
+      "ink": "#e8ecff",
+      "ink2": "#8b93c9",
+      "muted": "#8b93c9",
+      "line": "#3d4680",
+      "accent": "#ff4d6d",
+      "accent2": "#4ad9d9",
+      "ok": "#4ad9d9",
+      "warn": "#ffcf5c",
+      "danger": "#ff4d6d",
+      "info": "#2c6f8f",
+      "onAccent": "#0d1024"
+    }
+  },
+  "extraColors": {
+    "gold": "#ffcf5c",
+    "floor": "#2a3060",
+    "floor2": "#242a52",
+    "wall": "#3d4680",
+    "prop": "#3a2f6b",
+    "water": "#2c6f8f",
+    "pixel": "4px"
+  },
+  "semantics": null,
+  "type": {
+    "sans": "'Noto Sans TC', 'DotGothic16', sans-serif",
+    "display": "'DotGothic16', 'Noto Sans TC', monospace",
+    "mono": "'DotGothic16', monospace",
+    "webfont": "https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+TC:wght@400;700&display=swap",
+    "baseSize": "16px",
+    "leading": "1.6",
+    "scale": {
+      "h1": "72px",
+      "h2": "20px",
+      "h3": "18px",
+      "body": "16px",
+      "small": "13px",
+      "micro": "11px"
+    },
+    "tracking": {
+      "display": "0.1em",
+      "eyebrow": "0.3em",
+      "body": "0"
+    },
+    "weight": {
+      "display": "400",
+      "heading": "700",
+      "body": "400",
+      "strong": "700"
+    },
+    "note": "DotGothic16 有完整日文與部分漢字，是這套能做中文像素介面的關鍵（Press Start 2P 沒有 CJK）。字級固定在 11 到 20px 之間，只有標題畫面用 72px。`-webkit-font-smoothing: none` 與 `image-rendering: pixelated` 兩行不能省，省了字就變糊。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "pill": "0"
+    },
+    "border": {
+      "width": "3px",
+      "style": "solid",
+      "color": "var(--ds-line)"
+    },
+    "shadow": {
+      "sm": "0 0 0 3px var(--ds-bg)",
+      "md": "0 0 12px var(--ds-accent)",
+      "lg": "0 0 0 3px var(--ds-bg), 3px 3px 0 3px rgba(0,0,0,.45)"
+    },
+    "space": [
+      "4px",
+      "8px",
+      "12px",
+      "16px",
+      "24px",
+      "32px",
+      "48px",
+      "64px"
+    ],
+    "maxWidth": "none",
+    "note": "圓角一律 0，沒有例外（borderRadius:0 是原始碼裡明寫的）。所有尺寸都是 4px（--pixel）倍數。選單選中狀態＝邊框從 dim 換成 gold，不是換底色。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "120ms",
+      "base": "250ms",
+      "slow": "350ms"
+    },
+    "easing": {
+      "standard": "steps(4)",
+      "enter": "steps(8)",
+      "exit": "steps(4)"
+    },
+    "signature": "打字機對白（預設 28ms 一字，可調）＋ 所有數值條變化用 steps()：width .35s steps(8)、opacity .25s steps(4)。沒有任何平滑補間，這是 CRT 感的關鍵。",
+    "keyframes": "@keyframes ds-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }",
+    "hover": "邊框換色，無位移。",
+    "reducedMotion": "打字機改為整段直接顯示；bob 停止。"
+  },
+  "surface": {
+    "pageBackground": "#05060b",
+    "signature": "雙層網格地板：repeating-linear-gradient(0deg, transparent 0 38px, panel 38px 40px) 加上 repeating-linear-gradient(90deg, transparent 0 78px, accent2+透明度 78px 80px)。橫向 40px、縱向 80px 的不對稱網格，是這套空間感的來源。"
+  },
+  "components": {
+    "button": "3px 邊框、圓角 0、無底色；選中時邊框換 gold 並加 0 0 12px accent 的光暈。",
+    "card": "面板：panel 底、3px 邊框、外加 0 0 0 3px bg 的外框，做出雙層畫面感。",
+    "heading": "標題畫面用 72px 像素字，英文副標大寫加 0.3em 字距、accent2 色。",
+    "chip": "方角小標籤，11px、dim 色。",
+    "table": "不用表格。清單用 2px 邊框的列，選中換 gold。",
+    "callout": "對話框：panel 底、3px 邊框，文字打字機逐字顯示（預設 28ms 一字）。",
+    "hearts": "愛心血量：像素心形 sprite 逐顆顯示，空心用 dim 色。這是這套的識別元件。",
+    "sprite": "像素圖系統：用字串矩陣（'..222...' 這種）配 box-shadow 逐點畫出，px 預設 4。不需要圖檔，改字串就改圖。"
+  },
+  "assets": {
+    "illustration": "字串矩陣像素圖（8×8 或 10×10），限色 4 到 5 色，對齊 4px 網格。",
+    "icon": "同上，8×8 像素。心形、金幣、鑰匙、便當是既有素材。",
+    "texture": "掃描線（CRT 強度可調，預設 60%）、雙層網格地板。",
+    "imagePrompt": "16-bit JRPG interface mockup, CRT scanlines, deep indigo night palette with coral red and cyan accents, pixel font UI panels with 3px borders, heart containers, dialogue box with portrait, no anti-aliasing",
+    "audio": "chiptune 方波。對話逐字有細碎音、確認低音、取消高音。CRT 開機可加一聲短促的高頻。",
+    "ui": "四套皮膚共用同一份版面與同一組互動；換題材只換 13 色與文案，不改結構。這是這套最值錢的地方——一套 UI 撐四種遊戲。"
+  },
+  "unity": {
+    "colorSpace": "Gamma",
+    "uiToolkit": "邊框 3px、圓角 0；像素字型匯入時 Filter Mode 設 Point、關閉 Compression。四套皮膚做成四個 USS variable set 或 ScriptableObject 色票，執行期切換。",
+    "materials": "Unlit、Point filter、無 mipmap。",
+    "postprocess": "只加掃描線（custom pass 或 overlay 貼圖），關閉 Bloom 與抗鋸齒。"
+  },
+  "pptx": {
+    "titleFont": "DotGothic16",
+    "bodyFont": "Noto Sans TC",
+    "bg": "#0d1024",
+    "ink": "#e8ecff",
+    "accent": "#ff4d6d",
+    "accent2": "#4ad9d9",
+    "layoutNotes": "深藍底加雙層網格。標題用像素字，英文副標大寫加寬字距。做遊戲介面提案時，一頁一個畫面（HUD／背包／對話／地圖），並列出四套皮膚色票對照。列印會失去掃描線效果，投影用為主。"
+  },
+  "useFor": [
+    "像素 RPG 的 HUD 與選單",
+    "遊戲內主機介面（血量、道具、地圖、對話）",
+    "多題材共用一套 UI 骨架",
+    "復古遊戲教學 demo",
+    "遊戲企劃的介面提案"
+  ],
+  "avoid": [
+    "正式文件與投影片",
+    "需要高解析度精緻感的場合",
+    "非遊戲類網頁"
+  ]
+}

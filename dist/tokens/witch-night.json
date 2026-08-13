@@ -1,0 +1,220 @@
+{
+  "id": "witch-night",
+  "category": "game",
+  "name": "夜巫金光",
+  "nameEn": "Night Witch",
+  "tagline": "深藍紫夜色配月光羊皮與金線光暈。藥草綠、藥水粉、魔法青三支輔色。",
+  "source": {
+    "from": "Claude Design 專案「林中小女巫風格遊戲介面」",
+    "path": "_source/林中小女巫風格遊戲介面/tokens.css（原生 token 檔）",
+    "extracted": "2026-08-10"
+  },
+  "supportsDark": true,
+  "darkNote": "這套本來就是深色。淺色版是為了列印與投影而反推的，正式使用請走深色。",
+  "defaultMode": "dark",
+  "color": {
+    "dark": {
+      "bg": "#1a1d2e",
+      "bg2": "#0e1020",
+      "surface": "#232744",
+      "surface2": "#2e3358",
+      "ink": "#e8e2d0",
+      "ink2": "#c8c2b0",
+      "muted": "#7a8aa8",
+      "line": "rgba(232, 226, 208, 0.18)",
+      "accent": "#d4af37",
+      "accent2": "#6b5689",
+      "ok": "#6b8a5a",
+      "warn": "#c97a3e",
+      "danger": "#8b3a3a",
+      "info": "#4a8a8a",
+      "onAccent": "#1a1d2e"
+    },
+    "light": {
+      "bg": "#f2eee2",
+      "bg2": "#e8e2d0",
+      "surface": "#fffdf6",
+      "surface2": "#e8e2d0",
+      "ink": "#1a1d2e",
+      "ink2": "#3a3f5e",
+      "muted": "#6b6a78",
+      "line": "rgba(26, 29, 46, 0.16)",
+      "accent": "#8a7330",
+      "accent2": "#4a3a6a",
+      "ok": "#4f6a42",
+      "warn": "#9a5a26",
+      "danger": "#7a2f2f",
+      "info": "#356a6a",
+      "onAccent": "#fffdf6"
+    }
+  },
+  "extraColors": {
+    "inkDeep": "#0e1020",
+    "plum": "#4a3a6a",
+    "plumLight": "#6b5689",
+    "twilight": "#7a8aa8",
+    "moon": "#e8e2d0",
+    "moonSoft": "#c8c2b0",
+    "goldBright": "#f0c75a",
+    "goldDim": "#8a7330",
+    "ember": "#c97a3e",
+    "moss": "#6b8a5a",
+    "rose": "#b85c75",
+    "teal": "#4a8a8a",
+    "blood": "#8b3a3a",
+    "lineSoft": "rgba(232, 226, 208, 0.08)",
+    "glowGold": "0 0 24px rgba(212, 175, 55, 0.35)",
+    "glowPlum": "0 0 30px rgba(107, 86, 137, 0.5)"
+  },
+  "semantics": {
+    "moss": {
+      "meaning": "新鮮藥草、自然素材",
+      "light": "#4f6a42",
+      "dark": "#6b8a5a"
+    },
+    "rose": {
+      "meaning": "藥水、情感類道具",
+      "light": "#8a3f52",
+      "dark": "#b85c75"
+    },
+    "teal": {
+      "meaning": "魔法、附魔效果",
+      "light": "#356a6a",
+      "dark": "#4a8a8a"
+    },
+    "ember": {
+      "meaning": "火系、溫暖",
+      "light": "#9a5a26",
+      "dark": "#c97a3e"
+    },
+    "blood": {
+      "meaning": "危險、詛咒",
+      "light": "#7a2f2f",
+      "dark": "#8b3a3a"
+    },
+    "note": "五支語意色專門用來分道具或素材類別。金色保留給「稀有／重要」，不要拿去當一般分類色。"
+  },
+  "type": {
+    "sans": "'Noto Serif TC', 'Cormorant Garamond', serif",
+    "display": "'Cinzel', 'Noto Serif TC', serif",
+    "mono": "'Cormorant Garamond', 'Noto Serif TC', serif",
+    "handwriting": "'Caveat', cursive",
+    "webfont": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Serif+TC:wght@400;500;700&family=Caveat:wght@400;600&display=swap",
+    "baseSize": "18px",
+    "leading": "1.7",
+    "scale": {
+      "h1": "clamp(38px, 6vw, 68px)",
+      "h2": "36px",
+      "h3": "22px",
+      "body": "18px",
+      "small": "15px",
+      "micro": "12px"
+    },
+    "tracking": {
+      "display": "0.08em",
+      "eyebrow": "0.22em",
+      "body": "0.01em"
+    },
+    "weight": {
+      "display": "500",
+      "heading": "500",
+      "body": "400",
+      "strong": "600"
+    },
+    "note": "整套都是襯線，連內文也是。Caveat 手寫體專門用在「魔女的筆記」這類註記，不要拿去當標題。Cinzel 用於標題時要大寫。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "4px",
+      "md": "8px",
+      "lg": "14px",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "rgba(232, 226, 208, 0.18)"
+    },
+    "shadow": {
+      "sm": "inset 0 0 0 1px rgba(212, 175, 55, 0.25)",
+      "md": "0 0 24px rgba(212, 175, 55, 0.35)",
+      "lg": "0 0 30px rgba(107, 86, 137, 0.5)"
+    },
+    "space": [
+      "6px",
+      "10px",
+      "16px",
+      "24px",
+      "40px",
+      "60px",
+      "80px",
+      "120px"
+    ],
+    "maxWidth": "1200px",
+    "note": "陰影不是用來做浮起，是用來做「發光」。金光給重要元件、紫光給魔法狀態。圓角小（4/8/14），保持典籍感。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "180ms",
+      "base": "320ms",
+      "slow": "2400ms"
+    },
+    "easing": {
+      "standard": "ease-out",
+      "enter": "cubic-bezier(.16,1,.3,1)",
+      "exit": "ease-in"
+    },
+    "signature": "燭火呼吸：金色光暈的透明度在 0.25 到 0.45 之間緩慢起伏，週期 2.4 秒，永不停止。這個微弱的呼吸感是這套「有魔法在運作」的來源。",
+    "keyframes": "@keyframes ds-breathe { 0%,100% { box-shadow: 0 0 18px rgba(212,175,55,.25) } 50% { box-shadow: 0 0 28px rgba(212,175,55,.45) } }",
+    "hover": "金框亮度提升並加大光暈，180ms。",
+    "reducedMotion": "光暈固定在中間值，不呼吸。"
+  },
+  "surface": {
+    "pageBackground": "radial-gradient(ellipse at 30% 20%, rgba(212, 175, 55, 0.06), transparent 50%), radial-gradient(ellipse at 80% 80%, rgba(107, 86, 137, 0.12), transparent 50%), linear-gradient(180deg, #1a1d2e 0%, #0e1020 100%)",
+    "signature": "金框（.frame-gold）：1px 金暗邊框 ＋ inset 1px 金線 ＋ inset 0 0 30px 極淡金暈。虛線分隔用 8px 一段的 background-image 畫，不要用 border-dashed。"
+  },
+  "components": {
+    "button": "1px 金暗框、透明底、Cinzel 大寫；hover 時加 glowGold。",
+    "card": "surface 底、金框、圓角 8px。稀有道具卡才加 glowGold，一般道具只有邊框。",
+    "heading": "Cinzel 大寫加字距，前面可放一個月亮或星芒符號。",
+    "chip": "圓角 999px、1px 語意色框、對應語意色文字，底色用該色 12% 透明度。",
+    "table": "配方表：左欄素材（語意色點＋名稱）、右欄數量（Cormorant 數字），列間用虛線分隔。",
+    "callout": "羊皮紙色的手寫註記：Caveat 字體、月光色、左邊一條金線。",
+    "parchment": "羊皮底（.parchment-bg）＝ 兩層 radial-gradient 光暈 ＋ 深藍紫垂直漸層，是所有頁面的預設背景。"
+  },
+  "assets": {
+    "illustration": "繪本水彩或色鉛筆，暗色調中一點暖光。藥草、瓶罐、月亮、貓頭鷹是這套的固定母題。",
+    "icon": "1.5px 線稿或實心剪影，配語意色。",
+    "texture": "羊皮紙纖維、極淡星點。不要用科技感的網格。",
+    "imagePrompt": "storybook illustration, night forest witch, deep indigo and plum palette, warm gold candlelight, parchment moon, herbs and potion bottles, soft painterly texture, cozy but mysterious",
+    "audio": "木質與玻璃碰撞聲、煮沸的咕嚕聲、遠處風聲。BGM 用豎琴或音樂盒。",
+    "ui": "道具一律標語意色與稀有度；配方要看得出「缺什麼」。金色只留給稀有物，濫用就不稀有了。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "圓角 8px、1px 邊框；金色光暈用 Additive 材質的外光暈貼圖，不要靠 box-shadow 疊。Cinzel 與 Caveat 需匯入 SDF。",
+    "materials": "自發光金色（Emissive 強度 1.2 左右），布料與木材用高粗糙度霧面。",
+    "postprocess": "Bloom（只讓金色與魔法色發光）＋ vignette ＋ 極輕 film grain。"
+  },
+  "pptx": {
+    "titleFont": "Cinzel（英）／Noto Serif TC（中）",
+    "bodyFont": "Noto Serif TC",
+    "bg": "#1a1d2e",
+    "ink": "#e8e2d0",
+    "accent": "#d4af37",
+    "accent2": "#6b5689",
+    "layoutNotes": "深藍紫底加兩處光暈。標題 Cinzel 大寫加字距，重要頁面套金框。道具或項目用五支語意色分類並附圖例。列印會很吃墨，投影用為主。"
+  },
+  "useFor": [
+    "奇幻或魔女題材遊戲 UI",
+    "道具與配方介面",
+    "繪本風網頁",
+    "設定集",
+    "夜間主題的活動頁"
+  ],
+  "avoid": [
+    "需要明亮輕快感的招生文宣",
+    "資料密集的表格頁",
+    "科技感題材"
+  ]
+}

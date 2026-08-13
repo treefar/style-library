@@ -1,0 +1,213 @@
+/* ============================================================
+   管線青（Pipeline Teal）— 青綠主色配四色語意軌道。專門畫流程：本地／雲端／把關／分家一眼分得出來。
+   來源：AI 影片一條龍製作管線圖｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/pipeline-teal.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #e9edf3;
+  --ds-bg2: #f2f5fa;
+  --ds-surface: #ffffff;
+  --ds-surface2: #f2f5fa;
+  --ds-ink: #141c27;
+  --ds-ink2: #576576;
+  --ds-muted: #576576;
+  --ds-line: #d5dde7;
+  --ds-line-strong: #8494a6;
+  --ds-accent: #0a7d9e;
+  --ds-accent2: #0a8f7e;
+  --ds-ok: #0a8f7e;
+  --ds-warn: #b06a00;
+  --ds-danger: #cf1e63;
+  --ds-info: #6b46d6;
+  --ds-on-accent: #ffffff;
+  --ds-local-soft: #dcf3ef;
+  --ds-cloud-soft: #f8ead0;
+  --ds-gate-soft: #fbdfe9;
+  --ds-diverge-soft: #e8e1fb;
+  --ds-grid: rgba(10,125,158,.06);
+  --ds-local: #0a8f7e;
+  --ds-cloud: #b06a00;
+  --ds-gate: #cf1e63;
+  --ds-diverge: #6b46d6;
+
+  --ds-font-sans: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ds-font-display: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+  --ds-font-mono: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace;
+  --ds-size-base: 16px;
+  --ds-leading: 1.6;
+  --ds-size-h1: clamp(1.55rem, 4.2vw, 2.35rem);
+  --ds-size-h2: 1.35rem;
+  --ds-size-h3: 1.06rem;
+  --ds-size-body: 0.9rem;
+  --ds-size-small: 0.82rem;
+  --ds-size-micro: 0.68rem;
+  --ds-track-display: -0.01em;
+  --ds-track-eyebrow: 0.22em;
+  --ds-track-body: 0.01em;
+  --ds-weight-display: 800;
+  --ds-weight-heading: 800;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 700;
+  --ds-radius-sm: 7px;
+  --ds-radius-md: 14px;
+  --ds-radius-lg: 16px;
+  --ds-radius-pill: 999px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: 0 1px 2px rgba(20,30,45,.06);
+  --ds-shadow-md: 0 1px 2px rgba(20,30,45,.06), 0 8px 24px rgba(20,30,45,.07);
+  --ds-shadow-lg: 0 4px 10px rgba(20,30,45,.08), 0 18px 44px rgba(20,30,45,.10);
+  --ds-space-1: 4px;
+  --ds-space-2: 6px;
+  --ds-space-3: 10px;
+  --ds-space-4: 14px;
+  --ds-space-5: 18px;
+  --ds-space-6: 26px;
+  --ds-space-7: 34px;
+  --ds-space-8: 60px;
+  --ds-maxw: 1120px;
+  --ds-dur-fast: 150ms;
+  --ds-dur-base: 180ms;
+  --ds-dur-slow: 300ms;
+  --ds-ease-standard: ease;
+  --ds-ease-enter: ease-out;
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #080b11;
+  --ds-bg2: #19212f;
+  --ds-surface: #121826;
+  --ds-surface2: #19212f;
+  --ds-ink: #e6edf6;
+  --ds-ink2: #93a2b8;
+  --ds-muted: #5f6f85;
+  --ds-line: #26324a;
+  --ds-line-strong: #5f6f85;
+  --ds-accent: #46c6e6;
+  --ds-accent2: #37e0c8;
+  --ds-ok: #37e0c8;
+  --ds-warn: #f6b93f;
+  --ds-danger: #ff5c93;
+  --ds-info: #a78bfa;
+  --ds-on-accent: #080b11;
+  --ds-local-soft: rgba(55,224,200,.13);
+  --ds-cloud-soft: rgba(246,185,63,.13);
+  --ds-gate-soft: rgba(255,92,147,.14);
+  --ds-diverge-soft: rgba(167,139,250,.15);
+  --ds-grid: rgba(70,198,230,.06);
+  --ds-local: #37e0c8;
+  --ds-cloud: #f6b93f;
+  --ds-gate: #ff5c93;
+  --ds-diverge: #a78bfa;
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #080b11;
+  --ds-bg2: #19212f;
+  --ds-surface: #121826;
+  --ds-surface2: #19212f;
+  --ds-ink: #e6edf6;
+  --ds-ink2: #93a2b8;
+  --ds-muted: #5f6f85;
+  --ds-line: #26324a;
+  --ds-line-strong: #5f6f85;
+  --ds-accent: #46c6e6;
+  --ds-accent2: #37e0c8;
+  --ds-ok: #37e0c8;
+  --ds-warn: #f6b93f;
+  --ds-danger: #ff5c93;
+  --ds-info: #a78bfa;
+  --ds-on-accent: #080b11;
+  --ds-local-soft: rgba(55,224,200,.13);
+  --ds-cloud-soft: rgba(246,185,63,.13);
+  --ds-gate-soft: rgba(255,92,147,.14);
+  --ds-diverge-soft: rgba(167,139,250,.15);
+  --ds-grid: rgba(70,198,230,.06);
+  --ds-local: #37e0c8;
+  --ds-cloud: #f6b93f;
+  --ds-gate: #ff5c93;
+  --ds-diverge: #a78bfa;
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: var(--ds-bg);
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 管線青 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-card { box-shadow: var(--ds-shadow-md); transition: border-color .18s; }
+:root .ds-card:hover { border-color: var(--ds-line-strong); }
+:root .ds-eyebrow { font-size:.74rem; letter-spacing:.2em; text-transform:uppercase; color: var(--ds-accent); font-weight:800; }
+:root .ds-h1, :root .ds-h2 { font-weight:800; letter-spacing:-.01em; }
+:root .ds-rail { display:grid; grid-template-columns:64px 1fr; gap:12px; align-items:start; font-size:.9rem; }
+:root .ds-rtag { font-size:.68rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase;
+  padding:4px 0; text-align:center; border-radius:7px; }
+:root .ds-rtag--local { background: var(--ds-local-soft); color: var(--ds-local); }
+:root .ds-rtag--cloud { background: var(--ds-cloud-soft); color: var(--ds-cloud); }
+:root .ds-rtag--gate { background: var(--ds-gate-soft); color: var(--ds-gate); }
+:root .ds-rtag--diverge { background: var(--ds-diverge-soft); color: var(--ds-diverge); }
+:root .ds-node { width:40px; height:40px; border-radius:50%; display:flex; align-items:center;
+  justify-content:center; background: var(--ds-surface); border:2px solid var(--ds-line);
+  font-weight:800; font-variant-numeric: tabular-nums; }
+:root .ds-callout { border-style: dashed; }
+
+@keyframes ds-arrow { to { transform: rotate(90deg) } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

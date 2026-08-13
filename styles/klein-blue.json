@@ -1,0 +1,160 @@
+{
+  "id": "klein-blue",
+  "category": "doc",
+  "name": "克萊因藍",
+  "nameEn": "Klein Blue",
+  "emoji": "🔷",
+  "tagline": "整片國際克萊因藍配橘與黃。零圓角、超粗字、直角色塊。最有膽的一套。",
+  "source": {
+    "from": "AI 與互動媒體特論投影片 版型 C",
+    "path": "Artifact 428a9020（版型樣本）內 data-deck=\"c\"",
+    "extracted": "2026-08-10"
+  },
+  "useFor": [
+    "演講主視覺",
+    "展覽與海報",
+    "品牌提案",
+    "宣言型單頁",
+    "作品集封面"
+  ],
+  "avoid": [
+    "長篇閱讀",
+    "資料表格密集頁",
+    "需要多層次資訊的儀表板"
+  ],
+  "supportsDark": false,
+  "darkNote": "本身就是滿版深藍。做深色模式沒有意義；需要淺底時請改用其他風格。",
+  "color": {
+    "light": {
+      "bg": "#002FA7",
+      "bg2": "#012790",
+      "surface": "rgba(255,255,255,.08)",
+      "surface2": "rgba(255,255,255,.14)",
+      "ink": "#FFFFFF",
+      "ink2": "#E4EAFB",
+      "muted": "#B9C6F2",
+      "line": "rgba(255,255,255,.25)",
+      "accent": "#FF8A3D",
+      "accent2": "#FFD23F",
+      "ok": "#FFD23F",
+      "warn": "#FF8A3D",
+      "danger": "#FF5C4D",
+      "info": "#B9C6F2",
+      "onAccent": "#002FA7"
+    }
+  },
+  "extraColors": {
+    "accentRgb": "255,138,61",
+    "kleinDeep": "#0335BC",
+    "stageGradient": "linear-gradient(160deg, #0335BC, #002FA7 55%, #012790)"
+  },
+  "type": {
+    "sans": "'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', 'Segoe UI', sans-serif",
+    "display": "'Noto Sans TC', 'Segoe UI', sans-serif",
+    "mono": "'Cascadia Code', Consolas, monospace",
+    "webfont": "https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap",
+    "baseSize": "17px",
+    "leading": "1.55",
+    "scale": {
+      "h1": "clamp(36px, 7vw, 74px)",
+      "h2": "clamp(26px, 4.5vw, 56px)",
+      "h3": "21px",
+      "body": "17px",
+      "small": "15px",
+      "micro": "12px"
+    },
+    "tracking": {
+      "display": "-0.01em",
+      "eyebrow": "0.22em",
+      "body": "0"
+    },
+    "weight": {
+      "display": "900",
+      "heading": "900",
+      "body": "400",
+      "strong": "700"
+    },
+    "note": "標題必須 900 且字距收緊。eyebrow 用橘色 700、字距 .22em，前面掛一塊 34x10px 的實心橘色方塊。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "rgba(255,255,255,.25)"
+    },
+    "shadow": {
+      "sm": "none",
+      "md": "none",
+      "lg": "0 18px 70px rgba(0,0,0,.35)"
+    },
+    "space": [
+      "4px",
+      "8px",
+      "14px",
+      "22px",
+      "32px",
+      "48px",
+      "74px",
+      "96px"
+    ],
+    "maxWidth": "1120px",
+    "note": "圓角一律 0，沒有例外。面板是半透明白（rgba 白 8%），不是實色。"
+  },
+  "surface": {
+    "pageBackground": "linear-gradient(160deg, #0335BC, #002FA7 55%, #012790)",
+    "signature": "卡片頂端 4px 實心橘色橫槓；這條槓是這套風格的簽名。"
+  },
+  "components": {
+    "button": "圓角 0、1px 白框、透明底；主要動作用實心橘底配藍字（onAccent）。",
+    "card": "rgba(255,255,255,.08) 半透明白底、1px 白框、圓角 0、頂端 4px accent 橫槓。",
+    "heading": "章節大數字用描邊字：transparent 填色 ＋ -webkit-text-stroke 3px rgba(255,255,255,.55)、字重 900。",
+    "chip": "surface2 半透明底、1px 白框、圓角 0（唯一例外是需要 pill 時才 999px）。",
+    "table": "無外框，僅 1px 白色半透明橫線；表頭用橘色大寫。",
+    "callout": "左邊 6px 黃色（accent2）粗邊、半透明白底、圓角 0。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "100ms",
+      "base": "180ms",
+      "slow": "320ms"
+    },
+    "easing": {
+      "standard": "cubic-bezier(.2,0,0,1)",
+      "enter": "cubic-bezier(.2,0,0,1)",
+      "exit": "cubic-bezier(.4,0,1,1)"
+    },
+    "signature": "色塊擦除：元素用 clip-path inset 由左向右擦開，像油漆刷過去，全程無淡入。",
+    "keyframes": "@keyframes ds-wipe { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0 0 0 0) } }",
+    "hover": "背景由透明變成 accent，文字轉藍，切換用 100ms 硬切不做漸變。",
+    "reducedMotion": "clip-path 動畫改為直接顯示。"
+  },
+  "assets": {
+    "illustration": "幾何色塊拼貼、單色剪影、實心圖形。禁止漸層網格與柔和光暈。",
+    "icon": "實心色塊圖示為主，線稿要 2.5px 以上等粗、方角。",
+    "texture": "純色為主，最多加一層極輕的紙紋，不要顆粒或光暈。",
+    "imagePrompt": "bold graphic poster, international klein blue background, flat orange and yellow geometric blocks, extreme contrast, swiss typography, hard edges, no gradients, no texture",
+    "audio": "極簡：一個低頻 thud 當確認音就好。BGM 用單一持續音或無聲。",
+    "ui": "一頁只放一個重點；有第二重點就開新頁。留白比資訊重要。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "border-radius 0、半透明白面板用 rgba；文字一律 900 字重，需匯入對應 SDF。",
+    "materials": "Unlit 純色，禁止金屬與粗糙度變化。",
+    "postprocess": "不加 Bloom、不加 vignette。要的就是平面印刷感。"
+  },
+  "pptx": {
+    "titleFont": "Noto Sans TC Black",
+    "bodyFont": "Noto Sans TC",
+    "bg": "#002FA7",
+    "ink": "#FFFFFF",
+    "accent": "#FF8A3D",
+    "accent2": "#FFD23F",
+    "layoutNotes": "1280x720 滿版藍。eyebrow 前面固定放 34x10px 橘色方塊。卡片頂端 4px 橘槓。章節頁大數字只留白色描邊、內部透空。列印會非常吃墨，投影用為主。"
+  }
+}

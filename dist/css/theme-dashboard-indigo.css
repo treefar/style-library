@@ -1,0 +1,203 @@
+/* ============================================================
+   靛藍儀表板（Dashboard Indigo）— 淺藍灰底、靛紫主色、柔和陰影與 14px 圓角。紅黃綠燈是核心語彙。
+   來源：遊戲專題進度控管系統規劃書｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/dashboard-indigo.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #F5F6FB;
+  --ds-bg2: #EEF0F8;
+  --ds-surface: #FFFFFF;
+  --ds-surface2: #EEF0F8;
+  --ds-ink: #151924;
+  --ds-ink2: #474F63;
+  --ds-muted: #7B8398;
+  --ds-line: #E2E5F0;
+  --ds-line-strong: #CFD4E4;
+  --ds-accent: #5647E6;
+  --ds-accent2: #4636D6;
+  --ds-ok: #1E9D56;
+  --ds-warn: #C9820F;
+  --ds-danger: #D6382F;
+  --ds-info: #4636D6;
+  --ds-on-accent: #FFFFFF;
+  --ds-accent-soft: #ECEAFD;
+  --ds-ok-soft: #E2F4E9;
+  --ds-warn-soft: #FAF0DC;
+  --ds-crit-soft: #FBE6E4;
+  --ds-ok-soft: #E2F4E9;
+  --ds-warn-soft: #FAF0DC;
+  --ds-danger-soft: #FBE6E4;
+
+  --ds-font-sans: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', 'Segoe UI', system-ui, sans-serif;
+  --ds-font-display: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', 'Segoe UI', sans-serif;
+  --ds-font-mono: ui-monospace, 'Cascadia Code', Consolas, 'Courier New', monospace;
+  --ds-size-base: 16px;
+  --ds-leading: 1.78;
+  --ds-size-h1: clamp(30px, 5.5vw, 44px);
+  --ds-size-h2: clamp(21px, 3.4vw, 27px);
+  --ds-size-h3: 17px;
+  --ds-size-body: 16px;
+  --ds-size-small: 14.5px;
+  --ds-size-micro: 11px;
+  --ds-track-display: -0.5px;
+  --ds-track-eyebrow: 0.18em;
+  --ds-track-body: 0.1px;
+  --ds-weight-display: 700;
+  --ds-weight-heading: 700;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 650;
+  --ds-radius-sm: 6px;
+  --ds-radius-md: 12px;
+  --ds-radius-lg: 14px;
+  --ds-radius-pill: 999px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: 0 1px 2px rgba(20,25,45,.04);
+  --ds-shadow-md: 0 1px 2px rgba(20,25,45,.04), 0 8px 24px rgba(20,25,45,.05);
+  --ds-shadow-lg: 0 4px 8px rgba(20,25,45,.06), 0 16px 40px rgba(20,25,45,.08);
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 12px;
+  --ds-space-4: 16px;
+  --ds-space-5: 22px;
+  --ds-space-6: 30px;
+  --ds-space-7: 46px;
+  --ds-space-8: 72px;
+  --ds-maxw: 900px;
+  --ds-dur-fast: 150ms;
+  --ds-dur-base: 250ms;
+  --ds-dur-slow: 600ms;
+  --ds-ease-standard: ease;
+  --ds-ease-enter: ease;
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #0C1017;
+  --ds-bg2: #1B2231;
+  --ds-surface: #141A26;
+  --ds-surface2: #1B2231;
+  --ds-ink: #E9ECF5;
+  --ds-ink2: #A9B1C4;
+  --ds-muted: #6E7890;
+  --ds-line: #262F3F;
+  --ds-line-strong: #34404F;
+  --ds-accent: #8E82FF;
+  --ds-accent2: #A79CFF;
+  --ds-ok: #3ED07F;
+  --ds-warn: #E6AA4A;
+  --ds-danger: #F06A61;
+  --ds-info: #A79CFF;
+  --ds-on-accent: #0C1017;
+  --ds-accent-soft: #1E1E38;
+  --ds-ok-soft: #12271C;
+  --ds-warn-soft: #2A2312;
+  --ds-crit-soft: #2C1614;
+  --ds-ok-soft: #12271C;
+  --ds-warn-soft: #2A2312;
+  --ds-danger-soft: #2C1614;
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #0C1017;
+  --ds-bg2: #1B2231;
+  --ds-surface: #141A26;
+  --ds-surface2: #1B2231;
+  --ds-ink: #E9ECF5;
+  --ds-ink2: #A9B1C4;
+  --ds-muted: #6E7890;
+  --ds-line: #262F3F;
+  --ds-line-strong: #34404F;
+  --ds-accent: #8E82FF;
+  --ds-accent2: #A79CFF;
+  --ds-ok: #3ED07F;
+  --ds-warn: #E6AA4A;
+  --ds-danger: #F06A61;
+  --ds-info: #A79CFF;
+  --ds-on-accent: #0C1017;
+  --ds-accent-soft: #1E1E38;
+  --ds-ok-soft: #12271C;
+  --ds-warn-soft: #2A2312;
+  --ds-crit-soft: #2C1614;
+  --ds-ok-soft: #12271C;
+  --ds-warn-soft: #2A2312;
+  --ds-danger-soft: #2C1614;
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: var(--ds-bg);
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 靛藍儀表板 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-card { box-shadow: var(--ds-shadow-md); }
+:root .ds-card:hover { box-shadow: var(--ds-shadow-lg); }
+:root .ds-eyebrow { font-family: var(--ds-font-mono); font-size:12px; letter-spacing:.18em;
+  text-transform: uppercase; color: var(--ds-accent2); font-weight:600; }
+:root .ds-led { width:12px; height:12px; border-radius:50%; display:inline-block; }
+:root .ds-led--ok { background: var(--ds-ok); box-shadow: 0 0 0 4px var(--ds-ok-soft); }
+:root .ds-led--warn { background: var(--ds-warn); box-shadow: 0 0 0 4px var(--ds-warn-soft); }
+:root .ds-led--crit { background: var(--ds-danger); box-shadow: 0 0 0 4px var(--ds-danger-soft); }
+:root .ds-chip { box-shadow: var(--ds-shadow-md); }
+:root .ds-callout { border-left: 3px solid var(--ds-accent); box-shadow: var(--ds-shadow-md); }
+@keyframes ds-rise { from { opacity:0; transform: translateY(10px) } to { opacity:1; transform:none } }
+
+@keyframes ds-rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,74 @@
+/* 靛藍儀表板（Dashboard Indigo）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/dashboard-indigo.json
+   
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #F5F6FB;
+  --ds-surface: #FFFFFF;
+  --ds-surface2: #EEF0F8;
+  --ds-ink: #151924;
+  --ds-ink2: #474F63;
+  --ds-muted: #7B8398;
+  --ds-line: #E2E5F0;
+  --ds-accent: #5647E6;
+  --ds-accent2: #4636D6;
+  --ds-ok: #1E9D56;
+  --ds-warn: #C9820F;
+  --ds-danger: #D6382F;
+}
+
+.ds-dark {
+  --ds-bg: #0C1017;
+  --ds-surface: #141A26;
+  --ds-surface2: #1B2231;
+  --ds-ink: #E9ECF5;
+  --ds-ink2: #A9B1C4;
+  --ds-muted: #6E7890;
+  --ds-line: #262F3F;
+  --ds-accent: #8E82FF;
+  --ds-accent2: #A79CFF;
+  --ds-ok: #3ED07F;
+  --ds-warn: #E6AA4A;
+  --ds-danger: #F06A61;
+}
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 16px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 12px;
+  padding: 22px 30px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 12px;
+  padding: 12px 22px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #FFFFFF;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 999px;
+  padding: 8px 16px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：圓角 14px、雙層陰影在 UI Toolkit 要用兩層 VisualElement 疊，或直接用 9-slice 陰影貼圖。 */

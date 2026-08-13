@@ -1,0 +1,30 @@
+{
+  "styleId": "mario-8bit",
+  "styleName": "8-bit 磚塊世界",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Press Start 2P（英）／DotGothic16（中）",
+    "body": "DotGothic16",
+    "mono": "'VT323', 'DotGothic16', monospace"
+  },
+  "colors": {
+    "background": "#5C94FC",
+    "ink": "#201810",
+    "accent": "#C84C0C",
+    "accent2": "#FCBC00",
+    "muted": "#4c2810",
+    "line": "#201810",
+    "surface": "#FFF8E0"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "天空藍滿版底，下方 128px 泥土帶當頁尾。標題做成區域橫幅（紙色字加墨色像素描邊）。重點項目用問號磚或木牌承載。字級小（14 到 28pt），寧可多頁也不要放大字。所有元素座標對齊 4px 網格。",
+  "motionNote": "一切都是 steps()。金幣旋轉 coin-spin 1.2s steps(4) infinite；按鈕回饋 transform .12s steps(2)；淡入 opacity .3s steps(4)。用 ease 就破功了。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

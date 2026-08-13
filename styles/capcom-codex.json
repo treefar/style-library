@@ -1,0 +1,180 @@
+{
+  "id": "capcom-codex",
+  "category": "game",
+  "name": "典籍金箔",
+  "nameEn": "Capcom Codex",
+  "emoji": "📜",
+  "tagline": "羊皮紙配金箔線框，Cinzel 大寫襯線加紋章徽記。卡普空式的中世紀典籍派頭。",
+  "source": {
+    "from": "Claude Design 專案「卡普空風格」",
+    "path": "_source/卡普空風格/（區判 Slides 系列、Revenant.html，樣式內嵌）",
+    "extracted": "2026-08-10"
+  },
+  "useFor": [
+    "奇幻或中世紀題材遊戲 UI",
+    "設定集與圖鑑",
+    "正式感的學術投影片",
+    "角色檔案卡",
+    "獎項與證書"
+  ],
+  "avoid": [
+    "科幻與賽博題材",
+    "兒童向內容",
+    "需要輕快感的活動文宣"
+  ],
+  "supportsDark": true,
+  "defaultMode": "light",
+  "color": {
+    "light": {
+      "bg": "#f4ead8",
+      "bg2": "#efe2bf",
+      "surface": "#efe2bf",
+      "surface2": "#e6d4ad",
+      "ink": "#1c1308",
+      "ink2": "#3a2a16",
+      "muted": "#5a3a14",
+      "line": "#5a3a14",
+      "accent": "#8a5a1a",
+      "accent2": "#b88a3a",
+      "ok": "#4a5a3a",
+      "warn": "#b88a3a",
+      "danger": "#6a1a1a",
+      "info": "#4a5a3a",
+      "onAccent": "#f4ead8"
+    },
+    "dark": {
+      "bg": "#1a1208",
+      "bg2": "#1a120a",
+      "surface": "#2a1e10",
+      "surface2": "#3a2a16",
+      "ink": "#e6d4ad",
+      "ink2": "#c9b890",
+      "muted": "#8a7a55",
+      "line": "#5a3a14",
+      "accent": "#b88a3a",
+      "accent2": "#e6c87a",
+      "ok": "#6b8a5a",
+      "warn": "#e6c87a",
+      "danger": "#a0342a",
+      "info": "#7a8a6a",
+      "onAccent": "#1a1208"
+    }
+  },
+  "extraColors": {
+    "cream": "#efe2bf",
+    "burgundy": "#6a1a1a",
+    "sage": "#4a5a3a",
+    "goldDeep": "#5a3a14",
+    "goldBright": "#b88a3a"
+  },
+  "type": {
+    "sans": "'Noto Sans TC', 'PingFang TC', sans-serif",
+    "display": "'Cinzel', 'Noto Serif TC', serif",
+    "mono": "'Cormorant Unicase', 'Cinzel', serif",
+    "webfont": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Unicase:wght@500;700&family=Noto+Serif+TC:wght@400;500;700;900&display=swap",
+    "baseSize": "20px",
+    "leading": "1.7",
+    "scale": {
+      "h1": "82px",
+      "h2": "52px",
+      "h3": "30px",
+      "body": "20px",
+      "small": "16px",
+      "micro": "13px"
+    },
+    "tracking": {
+      "display": "0.06em",
+      "eyebrow": "0.5em",
+      "body": "0.01em"
+    },
+    "weight": {
+      "display": "600",
+      "heading": "600",
+      "body": "400",
+      "strong": "600"
+    },
+    "note": "英文標題一律 Cinzel 且全大寫、字距拉到 6px 以上；中文標題用 Noto Serif TC，內文襯線。這套風格裡絕對不要用無襯線標題。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "pill": "50%"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "#5a3a14"
+    },
+    "shadow": {
+      "sm": "inset 0 0 0 4px #f4ead8",
+      "md": "0 0 0 4px rgba(0,0,0,0.4)",
+      "lg": "0 40px 120px rgba(0,0,0,0.6)"
+    },
+    "space": [
+      "6px",
+      "14px",
+      "24px",
+      "36px",
+      "56px",
+      "80px",
+      "120px",
+      "160px"
+    ],
+    "maxWidth": "1080px",
+    "note": "圓角一律 0（只有徽章是正圓）。層次靠雙層內縮線框，不靠陰影：外框 1px 金深、內縮 4px 一圈紙色、再一圈金。"
+  },
+  "surface": {
+    "pageBackground": "#f4ead8",
+    "signature": "版面內縮 36px 一圈 1px 金線（透明度 .55），頁首中央與頁尾各一行 Cinzel 大寫、字距 8-9px 的書脊文字與印記。整頁疊印刷顆粒 grain。"
+  },
+  "components": {
+    "button": "圓角 0、1px 金框、紙色底、Cinzel 大寫字距 .3em；hover 換金底深字。",
+    "card": "羊皮紙底、1px 金深框、內縮 4px 再一圈紙色內陰影做出裱框感。",
+    "heading": "章節標題用 cartouche 匾額：clip-path 切六角形、雙層內框、Cinzel 600、字距 6px。",
+    "chip": "小型金線徽記，不用圓角膠囊。",
+    "table": "無外框，僅金色細橫線；表頭 Cinzel 大寫。",
+    "callout": "紙色深一階的底、左右各一條金線，像典籍旁註。",
+    "medallion": "96px 正圓徽章、1px 金框、內放羅馬數字或紋章符號，用來標章節序號。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "200ms",
+      "base": "320ms",
+      "slow": "420ms"
+    },
+    "easing": {
+      "standard": "ease",
+      "enter": "cubic-bezier(.2,.8,.2,1)",
+      "exit": "ease-in"
+    },
+    "signature": "典籍翻頁：面板從 translateY(24px)、opacity 0 升起，420ms，全程不縮放。金線用 clip-path 由中間向兩側畫開。",
+    "keyframes": "@keyframes ds-rise { from { opacity: 0; transform: translateY(24px) } to { opacity: 1; transform: none } }",
+    "hover": "金色元素加 0 0 8px currentColor 的微光，200ms。",
+    "reducedMotion": "改為直接顯示，保留 grain。"
+  },
+  "assets": {
+    "illustration": "銅版畫、線刻、紋章。單色或雙色（墨＋金），不要現代插畫的圓潤造型。",
+    "icon": "紋章符號、羅馬數字、星芒，線稿 1px。",
+    "texture": "印刷顆粒鋪滿全頁是必要條件，沒有 grain 會顯得太乾淨太現代。",
+    "imagePrompt": "medieval illuminated manuscript page, aged parchment, gold leaf ornamental border, engraved heraldic emblem, roman capitals, burgundy and sage accents, printed grain texture, no modern elements",
+    "audio": "低沉的翻頁與封蠟聲，管弦或古樂器。UI 音要短而厚重。",
+    "ui": "資訊排得像典籍條目：左欄大寫小標、右欄襯線正文；每頁都要有頁眉頁腳的儀式感。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "圓角 0、1px 邊框；雙層內框用兩個 VisualElement 疊或 9-slice。Cinzel 只有拉丁字母，中文要另備 Noto Serif TC SDF。",
+    "materials": "金屬材質給金色元件（低粗糙度、高金屬度），紙面用霧面。",
+    "postprocess": "film grain 必開；輕微 vignette；Bloom 只給金色。"
+  },
+  "pptx": {
+    "titleFont": "Cinzel（英）／Noto Serif TC（中）",
+    "bodyFont": "Noto Serif TC",
+    "bg": "#f4ead8",
+    "ink": "#1c1308",
+    "accent": "#8a5a1a",
+    "accent2": "#b88a3a",
+    "layoutNotes": "1920×1080。每頁內縮 36px 畫金線框；頁首中央放 Cinzel 大寫字距 9px 的書脊文字，頁尾放印記。章節頁用六角匾額放標題，配 96px 圓形徽章編號。內文襯線 20pt 起跳、行高 1.7。"
+  }
+}

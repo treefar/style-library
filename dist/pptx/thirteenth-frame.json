@@ -1,0 +1,30 @@
+{
+  "styleId": "thirteenth-frame",
+  "styleName": "第十三格",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "金萱（若未安裝則 Noto Serif TC Light）",
+    "body": "Noto Serif TC Light",
+    "mono": "ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
+  },
+  "colors": {
+    "background": "#0a0a12",
+    "ink": "#e8e4d8",
+    "accent": "#8fb8c8",
+    "accent2": "#c9a961",
+    "muted": "#7a766e",
+    "line": "rgba(232, 228, 216, 0.3)",
+    "surface": "#12121c"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "近黑底。每頁左上放 meta 列（編號—橫線—總數｜分類）。封面用中央微光的 radial-gradient 配 0.6em 字距的英文標題。一頁一句話，字級 40pt 以上，其餘全是留白。列印幾乎不可行，投影專用。",
+  "motionNote": "所有轉場都慢到接近靜止。文字淡入 800ms、場景轉換 2000ms。恐懼來自「等待」與「太安靜」，不是來自快速動作。唯一的快動作是驚嚇時的瞬間切黑（80ms）。",
+  "printSafe": false,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

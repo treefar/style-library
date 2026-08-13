@@ -1,0 +1,74 @@
+/* RPG 訊息視窗（RPG Window）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/rpg-window.json
+   
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #f1f2f6;
+  --ds-surface: #ffffff;
+  --ds-surface2: #f7f8fb;
+  --ds-ink: #1b1e2b;
+  --ds-ink2: #565c70;
+  --ds-muted: #8b90a3;
+  --ds-line: #e2e4ec;
+  --ds-accent: #9c6a12;
+  --ds-accent2: #c79438;
+  --ds-ok: #2c8a58;
+  --ds-warn: #9a6f18;
+  --ds-danger: #b0472f;
+}
+
+.ds-dark {
+  --ds-bg: #0f1118;
+  --ds-surface: #171a24;
+  --ds-surface2: #1c1f2b;
+  --ds-ink: #e8e9f1;
+  --ds-ink2: #a3a8bb;
+  --ds-muted: #767c91;
+  --ds-line: #262a37;
+  --ds-accent: #e0a94a;
+  --ds-accent2: #b6853a;
+  --ds-ok: #5fc98e;
+  --ds-warn: #e0b25a;
+  --ds-danger: #e28a70;
+}
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 17px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 10px;
+  padding: 26px 40px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 10px;
+  padding: 14px 26px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #ffffff;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 999px;
+  padding: 8px 18px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：訊息框用 9-slice 貼圖做雙層金框最省事；圓角 10px、等寬字需匯入 Cascadia Mono SDF。 */

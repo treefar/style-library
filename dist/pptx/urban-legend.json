@@ -1,0 +1,30 @@
+{
+  "styleId": "urban-legend",
+  "styleName": "怪異事件簿",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Noto Serif TC Black",
+    "body": "Noto Sans TC",
+    "mono": "'JetBrains Mono', 'Courier New', ui-monospace, monospace"
+  },
+  "colors": {
+    "background": "#08080a",
+    "ink": "#ece7d8",
+    "accent": "#c8202a",
+    "accent2": "#2dff8a",
+    "muted": "#6e685c",
+    "line": "#2a2630",
+    "surface": "#15131a"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "近黑底。每頁上方一行等寬字 eyebrow（編號／日期／地點）。證物頁改 dossier 褐底當紙本。狀態一律三色標示並附圖例。列印請改用 theme-dossier。",
+  "motionNote": "訊號干擾：元素偶發性地水平位移 2 到 4px 並閃一下紅或綠，用 steps() 讓它像壞掉的螢幕而不是流暢動畫。掃描線持續緩慢下移。",
+  "printSafe": false,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

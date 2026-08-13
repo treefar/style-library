@@ -1,0 +1,30 @@
+{
+  "styleId": "gris-watercolor",
+  "styleName": "水彩由灰轉彩",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Noto Serif TC Light（中）／Cormorant（英與數字）",
+    "body": "Noto Serif TC Light",
+    "mono": "'Cormorant', 'Noto Serif TC', Georgia, serif"
+  },
+  "colors": {
+    "background": "#ece5d9",
+    "ink": "#2c2823",
+    "accent": "#2f7596",
+    "accent2": "#bd564a",
+    "muted": "#756c5e",
+    "line": "#d8cfbd",
+    "surface": "#fffdf6"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "1920×1080，左右內距 150px、頁尾 64px。每個章節換一個主色（灰→紅→綠→青→黃），主色驅動 eyebrow、橫線漸隱與大數字。內文襯線 300 字重、31pt、行高 1.72。留白至少佔版面一半，不要塞滿。",
+  "motionNote": "水彩暈開（bleed）：色塊以 blur 與 scale 緩慢擴散，配合文字分層淡入（rise1 到 rise5，每層延遲 120ms）。環境動畫（雲飄、草搖、光點浮動）要慢到幾乎察覺不到。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

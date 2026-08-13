@@ -1,0 +1,191 @@
+/* ============================================================
+   薔薇與椿（Tsubaki & Rose）— 椿紅配和紙金，楷書體與墨滴動畫。大正浪漫的濃烈與克制。
+   來源：Claude Design 專案「薔薇與樁風格遊戲介面」｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/tsubaki-rose.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #f4ecd8;
+  --ds-bg2: #ece1c4;
+  --ds-surface: #ece1c4;
+  --ds-surface2: #d8c896;
+  --ds-ink: #1a1310;
+  --ds-ink2: #2b2018;
+  --ds-muted: #6a5a44;
+  --ds-line: #8a6a2a;
+  --ds-accent: #c8102e;
+  --ds-accent2: #c9a14a;
+  --ds-ok: #4a6a48;
+  --ds-warn: #c9a14a;
+  --ds-danger: #8b1a1a;
+  --ds-info: #5a6a80;
+  --ds-on-accent: #f4ecd8;
+  --ds-rose: #8b1a1a;
+  --ds-tsubaki: #c8102e;
+  --ds-washi2: #ece1c4;
+  --ds-washi3: #d8c896;
+  --ds-gold2: #e8c878;
+  --ds-gold-deep: #8a6a2a;
+
+  --ds-font-sans: 'Noto Sans TC', system-ui, sans-serif;
+  --ds-font-display: 'Shippori Mincho B1', 'Noto Serif TC', 'Yuji Syuku', serif;
+  --ds-font-mono: 'Klee One', 'Yuji Mai', 'Noto Serif TC', serif;
+  --ds-size-base: 19px;
+  --ds-leading: 1.8;
+  --ds-size-h1: 88px;
+  --ds-size-h2: 52px;
+  --ds-size-h3: 28px;
+  --ds-size-body: 19px;
+  --ds-size-small: 15px;
+  --ds-size-micro: 12px;
+  --ds-track-display: 0.12em;
+  --ds-track-eyebrow: 0.25em;
+  --ds-track-body: 0.02em;
+  --ds-weight-display: 700;
+  --ds-weight-heading: 600;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 700;
+  --ds-radius-sm: 0;
+  --ds-radius-md: 0;
+  --ds-radius-lg: 0;
+  --ds-radius-pill: 999px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: 0 0 0 0 rgba(200,16,46,.6);
+  --ds-shadow-md: 0 0 24px 8px rgba(200,16,46,.45);
+  --ds-shadow-lg: 0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.04);
+  --ds-space-1: 6px;
+  --ds-space-2: 14px;
+  --ds-space-3: 22px;
+  --ds-space-4: 34px;
+  --ds-space-5: 52px;
+  --ds-space-6: 78px;
+  --ds-space-7: 112px;
+  --ds-space-8: 160px;
+  --ds-maxw: 1440px;
+  --ds-dur-fast: 120ms;
+  --ds-dur-base: 320ms;
+  --ds-dur-slow: 900ms;
+  --ds-ease-standard: ease;
+  --ds-ease-enter: cubic-bezier(.2,.9,.2,1.2);
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #1a1310;
+  --ds-bg2: #0e0a08;
+  --ds-surface: #2b2018;
+  --ds-surface2: #3a2c20;
+  --ds-ink: #f4ecd8;
+  --ds-ink2: #ece1c4;
+  --ds-muted: #a8926a;
+  --ds-line: #8a6a2a;
+  --ds-accent: #c8102e;
+  --ds-accent2: #e8c878;
+  --ds-ok: #6a8a58;
+  --ds-warn: #e8c878;
+  --ds-danger: #8b1a1a;
+  --ds-info: #7a8aa0;
+  --ds-on-accent: #f4ecd8;
+
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #1a1310;
+  --ds-bg2: #0e0a08;
+  --ds-surface: #2b2018;
+  --ds-surface2: #3a2c20;
+  --ds-ink: #f4ecd8;
+  --ds-ink2: #ece1c4;
+  --ds-muted: #a8926a;
+  --ds-line: #8a6a2a;
+  --ds-accent: #c8102e;
+  --ds-accent2: #e8c878;
+  --ds-ok: #6a8a58;
+  --ds-warn: #e8c878;
+  --ds-danger: #8b1a1a;
+  --ds-info: #7a8aa0;
+  --ds-on-accent: #f4ecd8;
+
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: #f4ecd8;
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 薔薇與椿 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-washi { background-color: var(--ds-bg);
+  background-image:
+    radial-gradient(rgba(120,80,40,0.08) 1px, transparent 1.4px),
+    radial-gradient(rgba(80,40,20,0.05) 1px, transparent 1.6px),
+    linear-gradient(180deg, rgba(0,0,0,0.04), rgba(0,0,0,0) 30%, rgba(0,0,0,0.06));
+  background-size: 7px 7px, 13px 13px, 100% 100%; background-position: 0 0, 3px 5px, 0 0; }
+:root .ds-btn { background: var(--ds-ink); color: var(--ds-bg); letter-spacing:.25em; font-weight:700;
+  border-radius:0; border:1px solid rgba(255,255,255,0.08); }
+:root .ds-btn:hover { background: var(--ds-accent); transform: translateY(-2px); }
+:root .ds-glow { box-shadow: 0 0 24px 8px rgba(200,16,46,.45); }
+:root .ds-h1, :root .ds-h2 { font-family: var(--ds-font-display); letter-spacing: .12em; }
+:root .ds-kaisho { font-family: 'Klee One', 'Yuji Mai', serif; }
+@keyframes ds-bam { 0% { transform: scale(2.4); opacity:0 } 60% { transform: scale(.94); opacity:1 } 100% { transform:none } }
+
+@keyframes ds-bam { 0% { transform: scale(2.4); opacity: 0 } 60% { transform: scale(.94); opacity: 1 } 100% { transform: none } }
+@keyframes ds-shake { 0%,100% { transform: none } 20% { transform: translate(-6px,3px) } 40% { transform: translate(5px,-4px) } 60% { transform: translate(-4px,-2px) } 80% { transform: translate(3px,4px) } }
+@keyframes ds-petal-fall { from { transform: translateY(-10%) rotate(0) } to { transform: translateY(110vh) rotate(320deg) } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

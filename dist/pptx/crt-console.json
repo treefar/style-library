@@ -1,0 +1,30 @@
+{
+  "styleId": "crt-console",
+  "styleName": "CRT 主機介面",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "DotGothic16",
+    "body": "Noto Sans TC",
+    "mono": "'DotGothic16', monospace"
+  },
+  "colors": {
+    "background": "#0d1024",
+    "ink": "#e8ecff",
+    "accent": "#ff4d6d",
+    "accent2": "#4ad9d9",
+    "muted": "#8b93c9",
+    "line": "#3d4680",
+    "surface": "#1e2447"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "深藍底加雙層網格。標題用像素字，英文副標大寫加寬字距。做遊戲介面提案時，一頁一個畫面（HUD／背包／對話／地圖），並列出四套皮膚色票對照。列印會失去掃描線效果，投影用為主。",
+  "motionNote": "打字機對白（預設 28ms 一字，可調）＋ 所有數值條變化用 steps()：width .35s steps(8)、opacity .25s steps(4)。沒有任何平滑補間，這是 CRT 感的關鍵。",
+  "printSafe": false,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

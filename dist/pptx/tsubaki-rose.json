@@ -1,0 +1,30 @@
+{
+  "styleId": "tsubaki-rose",
+  "styleName": "薔薇與椿",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Shippori Mincho B1 或 Noto Serif TC Black",
+    "body": "Noto Serif TC",
+    "mono": "'Klee One', 'Yuji Mai', 'Noto Serif TC', serif"
+  },
+  "colors": {
+    "background": "#f4ecd8",
+    "ink": "#1a1310",
+    "accent": "#c8102e",
+    "accent2": "#c9a14a",
+    "muted": "#6a5a44",
+    "line": "#8a6a2a",
+    "surface": "#ece1c4"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "和紙底加褐色點紋。標題字距拉到 .12em 以上，前後放椿花符號。強調頁改墨底反白配椿紅。按鈕與標籤一律方角、字距 .25em。",
+  "motionNote": "斬擊三連：bam-in（標題從大縮到定位並閃白）→ shake（畫面短促抖動）→ flash（全白一瞬）。這三個一起用才是這套的高潮演出，單用一個會不夠力。平時則有 petal-fall（花瓣飄落）與 ink-drip（墨滴）當環境動畫。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

@@ -1,0 +1,30 @@
+{
+  "styleId": "midnight-lab",
+  "styleName": "深夜實驗室",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Noto Sans TC Black",
+    "body": "Noto Sans TC",
+    "mono": "'Cascadia Code', Consolas, 'JetBrains Mono', monospace"
+  },
+  "colors": {
+    "background": "#0B1120",
+    "ink": "#E9F0FB",
+    "accent": "#5BE3CB",
+    "accent2": "#F6BE4F",
+    "muted": "#5A6C88",
+    "line": "rgba(11,17,32,.14)",
+    "surface": "#FFFFFF"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "1280x720 深底。背景放 48px 網格與兩處光暈。eyebrow 用等寬大寫薄荷綠；章節頁的大數字用描邊字（僅外框、內部透空）。列印前要提醒改用淺色版本。",
+  "motionNote": "掃描線進場：元素以 clip-path inset 由上而下揭開，同時 accent 色的細光帶掠過一次。",
+  "printSafe": false,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

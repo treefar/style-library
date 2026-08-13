@@ -1,0 +1,195 @@
+/* ============================================================
+   RPG 訊息視窗（RPG Window）— 金褐描邊的深色訊息框，等寬字標題與閃爍游標。工具文件也能有角色。
+   來源：RPG Maker Hub 使用手冊｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/rpg-window.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #f1f2f6;
+  --ds-bg2: #e8eaf1;
+  --ds-surface: #ffffff;
+  --ds-surface2: #f7f8fb;
+  --ds-ink: #1b1e2b;
+  --ds-ink2: #565c70;
+  --ds-muted: #8b90a3;
+  --ds-line: #e2e4ec;
+  --ds-line-strong: #cfd2df;
+  --ds-accent: #9c6a12;
+  --ds-accent2: #c79438;
+  --ds-ok: #2c8a58;
+  --ds-warn: #9a6f18;
+  --ds-danger: #b0472f;
+  --ds-info: #c79438;
+  --ds-on-accent: #ffffff;
+  --ds-panel: #1c2030;
+  --ds-panel-ink: #f0ead8;
+  --ds-panel-line: #c79438;
+  --ds-panel-tag: #e7d7b0;
+  --ds-ok-bg: #e4f1ea;
+  --ds-ok-line: #b6dcc5;
+  --ds-warn-bg: #f6ecd6;
+  --ds-warn-line: #e2c88a;
+  --ds-blocked-bg: #f6e5df;
+  --ds-blocked-line: #e6bfb2;
+
+  --ds-font-sans: system-ui, -apple-system, 'Segoe UI', 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', Roboto, sans-serif;
+  --ds-font-display: ui-monospace, 'Cascadia Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+  --ds-font-mono: ui-monospace, 'Cascadia Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Noto Sans Mono', monospace;
+  --ds-size-base: 17px;
+  --ds-leading: 1.7;
+  --ds-size-h1: clamp(30px, 6vw, 50px);
+  --ds-size-h2: clamp(20px, 3.2vw, 26px);
+  --ds-size-h3: 16.5px;
+  --ds-size-body: 17px;
+  --ds-size-small: 14.5px;
+  --ds-size-micro: 11.5px;
+  --ds-track-display: 0.02em;
+  --ds-track-eyebrow: 0.16em;
+  --ds-track-body: 0;
+  --ds-weight-display: 700;
+  --ds-weight-heading: 700;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 650;
+  --ds-radius-sm: 5px;
+  --ds-radius-md: 10px;
+  --ds-radius-lg: 14px;
+  --ds-radius-pill: 999px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: 0 1px 0 rgba(255,255,255,.05) inset;
+  --ds-shadow-md: 0 18px 40px -24px rgba(0,0,0,.5);
+  --ds-shadow-lg: 0 24px 60px -30px rgba(0,0,0,.6);
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 14px;
+  --ds-space-4: 18px;
+  --ds-space-5: 26px;
+  --ds-space-6: 40px;
+  --ds-space-7: 60px;
+  --ds-space-8: 80px;
+  --ds-maxw: 1080px;
+  --ds-dur-fast: 150ms;
+  --ds-dur-base: 250ms;
+  --ds-dur-slow: 400ms;
+  --ds-ease-standard: ease;
+  --ds-ease-enter: ease-out;
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #0f1118;
+  --ds-bg2: #0a0c11;
+  --ds-surface: #171a24;
+  --ds-surface2: #1c1f2b;
+  --ds-ink: #e8e9f1;
+  --ds-ink2: #a3a8bb;
+  --ds-muted: #767c91;
+  --ds-line: #262a37;
+  --ds-line-strong: #333848;
+  --ds-accent: #e0a94a;
+  --ds-accent2: #b6853a;
+  --ds-ok: #5fc98e;
+  --ds-warn: #e0b25a;
+  --ds-danger: #e28a70;
+  --ds-info: #e0a94a;
+  --ds-on-accent: #0f1118;
+
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #0f1118;
+  --ds-bg2: #0a0c11;
+  --ds-surface: #171a24;
+  --ds-surface2: #1c1f2b;
+  --ds-ink: #e8e9f1;
+  --ds-ink2: #a3a8bb;
+  --ds-muted: #767c91;
+  --ds-line: #262a37;
+  --ds-line-strong: #333848;
+  --ds-accent: #e0a94a;
+  --ds-accent2: #b6853a;
+  --ds-ok: #5fc98e;
+  --ds-warn: #e0b25a;
+  --ds-danger: #e28a70;
+  --ds-info: #e0a94a;
+  --ds-on-accent: #0f1118;
+
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: var(--ds-bg);
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── RPG 訊息視窗 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-window { position: relative; border: 1.5px solid #c79438; border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(0,0,0,0.10)), #1c2030;
+  color: #f0ead8; padding: 34px 40px;
+  box-shadow: 0 1px 0 rgba(255,255,255,0.05) inset, 0 18px 40px -24px rgba(0,0,0,0.5); }
+:root .ds-window::before { content:""; position:absolute; inset:6px; border:1px solid rgba(199,148,56,0.38);
+  border-radius:9px; pointer-events:none; }
+:root .ds-window .ds-h1 { font-family: var(--ds-font-mono); font-weight: 700; color: #f0ead8; }
+:root .ds-cursor { display:inline-block; color:#c79438; margin-left:4px; animation: ds-blink 1.1s steps(1) infinite; }
+:root .ds-eyebrow { font-family: var(--ds-font-mono); letter-spacing:.16em; text-transform: uppercase; color: var(--ds-accent); }
+:root .ds-chip { font-family: var(--ds-font-mono); font-weight: 600; }
+:root .ds-callout { border-left: 3px solid var(--ds-accent2); }
+@keyframes ds-blink { 50% { opacity: 0 } }
+
+@keyframes ds-blink { 50% { opacity: 0 } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

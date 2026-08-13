@@ -1,0 +1,60 @@
+/* 糖果流行（Muse Dash / Candy Pop）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/muse-dash.json
+   
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #fff4fa;
+  --ds-surface: #ffffff;
+  --ds-surface2: #eefaff;
+  --ds-ink: #2b1b3d;
+  --ds-ink2: #6b5a7e;
+  --ds-muted: #6b5a7e;
+  --ds-line: #2b1b3d;
+  --ds-accent: #ff3d97;
+  --ds-accent2: #1fd0d6;
+  --ds-ok: #1fd0d6;
+  --ds-warn: #ffd23f;
+  --ds-danger: #ff7a7a;
+}
+
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 26px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 4px;
+  border-color: var(--ds-line);
+  border-radius: 22px;
+  padding: 28px 44px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 4px;
+  border-color: var(--ds-line);
+  border-radius: 22px;
+  padding: 14px 28px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #ffffff;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 4px;
+  border-color: var(--ds-line);
+  border-radius: 999px;
+  padding: 10px 20px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：圓角 22px、4px 邊框；實心偏移陰影用第二個 VisualElement 位移堆疊，或 9-slice 貼圖。Fredoka 與 Baloo 2 需匯入 SDF。 */

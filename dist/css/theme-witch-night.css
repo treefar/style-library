@@ -1,0 +1,206 @@
+/* ============================================================
+   夜巫金光（Night Witch）— 深藍紫夜色配月光羊皮與金線光暈。藥草綠、藥水粉、魔法青三支輔色。
+   來源：Claude Design 專案「林中小女巫風格遊戲介面」｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/witch-night.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #f2eee2;
+  --ds-bg2: #e8e2d0;
+  --ds-surface: #fffdf6;
+  --ds-surface2: #e8e2d0;
+  --ds-ink: #1a1d2e;
+  --ds-ink2: #3a3f5e;
+  --ds-muted: #6b6a78;
+  --ds-line: rgba(26, 29, 46, 0.16);
+  --ds-accent: #8a7330;
+  --ds-accent2: #4a3a6a;
+  --ds-ok: #4f6a42;
+  --ds-warn: #9a5a26;
+  --ds-danger: #7a2f2f;
+  --ds-info: #356a6a;
+  --ds-on-accent: #fffdf6;
+  --ds-ink-deep: #0e1020;
+  --ds-plum: #4a3a6a;
+  --ds-plum-light: #6b5689;
+  --ds-twilight: #7a8aa8;
+  --ds-moon: #e8e2d0;
+  --ds-moon-soft: #c8c2b0;
+  --ds-gold-bright: #f0c75a;
+  --ds-gold-dim: #8a7330;
+  --ds-ember: #c97a3e;
+  --ds-moss: #6b8a5a;
+  --ds-rose: #b85c75;
+  --ds-teal: #4a8a8a;
+  --ds-blood: #8b3a3a;
+  --ds-line-soft: rgba(232, 226, 208, 0.08);
+  --ds-glow-gold: 0 0 24px rgba(212, 175, 55, 0.35);
+  --ds-glow-plum: 0 0 30px rgba(107, 86, 137, 0.5);
+  --ds-moss: #4f6a42;
+  --ds-rose: #8a3f52;
+  --ds-teal: #356a6a;
+  --ds-ember: #9a5a26;
+  --ds-blood: #7a2f2f;
+
+  --ds-font-sans: 'Noto Serif TC', 'Cormorant Garamond', serif;
+  --ds-font-display: 'Cinzel', 'Noto Serif TC', serif;
+  --ds-font-mono: 'Cormorant Garamond', 'Noto Serif TC', serif;
+  --ds-size-base: 18px;
+  --ds-leading: 1.7;
+  --ds-size-h1: clamp(38px, 6vw, 68px);
+  --ds-size-h2: 36px;
+  --ds-size-h3: 22px;
+  --ds-size-body: 18px;
+  --ds-size-small: 15px;
+  --ds-size-micro: 12px;
+  --ds-track-display: 0.08em;
+  --ds-track-eyebrow: 0.22em;
+  --ds-track-body: 0.01em;
+  --ds-weight-display: 500;
+  --ds-weight-heading: 500;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 600;
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 14px;
+  --ds-radius-pill: 999px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: inset 0 0 0 1px rgba(212, 175, 55, 0.25);
+  --ds-shadow-md: 0 0 24px rgba(212, 175, 55, 0.35);
+  --ds-shadow-lg: 0 0 30px rgba(107, 86, 137, 0.5);
+  --ds-space-1: 6px;
+  --ds-space-2: 10px;
+  --ds-space-3: 16px;
+  --ds-space-4: 24px;
+  --ds-space-5: 40px;
+  --ds-space-6: 60px;
+  --ds-space-7: 80px;
+  --ds-space-8: 120px;
+  --ds-maxw: 1200px;
+  --ds-dur-fast: 180ms;
+  --ds-dur-base: 320ms;
+  --ds-dur-slow: 2400ms;
+  --ds-ease-standard: ease-out;
+  --ds-ease-enter: cubic-bezier(.16,1,.3,1);
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #1a1d2e;
+  --ds-bg2: #0e1020;
+  --ds-surface: #232744;
+  --ds-surface2: #2e3358;
+  --ds-ink: #e8e2d0;
+  --ds-ink2: #c8c2b0;
+  --ds-muted: #7a8aa8;
+  --ds-line: rgba(232, 226, 208, 0.18);
+  --ds-accent: #d4af37;
+  --ds-accent2: #6b5689;
+  --ds-ok: #6b8a5a;
+  --ds-warn: #c97a3e;
+  --ds-danger: #8b3a3a;
+  --ds-info: #4a8a8a;
+  --ds-on-accent: #1a1d2e;
+  --ds-moss: #6b8a5a;
+  --ds-rose: #b85c75;
+  --ds-teal: #4a8a8a;
+  --ds-ember: #c97a3e;
+  --ds-blood: #8b3a3a;
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #1a1d2e;
+  --ds-bg2: #0e1020;
+  --ds-surface: #232744;
+  --ds-surface2: #2e3358;
+  --ds-ink: #e8e2d0;
+  --ds-ink2: #c8c2b0;
+  --ds-muted: #7a8aa8;
+  --ds-line: rgba(232, 226, 208, 0.18);
+  --ds-accent: #d4af37;
+  --ds-accent2: #6b5689;
+  --ds-ok: #6b8a5a;
+  --ds-warn: #c97a3e;
+  --ds-danger: #8b3a3a;
+  --ds-info: #4a8a8a;
+  --ds-on-accent: #1a1d2e;
+  --ds-moss: #6b8a5a;
+  --ds-rose: #b85c75;
+  --ds-teal: #4a8a8a;
+  --ds-ember: #c97a3e;
+  --ds-blood: #8b3a3a;
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: radial-gradient(ellipse at 30% 20%, rgba(212, 175, 55, 0.06), transparent 50%), radial-gradient(ellipse at 80% 80%, rgba(107, 86, 137, 0.12), transparent 50%), linear-gradient(180deg, #1a1d2e 0%, #0e1020 100%);
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 夜巫金光 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-card { border-color: var(--ds-gold-dim); box-shadow: inset 0 0 0 1px rgba(212,175,55,.25), inset 0 0 30px rgba(212,175,55,.06); }
+:root .ds-card--rare { box-shadow: 0 0 24px rgba(212,175,55,.35); animation: ds-breathe 2.4s ease-in-out infinite; }
+:root .ds-dashed { height:1px; background-image: linear-gradient(90deg, var(--ds-line) 50%, transparent 50%); background-size: 8px 1px; background-repeat: repeat-x; }
+:root .ds-h1, :root .ds-h2 { font-family: var(--ds-font-display); text-transform: uppercase; }
+:root .ds-hand { font-family: 'Caveat', cursive; font-size: 1.35em; color: var(--ds-moon); }
+:root .ds-btn:hover { box-shadow: 0 0 24px rgba(212,175,55,.35); }
+@keyframes ds-breathe { 0%,100% { box-shadow: 0 0 18px rgba(212,175,55,.25) } 50% { box-shadow: 0 0 28px rgba(212,175,55,.45) } }
+
+@keyframes ds-breathe { 0%,100% { box-shadow: 0 0 18px rgba(212,175,55,.25) } 50% { box-shadow: 0 0 28px rgba(212,175,55,.45) } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

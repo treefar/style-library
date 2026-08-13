@@ -1,0 +1,30 @@
+{
+  "styleId": "pipeline-teal",
+  "styleName": "管線青",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Noto Sans TC ExtraBold",
+    "body": "Noto Sans TC",
+    "mono": "ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace"
+  },
+  "colors": {
+    "background": "#e9edf3",
+    "ink": "#141c27",
+    "accent": "#0a7d9e",
+    "accent2": "#0a8f7e",
+    "muted": "#576576",
+    "line": "#d5dde7",
+    "surface": "#ffffff"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "適合流程與選型簡報：一頁一階段，左側大圓序號，右側雙軌對照（兩色標籤）。圖例頁必放，四個語意色都要寫出定義。",
+  "motionNote": "展開細節：把關與踩雷區塊用 hidden 切換，箭頭 › 旋轉 90 度（200ms），內容不做高度動畫以免抖動。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

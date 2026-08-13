@@ -1,0 +1,30 @@
+{
+  "styleId": "capcom-codex",
+  "styleName": "典籍金箔",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Cinzel（英）／Noto Serif TC（中）",
+    "body": "Noto Serif TC",
+    "mono": "'Cormorant Unicase', 'Cinzel', serif"
+  },
+  "colors": {
+    "background": "#f4ead8",
+    "ink": "#1c1308",
+    "accent": "#8a5a1a",
+    "accent2": "#b88a3a",
+    "muted": "#5a3a14",
+    "line": "#5a3a14",
+    "surface": "#efe2bf"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "1920×1080。每頁內縮 36px 畫金線框；頁首中央放 Cinzel 大寫字距 9px 的書脊文字，頁尾放印記。章節頁用六角匾額放標題，配 96px 圓形徽章編號。內文襯線 20pt 起跳、行高 1.7。",
+  "motionNote": "典籍翻頁：面板從 translateY(24px)、opacity 0 升起，420ms，全程不縮放。金線用 clip-path 由中間向兩側畫開。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}

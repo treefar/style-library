@@ -1,0 +1,74 @@
+/* 管線青（Pipeline Teal）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/pipeline-teal.json
+   
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #e9edf3;
+  --ds-surface: #ffffff;
+  --ds-surface2: #f2f5fa;
+  --ds-ink: #141c27;
+  --ds-ink2: #576576;
+  --ds-muted: #576576;
+  --ds-line: #d5dde7;
+  --ds-accent: #0a7d9e;
+  --ds-accent2: #0a8f7e;
+  --ds-ok: #0a8f7e;
+  --ds-warn: #b06a00;
+  --ds-danger: #cf1e63;
+}
+
+.ds-dark {
+  --ds-bg: #080b11;
+  --ds-surface: #121826;
+  --ds-surface2: #19212f;
+  --ds-ink: #e6edf6;
+  --ds-ink2: #93a2b8;
+  --ds-muted: #5f6f85;
+  --ds-line: #26324a;
+  --ds-accent: #46c6e6;
+  --ds-accent2: #37e0c8;
+  --ds-ok: #37e0c8;
+  --ds-warn: #f6b93f;
+  --ds-danger: #ff5c93;
+}
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 16px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 14px;
+  padding: 18px 26px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 14px;
+  padding: 10px 18px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #ffffff;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 999px;
+  padding: 6px 14px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：適合做 Editor 的流程精靈：圓角 14px、語意四色用四個 USS class；序號圓圈用 border-radius 50%。 */

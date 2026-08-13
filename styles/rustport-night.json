@@ -1,0 +1,198 @@
+{
+  "id": "rustport-night",
+  "category": "game",
+  "name": "鏽港夜行",
+  "nameEn": "Rustport Night",
+  "emoji": "🏮",
+  "tagline": "暖橘燈火配深紫夜色，奶油色 3px 描邊框。高解析像素 JRPG 的完整 HUD。",
+  "source": {
+    "from": "Claude Design 專案「風來之國風格遊戲介面」→ 成品《鏽港夜行 Pixel RPG Interface》",
+    "path": "_source/風來之國風格遊戲介面/Pixel RPG Interface.html（樣式內嵌於 :root）",
+    "extracted": "2026-08-11",
+    "note": "致敬《風來之國》(Eastward) 的色調與氛圍，圖示與頭像全為原創像素圖，非複製原作素材。"
+  },
+  "useFor": [
+    "像素 JRPG 的遊戲內 HUD",
+    "對話系統與分支選項介面",
+    "背包與道具欄",
+    "溫暖末世或港口題材",
+    "視覺小說的遊戲化介面"
+  ],
+  "avoid": [
+    "正式文件",
+    "冷色科技題材",
+    "需要大量文字閱讀的頁面"
+  ],
+  "supportsDark": false,
+  "defaultMode": "dark",
+  "darkNote": "夜色是這套的前提。暖橘之所以成立，是因為背景夠暗；換成淺底會整個垮掉。",
+  "color": {
+    "dark": {
+      "bg": "#14122a",
+      "bg2": "#0b0a18",
+      "surface": "#231a33",
+      "surface2": "#2f2340",
+      "ink": "#f4dcae",
+      "ink2": "#7a6a8c",
+      "muted": "#7a6a8c",
+      "line": "#f4dcae",
+      "accent": "#ef8a3c",
+      "accent2": "#48b3a4",
+      "ok": "#79c25c",
+      "warn": "#f6c65b",
+      "danger": "#d8483e",
+      "info": "#48b3a4",
+      "onAccent": "#120f1e"
+    }
+  },
+  "extraColors": {
+    "deep": "#0b0a18",
+    "panel2": "#2f2340",
+    "cream": "#f4dcae",
+    "inkDeep": "#120f1e",
+    "red": "#d8483e",
+    "gold": "#f6c65b",
+    "teal": "#48b3a4",
+    "green": "#79c25c",
+    "slotBg": "#1a1430",
+    "borderSoft": "#4a3a5e",
+    "windowGlow": "0 0 12px 2px rgba(246,198,91,.35)",
+    "lampGlow": "0 0 28px 12px rgba(239,138,60,.32)"
+  },
+  "semantics": {
+    "heart": {
+      "meaning": "心量（HP）",
+      "light": "#d8483e",
+      "dark": "#d8483e"
+    },
+    "stamina": {
+      "meaning": "體力",
+      "light": "#79c25c",
+      "dark": "#79c25c"
+    },
+    "energy": {
+      "meaning": "能量／魔力",
+      "light": "#48b3a4",
+      "dark": "#48b3a4"
+    },
+    "coin": {
+      "meaning": "金幣與獎勵",
+      "light": "#f6c65b",
+      "dark": "#f6c65b"
+    },
+    "note": "紅綠青金四色對應四種資源條，不可互換。橘色（accent）保留給燈火與互動提示，不當資源色用。"
+  },
+  "type": {
+    "sans": "'Noto Sans TC', sans-serif",
+    "display": "'Silkscreen', 'Noto Sans TC', monospace",
+    "mono": "'Silkscreen', monospace",
+    "webfont": "https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Noto+Sans+TC:wght@500;700;900&display=swap",
+    "baseSize": "14px",
+    "leading": "1.6",
+    "scale": {
+      "h1": "28px",
+      "h2": "20px",
+      "h3": "16px",
+      "body": "14px",
+      "small": "13px",
+      "micro": "10px"
+    },
+    "tracking": {
+      "display": "1px",
+      "eyebrow": "1px",
+      "body": "0"
+    },
+    "weight": {
+      "display": "700",
+      "heading": "700",
+      "body": "500",
+      "strong": "700"
+    },
+    "note": "分工很清楚：Silkscreen（像素英文）給標籤、數值、快捷鍵提示；Noto Sans TC 700 給中文對白與按鈕。中文絕對不要用像素字型硬撐，會糊。標籤一律大寫加 1px 字距。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "pill": "0"
+    },
+    "border": {
+      "width": "3px",
+      "style": "solid",
+      "color": "#f4dcae"
+    },
+    "shadow": {
+      "sm": "0 0 0 1px rgba(244,220,174,.35)",
+      "md": "0 0 0 3px #120f1e, 3px 3px 0 3px rgba(0,0,0,.45)",
+      "lg": "0 0 0 6px #0b0a18, 0 0 0 9px #2b2340, 0 24px 60px rgba(0,0,0,.7)"
+    },
+    "space": [
+      "4px",
+      "5px",
+      "6px",
+      "10px",
+      "14px",
+      "20px",
+      "32px",
+      "52px"
+    ],
+    "maxWidth": "none",
+    "note": "圓角一律 0。招牌做法是三層框：3px 奶油色主框 → 0 0 0 3px 深墨外框 → 3px 3px 0 偏移黑影。這三層一起才有厚度，少一層就變扁。道具格固定 52×52。"
+  },
+  "surface": {
+    "pageBackground": "#14122a",
+    "signature": "夜色碼頭：深紫底 ＋ 遠景窗戶用 9×12px 的金色小方塊加 0 0 12px 2px 金光暈 ＋ 街燈用 0 0 28px 12px 橘光暈。光暈是這套「溫暖」的唯一來源，不能省。"
+  },
+  "components": {
+    "button": ".ch 樣式：#1a1430 底、3px #4a3a5e 邊、Noto Sans TC 700 14px 奶油色字、padding 6px 14px、圓角 0。",
+    "card": ".frame：panel 底、3px 奶油邊、0 0 0 3px 深墨外框、3px 偏移黑影。",
+    "heading": "英文用 Silkscreen 大寫加字距，中文用 Noto Sans TC 900。",
+    "chip": ".tag：Silkscreen 10px、1px 字距、大寫、dim 色，無底無框。",
+    "table": ".stat 列：左右分置、Silkscreen 11px、dim 色、底線用 1px dashed #4a3a5e。",
+    "callout": "對話框：frame 三層框 ＋ 左側角色頭像 ＋ 打字機文字 ＋ 分支選項列。",
+    "bar": "資源條：132×10px、#120f1e 底、3px 深墨邊、外加 1px 奶油色半透明外框；填充色依資源語意（紅／綠／青）。",
+    "slot": "道具格：52×52、#1a1430 底、3px 奶油邊、0 0 0 3px 深墨外框、grid place-items center。",
+    "tab": "分頁：#1a1430 底、3px 深墨邊、border-bottom: none（與內容區相連），13px 700 字重加 1px 字距。",
+    "key": "快捷鍵提示：Silkscreen 10px、dim 色，圖示與文字間距 5px。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "250ms",
+      "base": "350ms",
+      "slow": "600ms"
+    },
+    "easing": {
+      "standard": "steps(4)",
+      "enter": "steps(8)",
+      "exit": "steps(4)"
+    },
+    "signature": "資源條變化用 width .35s steps(8)——分八格跳動而不是平滑滑動；淡入用 opacity .25s steps(4)。場景中的燈與角色用 bob 上下浮動 4px。",
+    "keyframes": "@keyframes ds-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }",
+    "hover": "邊框從 #4a3a5e 換成奶油色，無位移。",
+    "reducedMotion": "bob 停止；資源條改為直接跳到目標值。"
+  },
+  "assets": {
+    "illustration": "高解析度像素（比 NES 細，接近 SNES 到 GBA 之間）。暖橘燈火與深紫陰影的對比是主軸，中間調要壓掉。",
+    "icon": "像素圖示配 3px 框的格子。原創繪製，不要用現成素材包。",
+    "texture": "光暈（box-shadow 做的）為主，不用雜訊或掃描線——這套走的是「乾淨的夜」不是「壞掉的螢幕」。",
+    "imagePrompt": "16-bit pixel art night harbour scene, deep purple and indigo shadows, warm orange lamplight glow, cream coloured UI frames with thick borders, rusty industrial props, cozy melancholic atmosphere, high resolution pixel art not NES-era",
+    "audio": "環境音為主：海浪、遠處汽笛、雨。UI 音輕柔不刺耳。BGM 走爵士或民謠編制。",
+    "ui": "HUD 四件套（心量／體力／能量／金幣）＋ 小地圖固定在畫面角落；對話一律配頭像與打字機；背包可開闔且有詳情面板。操作提示（空白鍵推進、I 開背包、1-4 快捷、Esc 關閉）要一直看得見。"
+  },
+  "unity": {
+    "colorSpace": "Linear（光暈需要）",
+    "uiToolkit": "圓角 0、3px 邊框；三層框用 9-slice 一次做完比疊三層 VisualElement 省事。Silkscreen 需匯入 SDF，中文用 Noto Sans TC。",
+    "materials": "Unlit 像素貼圖（Point filter），光暈另用 Additive 材質的貼圖疊上去。",
+    "postprocess": "Bloom（只讓燈火發光，threshold 調高）＋ 輕微 vignette。不要掃描線。"
+  },
+  "pptx": {
+    "titleFont": "Silkscreen（英）／Noto Sans TC Black（中）",
+    "bodyFont": "Noto Sans TC",
+    "bg": "#14122a",
+    "ink": "#f4dcae",
+    "accent": "#ef8a3c",
+    "accent2": "#48b3a4",
+    "layoutNotes": "深紫底。標題英文用 Silkscreen 加 1px 字距。重點區塊套三層框（奶油邊＋深墨外框＋偏移黑影）。資源或進度用 132×10px 的像素條表示。適合做遊戲介面提案，不適合純文字簡報。"
+  }
+}

@@ -1,0 +1,74 @@
+/* 怪異事件簿（Urban Legend Dossier）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/urban-legend.json
+   
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #08080a;
+  --ds-surface: #15131a;
+  --ds-surface2: #1c1a22;
+  --ds-ink: #ece7d8;
+  --ds-ink2: #b9b2a3;
+  --ds-muted: #6e685c;
+  --ds-line: #2a2630;
+  --ds-accent: #c8202a;
+  --ds-accent2: #2dff8a;
+  --ds-ok: #2dff8a;
+  --ds-warn: #f5b13a;
+  --ds-danger: #c8202a;
+}
+
+.ds-dark {
+  --ds-bg: #08080a;
+  --ds-surface: #15131a;
+  --ds-surface2: #1c1a22;
+  --ds-ink: #ece7d8;
+  --ds-ink2: #b9b2a3;
+  --ds-muted: #6e685c;
+  --ds-line: #2a2630;
+  --ds-accent: #c8202a;
+  --ds-accent2: #2dff8a;
+  --ds-ok: #2dff8a;
+  --ds-warn: #f5b13a;
+  --ds-danger: #c8202a;
+}
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 18px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 2px;
+  padding: 32px 48px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 2px;
+  padding: 14px 32px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #ece7d8;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 999px;
+  padding: 8px 20px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：方角、1px 邊框；掃描線與雜訊用全螢幕 shader 或 overlay 貼圖，不要每個元件各做一份。三套主題用三組 USS variables 切換。 */

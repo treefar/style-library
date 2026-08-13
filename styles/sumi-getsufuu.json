@@ -1,0 +1,214 @@
+{
+  "id": "sumi-getsufuu",
+  "category": "game",
+  "name": "和紙墨繪",
+  "nameEn": "Sumi-e Getsufuu",
+  "emoji": "🏮",
+  "tagline": "朱紅、金與和紙纖維。紙底三態可切換：生紙、墨夜、血月。書法體標題。",
+  "source": {
+    "from": "Claude Design 專案「月風魔傳-不朽之月」",
+    "path": "_source/月風魔傳-不朽之月/styles.css（原生設計系統，washi / sumi-e visual language）",
+    "extracted": "2026-08-10"
+  },
+  "useFor": [
+    "和風動作或忍者題材遊戲",
+    "妖怪與民俗題材",
+    "劇本與設定集",
+    "祭典活動視覺",
+    "日式恐怖"
+  ],
+  "avoid": [
+    "科技產品簡報",
+    "西式奇幻",
+    "兒童向明亮內容"
+  ],
+  "supportsDark": true,
+  "defaultMode": "dark",
+  "color": {
+    "dark": {
+      "bg": "#14100c",
+      "bg2": "#08060a",
+      "surface": "#1f1812",
+      "surface2": "#2b1a10",
+      "ink": "#e7d9b8",
+      "ink2": "#c9b890",
+      "muted": "#9a8868",
+      "line": "#806230",
+      "accent": "#c8341d",
+      "accent2": "#c9a04a",
+      "ok": "#3d6a4a",
+      "warn": "#e6c87a",
+      "danger": "#8c1c10",
+      "info": "#5a8090",
+      "onAccent": "#f0e8d3"
+    },
+    "light": {
+      "bg": "#e7d9b8",
+      "bg2": "#c9b890",
+      "surface": "#f0e8d3",
+      "surface2": "#c9b890",
+      "ink": "#1a0f0a",
+      "ink2": "#3a2a1c",
+      "muted": "#5e4a32",
+      "line": "#9a8868",
+      "accent": "#c8341d",
+      "accent2": "#806230",
+      "ok": "#3d6a4a",
+      "warn": "#806230",
+      "danger": "#8c1c10",
+      "info": "#4a6470",
+      "onAccent": "#f0e8d3"
+    }
+  },
+  "extraColors": {
+    "bgVoid": "#08060a",
+    "paperMid": "#c9b890",
+    "paperAged": "#9a8868",
+    "shuDeep": "#8c1c10",
+    "shuDark": "#5e120a",
+    "goldLight": "#e6c87a",
+    "goldDeep": "#806230",
+    "bone": "#f0e8d3",
+    "spirit": "#5a8090",
+    "jade": "#3d6a4a",
+    "murasaki": "#4a2848"
+  },
+  "semantics": {
+    "shu": {
+      "meaning": "朱：攻擊、危險、鳥居與封印",
+      "light": "#c8341d",
+      "dark": "#c8341d"
+    },
+    "gold": {
+      "meaning": "金：稀有、神性、獎勵",
+      "light": "#806230",
+      "dark": "#c9a04a"
+    },
+    "spirit": {
+      "meaning": "鬼火青：靈體、超自然",
+      "light": "#4a6470",
+      "dark": "#5a8090"
+    },
+    "jade": {
+      "meaning": "翠：治癒、自然",
+      "light": "#3d6a4a",
+      "dark": "#3d6a4a"
+    },
+    "murasaki": {
+      "meaning": "紫：貴族、詛咒、boss",
+      "light": "#4a2848",
+      "dark": "#4a2848"
+    },
+    "note": "五色各有明確語意，是這套風格能撐起整個遊戲 UI 的關鍵。不要臨時加第六色。"
+  },
+  "type": {
+    "sans": "'Shippori Mincho B1', 'Yuji Syuku', serif",
+    "display": "'Yuji Syuku', 'Shippori Mincho B1', serif",
+    "mono": "'Shippori Mincho B1', serif",
+    "webfont": "https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap",
+    "baseSize": "20px",
+    "leading": "1.75",
+    "scale": {
+      "h1": "96px",
+      "h2": "56px",
+      "h3": "32px",
+      "body": "20px",
+      "small": "16px",
+      "micro": "13px"
+    },
+    "tracking": {
+      "display": "0.08em",
+      "eyebrow": "0.24em",
+      "body": "0.02em"
+    },
+    "weight": {
+      "display": "400",
+      "heading": "600",
+      "body": "400",
+      "strong": "700"
+    },
+    "note": "標題用 Yuji Syuku 書法體（只有日文漢字與假名，繁體缺字時退 Shippori Mincho B1）。直排標題要用 writing-mode: vertical-rl 才對味。拉丁文用 Cormorant Garamond 斜體。"
+  },
+  "shape": {
+    "radius": {
+      "sm": "0",
+      "md": "0",
+      "lg": "50% 10% 50% 10%",
+      "pill": "999px"
+    },
+    "border": {
+      "width": "1px",
+      "style": "solid",
+      "color": "#806230"
+    },
+    "shadow": {
+      "sm": "inset 0 0 0 1px rgba(255,255,255,0.3)",
+      "md": "inset 0 0 0 2px #c8341d, inset 0 0 8px rgba(0,0,0,0.35)",
+      "lg": "0 0 0 1px #c9a04a, inset 0 0 0 1px #c9a04a"
+    },
+    "space": [
+      "6px",
+      "12px",
+      "20px",
+      "30px",
+      "48px",
+      "72px",
+      "108px",
+      "150px"
+    ],
+    "maxWidth": "1440px",
+    "note": "方角為主。唯一的曲線是印章／花瓣造型的 50% 10% 50% 10% 不對稱圓角。邊框永遠是 1px 金深或 2px 朱，不要用粗黑框。"
+  },
+  "surface": {
+    "pageBackground": "washi-dark：#14100c 底 ＋ 朱與金的 radial 光暈 ＋ 1px 直橫細線紋 ＋ feTurbulence 雜訊 SVG，全部 multiply 混合。",
+    "signature": "和紙紋理三態：.washi（生紙，淺底）／.washi-dark（墨夜，深底）／.washi-blood（血月，朱底）。每一態都是「radial 光暈 ＋ 兩組 repeating-linear-gradient 纖維線 ＋ SVG feTurbulence 雜訊」三層疊 multiply。這個配方是整套風格的地基，不能簡化成純色。"
+  },
+  "components": {
+    "button": "方角、1px 金框、透明底、字距 .25em；hover 換朱底生成色字。",
+    "card": "和紙底、1px 金深框、內縮一圈細線；重要卡片改 2px 朱框加內陰影。",
+    "heading": "直排書法標題配一枚朱色印章（不對稱圓角），或橫排加 24px 字距的金色 eyebrow。",
+    "chip": "小型和風札：方角、1px 語意色框、語意色文字。",
+    "table": "無外框，僅 1px 紙陳色橫線；表頭金色小字加字距。",
+    "callout": "血月底（.washi-blood）的警示區塊，或生紙底的旁註。",
+    "seal": "朱印：50% 10% 50% 10% 圓角、朱底、生成色字、inset 陰影做出蓋印的凹陷感。"
+  },
+  "motion": {
+    "duration": {
+      "fast": "200ms",
+      "base": "400ms",
+      "slow": "3000ms"
+    },
+    "easing": {
+      "standard": "ease-out",
+      "enter": "cubic-bezier(.16,1,.3,1)",
+      "exit": "ease-in"
+    },
+    "signature": "金光橫掃（shimmer-pan）：金色元件上有一道極淡的高光每 3 秒橫掃一次。搭配 float-up（靈魂或花瓣緩慢上升）與 pulse-gold（金色呼吸）。",
+    "keyframes": "@keyframes ds-shimmer { from { background-position: -200% 0 } to { background-position: 200% 0 } }\n@keyframes ds-float-up { from { transform: translateY(0); opacity: .8 } to { transform: translateY(-60px); opacity: 0 } }",
+    "hover": "朱色元件加深並讓內陰影變重，像被壓下去的印章。",
+    "reducedMotion": "停掉 float-up 與 shimmer，保留靜態光暈。"
+  },
+  "assets": {
+    "illustration": "浮世繪或水墨：粗細變化的筆觸、留白、平塗色塊。人物用剪影或線稿，不要厚塗。",
+    "icon": "家紋、鳥居、勾玉、符咒。實心單色。",
+    "texture": "和紙纖維（必要）、墨暈、金箔碎片。",
+    "imagePrompt": "japanese sumi-e ink painting on washi paper, vermillion red and gold leaf accents, deep charcoal background, brush stroke calligraphy, yokai folklore motif, textured handmade paper, minimal composition with negative space",
+    "audio": "尺八、太鼓、鈴。UI 音用木魚或紙門推拉聲。BGM 走能劇或祭囃子。",
+    "ui": "五色語意要一致到底；直排文字與橫排混用時，直排留給標題與詩句，橫排留給資料。"
+  },
+  "unity": {
+    "colorSpace": "Linear",
+    "uiToolkit": "方角、1px 邊框；和紙紋理一定要用貼圖（CSS 那套 SVG 雜訊在 Unity 沒有對應）。Yuji Syuku 需匯入 SDF 並確認漢字覆蓋率。",
+    "materials": "紙面高粗糙度霧面；金色低粗糙度、金屬度 0.8；朱色平塗不反光。",
+    "postprocess": "Bloom 只給金與鬼火青；film grain 模擬紙紋；vignette 中等。"
+  },
+  "pptx": {
+    "titleFont": "Yuji Syuku（日式漢字）／Noto Serif TC（繁體備援）",
+    "bodyFont": "Shippori Mincho B1 或 Noto Serif TC",
+    "bg": "#14100c",
+    "ink": "#e7d9b8",
+    "accent": "#c8341d",
+    "accent2": "#c9a04a",
+    "layoutNotes": "墨夜底為主，章節頁可切血月底。標題用書法體配朱印，eyebrow 用金色 24px 字距。內文生成色 20pt、行高 1.75。和紙紋理要做進母版背景，不能只用純色。"
+  }
+}

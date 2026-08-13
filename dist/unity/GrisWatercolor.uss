@@ -1,0 +1,60 @@
+/* 水彩由灰轉彩（GRIS Watercolor）— Unity UI Toolkit
+   由 tools/build.mjs 產生，來源 styles/gris-watercolor.json
+   
+   明暗切換：把 .ds-dark 掛在根 VisualElement 上。 */
+
+:root {
+  --ds-bg: #ece5d9;
+  --ds-surface: #fffdf6;
+  --ds-surface2: #e3dbcc;
+  --ds-ink: #2c2823;
+  --ds-ink2: #564e43;
+  --ds-muted: #756c5e;
+  --ds-line: #d8cfbd;
+  --ds-accent: #2f7596;
+  --ds-accent2: #bd564a;
+  --ds-ok: #6f9266;
+  --ds-warn: #dbab44;
+  --ds-danger: #bd564a;
+}
+
+
+.ds-root {
+  background-color: var(--ds-bg);
+  color: var(--ds-ink);
+  font-size: 31px;
+}
+.ds-card {
+  background-color: var(--ds-surface);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 5px 5px 0 0;
+  padding: 48px 72px;
+}
+.ds-btn {
+  background-color: var(--ds-surface);
+  color: var(--ds-ink);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 5px 5px 0 0;
+  padding: 22px 48px;
+  -unity-font-style: bold;
+}
+.ds-btn--primary {
+  background-color: var(--ds-accent);
+  color: #fffdf6;
+  border-color: var(--ds-accent);
+}
+.ds-chip {
+  background-color: var(--ds-surface2);
+  color: var(--ds-ink2);
+  border-width: 1px;
+  border-color: var(--ds-line);
+  border-radius: 50%;
+  padding: 16px 32px;
+}
+.ds-h1 { font-size: 32px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-h2 { font-size: 22px; color: var(--ds-ink); -unity-font-style: bold; }
+.ds-muted { color: var(--ds-muted); }
+
+/* 專案落地備註：圓角極小、1px 邊框；水彩暈染用貼圖或 shader，不要用 UI Toolkit 硬疊。Cormorant 需匯入 SDF。 */

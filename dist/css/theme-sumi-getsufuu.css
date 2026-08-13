@@ -1,0 +1,208 @@
+/* ============================================================
+   和紙墨繪（Sumi-e Getsufuu）— 朱紅、金與和紙纖維。紙底三態可切換：生紙、墨夜、血月。書法體標題。
+   來源：Claude Design 專案「月風魔傳-不朽之月」｜抽取日 2026-08-10
+   由 tools/build.mjs 從 styles/sumi-getsufuu.json 產生，不要直接改這個檔。
+   ============================================================ */
+
+:root {
+  --ds-bg: #e7d9b8;
+  --ds-bg2: #c9b890;
+  --ds-surface: #f0e8d3;
+  --ds-surface2: #c9b890;
+  --ds-ink: #1a0f0a;
+  --ds-ink2: #3a2a1c;
+  --ds-muted: #5e4a32;
+  --ds-line: #9a8868;
+  --ds-accent: #c8341d;
+  --ds-accent2: #806230;
+  --ds-ok: #3d6a4a;
+  --ds-warn: #806230;
+  --ds-danger: #8c1c10;
+  --ds-info: #4a6470;
+  --ds-on-accent: #f0e8d3;
+  --ds-bg-void: #08060a;
+  --ds-paper-mid: #c9b890;
+  --ds-paper-aged: #9a8868;
+  --ds-shu-deep: #8c1c10;
+  --ds-gold-light: #e6c87a;
+  --ds-gold-deep: #806230;
+  --ds-bone: #f0e8d3;
+  --ds-spirit: #5a8090;
+  --ds-jade: #3d6a4a;
+  --ds-murasaki: #4a2848;
+  --ds-shu: #c8341d;
+  --ds-gold: #806230;
+  --ds-spirit: #4a6470;
+  --ds-jade: #3d6a4a;
+  --ds-murasaki: #4a2848;
+
+  --ds-font-sans: 'Shippori Mincho B1', 'Yuji Syuku', serif;
+  --ds-font-display: 'Yuji Syuku', 'Shippori Mincho B1', serif;
+  --ds-font-mono: 'Shippori Mincho B1', serif;
+  --ds-size-base: 20px;
+  --ds-leading: 1.75;
+  --ds-size-h1: 96px;
+  --ds-size-h2: 56px;
+  --ds-size-h3: 32px;
+  --ds-size-body: 20px;
+  --ds-size-small: 16px;
+  --ds-size-micro: 13px;
+  --ds-track-display: 0.08em;
+  --ds-track-eyebrow: 0.24em;
+  --ds-track-body: 0.02em;
+  --ds-weight-display: 400;
+  --ds-weight-heading: 600;
+  --ds-weight-body: 400;
+  --ds-weight-strong: 700;
+  --ds-radius-sm: 0;
+  --ds-radius-md: 0;
+  --ds-radius-lg: 50% 10% 50% 10%;
+  --ds-radius-pill: 999px;
+  --ds-border-width: 1px;
+  --ds-shadow-sm: inset 0 0 0 1px rgba(255,255,255,0.3);
+  --ds-shadow-md: inset 0 0 0 2px #c8341d, inset 0 0 8px rgba(0,0,0,0.35);
+  --ds-shadow-lg: 0 0 0 1px #c9a04a, inset 0 0 0 1px #c9a04a;
+  --ds-space-1: 6px;
+  --ds-space-2: 12px;
+  --ds-space-3: 20px;
+  --ds-space-4: 30px;
+  --ds-space-5: 48px;
+  --ds-space-6: 72px;
+  --ds-space-7: 108px;
+  --ds-space-8: 150px;
+  --ds-maxw: 1440px;
+  --ds-dur-fast: 200ms;
+  --ds-dur-base: 400ms;
+  --ds-dur-slow: 3000ms;
+  --ds-ease-standard: ease-out;
+  --ds-ease-enter: cubic-bezier(.16,1,.3,1);
+  --ds-ease-exit: ease-in;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --ds-bg: #14100c;
+  --ds-bg2: #08060a;
+  --ds-surface: #1f1812;
+  --ds-surface2: #2b1a10;
+  --ds-ink: #e7d9b8;
+  --ds-ink2: #c9b890;
+  --ds-muted: #9a8868;
+  --ds-line: #806230;
+  --ds-accent: #c8341d;
+  --ds-accent2: #c9a04a;
+  --ds-ok: #3d6a4a;
+  --ds-warn: #e6c87a;
+  --ds-danger: #8c1c10;
+  --ds-info: #5a8090;
+  --ds-on-accent: #f0e8d3;
+  --ds-shu: #5e120a;
+  --ds-shu: #c8341d;
+  --ds-gold: #c9a04a;
+  --ds-spirit: #5a8090;
+  --ds-jade: #3d6a4a;
+  --ds-murasaki: #4a2848;
+  }
+}
+:root[data-theme="dark"] {
+  --ds-bg: #14100c;
+  --ds-bg2: #08060a;
+  --ds-surface: #1f1812;
+  --ds-surface2: #2b1a10;
+  --ds-ink: #e7d9b8;
+  --ds-ink2: #c9b890;
+  --ds-muted: #9a8868;
+  --ds-line: #806230;
+  --ds-accent: #c8341d;
+  --ds-accent2: #c9a04a;
+  --ds-ok: #3d6a4a;
+  --ds-warn: #e6c87a;
+  --ds-danger: #8c1c10;
+  --ds-info: #5a8090;
+  --ds-on-accent: #f0e8d3;
+  --ds-shu: #5e120a;
+  --ds-shu: #c8341d;
+  --ds-gold: #c9a04a;
+  --ds-spirit: #5a8090;
+  --ds-jade: #3d6a4a;
+  --ds-murasaki: #4a2848;
+}
+
+/* ── 基礎 ───────────────────────────────────────── */
+:root {
+  background: washi-dark：#14100c 底 ＋ 朱與金的 radial 光暈 ＋ 1px 直橫細線紋 ＋ feTurbulence 雜訊 SVG，全部 multiply 混合。;
+  color: var(--ds-ink);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-size-base);
+  line-height: var(--ds-leading);
+  -webkit-font-smoothing: antialiased;
+}
+:root .ds-wrap { max-width: var(--ds-maxw); margin: 0 auto; padding: var(--ds-space-6) var(--ds-space-5); }
+:root .ds-h1 { font-size: var(--ds-size-h1); font-weight: var(--ds-weight-display); letter-spacing: var(--ds-track-display); line-height: 1.15; margin: 0 0 var(--ds-space-3); text-wrap: balance; }
+:root .ds-h2 { font-size: var(--ds-size-h2); font-weight: var(--ds-weight-heading); line-height: 1.25; margin: 0 0 var(--ds-space-2); text-wrap: balance; }
+:root .ds-h3 { font-size: var(--ds-size-h3); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-2); }
+:root .ds-body { font-size: var(--ds-size-body); color: var(--ds-ink2); margin: 0 0 var(--ds-space-3); }
+:root .ds-small { font-size: var(--ds-size-small); color: var(--ds-muted); }
+:root .ds-mono { font-family: var(--ds-font-mono); font-variant-numeric: tabular-nums; }
+:root .ds-eyebrow { font-size: var(--ds-size-micro); letter-spacing: var(--ds-track-eyebrow); text-transform: uppercase; color: var(--ds-accent); font-weight: var(--ds-weight-strong); margin: 0 0 var(--ds-space-3); }
+:root a { color: var(--ds-accent); text-underline-offset: 3px; }
+
+/* ── 元件 ───────────────────────────────────────── */
+:root .ds-card {
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+  box-shadow: var(--ds-shadow-md);
+}
+:root .ds-btn {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font: inherit; font-weight: var(--ds-weight-strong); cursor: pointer;
+  background: var(--ds-surface); color: var(--ds-ink);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-2) var(--ds-space-4);
+  transition: background var(--ds-dur-fast) var(--ds-ease-standard), border-color var(--ds-dur-fast) var(--ds-ease-standard), box-shadow var(--ds-dur-fast) var(--ds-ease-standard), transform var(--ds-dur-fast) var(--ds-ease-standard);
+}
+:root .ds-btn--primary { background: var(--ds-accent); color: var(--ds-on-accent); border-color: var(--ds-accent); }
+:root .ds-btn:disabled { opacity: .55; cursor: not-allowed; }
+:root .ds-chip {
+  display: inline-flex; align-items: center; gap: var(--ds-space-2);
+  font-size: var(--ds-size-small);
+  background: var(--ds-surface2); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-radius: var(--ds-radius-pill);
+  padding: var(--ds-space-1) var(--ds-space-4);
+}
+:root .ds-callout {
+  background: var(--ds-surface); color: var(--ds-ink2);
+  border: var(--ds-border-width) solid var(--ds-line);
+  border-left: 3px solid var(--ds-accent);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-4) var(--ds-space-5);
+}
+:root .ds-table { width: 100%; border-collapse: collapse; font-size: var(--ds-size-small); background: var(--ds-surface); }
+:root .ds-table th, :root .ds-table td { text-align: left; padding: var(--ds-space-3) var(--ds-space-4); border-bottom: 1px solid var(--ds-line); vertical-align: top; }
+:root .ds-table thead th { font-family: var(--ds-font-mono); font-size: var(--ds-size-micro); letter-spacing: .06em; text-transform: uppercase; color: var(--ds-muted); background: var(--ds-surface2); }
+:root :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
+
+/* ── 和紙墨繪 的識別特徵（不可省略，省了就不是這個風格）── */
+:root .ds-washi { background-color: var(--ds-paper-mid);
+  background-image:
+    radial-gradient(ellipse at 30% 20%, rgba(0,0,0,0.04), transparent 60%),
+    repeating-linear-gradient(90deg, rgba(0,0,0,0.025) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.018) 0 1px, transparent 1px 4px);
+  background-blend-mode: multiply; color: #1a0f0a; }
+:root .ds-seal { border-radius: 50% 10% 50% 10%; background: var(--ds-accent); color: var(--ds-bone);
+  display:grid; place-items:center; box-shadow: inset 0 0 0 2px var(--ds-accent), inset 0 0 8px rgba(0,0,0,.35); }
+:root .ds-h1, :root .ds-h2 { font-family: var(--ds-font-display); }
+:root .ds-vertical { writing-mode: vertical-rl; letter-spacing: .2em; }
+:root .ds-card { border-color: var(--ds-gold-deep); }
+@keyframes ds-float-up { from { transform: translateY(0); opacity:.8 } to { transform: translateY(-60px); opacity:0 } }
+
+@keyframes ds-shimmer { from { background-position: -200% 0 } to { background-position: 200% 0 } }
+@keyframes ds-float-up { from { transform: translateY(0); opacity: .8 } to { transform: translateY(-60px); opacity: 0 } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root *, :root *::before, :root *::after { animation: none !important; transition: none !important; }
+}

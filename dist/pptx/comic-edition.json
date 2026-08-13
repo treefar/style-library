@@ -1,0 +1,30 @@
+{
+  "styleId": "comic-edition",
+  "styleName": "漫畫特刊",
+  "slideSize": "1280x720",
+  "fonts": {
+    "title": "Bangers（英）／Noto Sans TC Black（中）",
+    "body": "Noto Sans TC",
+    "mono": "'Cascadia Mono', Consolas, monospace"
+  },
+  "colors": {
+    "background": "#f4ecd8",
+    "ink": "#0f0d0a",
+    "accent": "#e63946",
+    "accent2": "#1d4ed8",
+    "muted": "#5a5148",
+    "line": "#0f0d0a",
+    "surface": "#fffaf0"
+  },
+  "typeScale": {
+    "title": "42pt",
+    "h1Cover": "74pt",
+    "body": "21pt",
+    "caption": "16pt",
+    "footer": "13pt"
+  },
+  "layout": "每頁當一格漫畫：粗黑外框佔滿版心，標題壓在頁面左上角並旋轉 -3 度；重點句放進對話框。頁碼寫成分格編號（03/24）。",
+  "motionNote": "POW 進場：元素從 scale(.7) rotate(-6deg) 彈到 scale(1) rotate(0)，用 steps(3) 讓它像翻頁而不是滑順動畫。",
+  "printSafe": true,
+  "usage": "交給 treefar-pptx-style skill 時，把這份 JSON 當主題參數，並要求它遵守 layout 欄位描述的版面規則。"
+}
