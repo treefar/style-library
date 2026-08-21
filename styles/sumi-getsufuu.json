@@ -22,6 +22,21 @@
     "西式奇幻",
     "兒童向明亮內容"
   ],
+  "rules": {
+    "do": [
+      "和紙三態每一態都是三層疊 multiply（radial 光暈 ＋ 兩組纖維線 ＋ feTurbulence 雜訊），這配方是地基。",
+      "標題用 Yuji Syuku，繁體缺字時退 Shippori Mincho B1。",
+      "直排標題用 writing-mode: vertical-rl 才對味。",
+      "五色語意一致到底。",
+      "直排留給標題與詩句，橫排留給資料。"
+    ],
+    "dont": [
+      "不要臨時加第六個語意色。",
+      "不要把和紙簡化成純色。",
+      "邊框不要用粗黑框，永遠是 1px 金深或 2px 朱。",
+      "方角為主，唯一的曲線是印章造型的不對稱圓角。"
+    ]
+  },
   "supportsDark": true,
   "defaultMode": "dark",
   "color": {

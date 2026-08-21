@@ -21,6 +21,22 @@
     "需要熱鬧氣氛的招生活動",
     "動作遊戲 UI"
   ],
+  "rules": {
+    "do": [
+      "標題明體、內文黑體，這個對比是整套的識別，不能破。",
+      "層次一律靠 1px 細線與紙色深淺差做出來。",
+      "每個 h2 上面配一行磚紅 eyebrow，字距 .3em。",
+      "引用與出處一律看得見，不要藏進註腳連結。",
+      "一頁只講一件事，資訊密度靠留白控制。"
+    ],
+    "dont": [
+      "不要用漸層當底色（surface.pageBackground 那個極淡漸層是唯一例外）。",
+      "不要有大於 4px 的圓角。",
+      "不要用純黑 #000000 或純白 #FFFFFF，一律走米紙與墨綠。",
+      "不要在同一頁同時出現 accent 與 accent2 以外的第三個重點色。",
+      "不要加陰影做層次（shadow.lg 只保留給彈出層）。"
+    ]
+  },
   "supportsDark": true,
   "color": {
     "light": {
@@ -116,6 +132,18 @@
     "maxWidth": "900px",
     "note": "幾乎不用陰影，層次全靠 1px 細線與紙色深淺差。圓角小到 4px，維持印刷感。"
   },
+  "responsive": {
+    "breakpoints": {
+      "sm": "480px",
+      "md": "768px",
+      "lg": "1024px"
+    },
+    "container": "版心 maxWidth 900px；≥768px 兩側留白 24px，<768px 降到 16px。",
+    "collapse": "<768px 時雙線書口收成單線（outline 拿掉，只留 1px 內框）；表格改為橫向捲動，不要拆成卡片。",
+    "touchTarget": "44px（按鈕與連結的可點區域下限，字級不變、靠 padding 撐開）",
+    "typeShift": "h1 已用 clamp 自動縮，不另外處理；<480px 時 body 17px→16px、eyebrow 字距 .3em→.15em。",
+    "note": "這套的主場是投影片與 A4 文件，斷點的目的是「印出來也要對」。網頁縮到手機時優先保留行長與留白，不要為了塞滿而讓行長超過 40 字。"
+  },
   "surface": {
     "pageBackground": "linear-gradient(180deg, #F5F4EC, #EFEEE2)",
     "signature": "版心內縮 24px 畫 1px 細框，再 outline 1px offset 3px，做出雙線書口。"
@@ -127,6 +155,27 @@
     "chip": "圓角 999px、1px 邊框、內距 5px 14px、字級 14px、色 muted。",
     "table": "外框 1px 圓角 4px，thead 底 surface2、字級 11.5px 大寫加 letter-spacing，列間 1px 細線。",
     "callout": "surface2 底、1px 邊框、左邊 5px accent 粗邊，內距 16px 20px。"
+  },
+  "componentStates": {
+    "button": {
+      "hover": "只換文字顏色為 accent2 並加底線，不位移、不換底色。",
+      "active": "底色換 surface2，邊框色不變。",
+      "focus": "2px solid accent 的 outline，offset 2px。鍵盤操作必須看得見。",
+      "disabled": "文字降為 muted，邊框改 1px dashed，游標 not-allowed。"
+    },
+    "link": {
+      "hover": "底線由 1px 加粗為 2px，顏色不變。",
+      "focus": "同 button 的 focus。",
+      "visited": "維持 accent，不另外變色（學術文件不需要已讀狀態）。"
+    },
+    "card": {
+      "hover": "不做任何變化。這套是文件不是介面，卡片浮起來會破壞印刷感。"
+    },
+    "input": {
+      "focus": "邊框由 line 換成 accent，寬度維持 1px，另加 outline 2px offset 2px。",
+      "invalid": "邊框換 danger，下方 13px danger 色說明文字，不用圖示。"
+    },
+    "note": "所有狀態一律不做位移與縮放，呼應 motion.hover 的「只改文字顏色與底線」。這是這套的識別。"
   },
   "motion": {
     "duration": {

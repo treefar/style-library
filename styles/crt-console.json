@@ -23,6 +23,21 @@
     "需要高解析度精緻感的場合",
     "非遊戲類網頁"
   ],
+  "rules": {
+    "do": [
+      "中文一律 DotGothic16，Press Start 2P 沒有 CJK。",
+      "-webkit-font-smoothing: none 與 image-rendering: pixelated 兩行不能省。",
+      "所有尺寸都是 4px 的倍數。",
+      "選單選中狀態＝邊框從 dim 換成 gold。",
+      "換題材只換 13 個顏色與文案，不改結構——一套 UI 撐四種遊戲是這套最值錢的地方。"
+    ],
+    "dont": [
+      "圓角一律 0，沒有例外。",
+      "選中狀態不要換底色。",
+      "沒有任何平滑補間，數值條一律用 steps()。",
+      "字級不要超出 11 到 20px（只有標題畫面用 72px）。"
+    ]
+  },
   "supportsDark": false,
   "defaultMode": "dark",
   "darkNote": "四套皮膚全部是深色底。這是 CRT 螢幕的前提，沒有淺色版。",

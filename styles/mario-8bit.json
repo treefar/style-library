@@ -23,6 +23,22 @@
     "需要細膩漸層的視覺",
     "資訊密集的文件"
   ],
+  "rules": {
+    "do": [
+      "所有尺寸都是 4px 的倍數，沒有例外。",
+      "立體感全部用四邊 inset 陰影：上與左打亮色、下與右打暗色。",
+      "一切動畫都用 steps()。",
+      "放大時一律 image-rendering: pixelated。",
+      "互動要有可撞擊感：會跳、會出金幣、會加分。"
+    ],
+    "dont": [
+      "不要用模糊陰影。",
+      "不要用 ease，用了就破功。",
+      "字級不要超過 28px，放大會糊掉像素。",
+      "字重永遠 400，粗體靠 text-shadow 描邊做。",
+      "中文不要用 Press Start 2P（沒有 CJK），一律 DotGothic16。"
+    ]
+  },
   "supportsDark": false,
   "defaultMode": "light",
   "darkNote": "NES 色票本身就是固定的一組，天空藍是它的識別。改成深色會變成別的遊戲。夜間場景請改用 sky-deep #3858B8 當底。",
