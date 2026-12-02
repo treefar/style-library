@@ -1,0 +1,55 @@
+{
+  "id": "bad-default-mode",
+  "category": "doc",
+  "name": "測試風格",
+  "nameEn": "Test Style",
+  "emoji": "◆",
+  "tagline": "驗證用",
+  "source": {
+    "from": "測試",
+    "extracted": "2026-12-02"
+  },
+  "useFor": [
+    "測試"
+  ],
+  "avoid": [
+    "正式使用"
+  ],
+  "rules": {
+    "note": "驗證用"
+  },
+  "supportsDark": false,
+  "defaultMode": "dark",
+  "color": {
+    "light": {
+      "bg": "#abc",
+      "bg2": "#abc",
+      "surface": "#abc",
+      "surface2": "#abc",
+      "ink": "#abc",
+      "ink2": "#abc",
+      "muted": "#abc",
+      "line": "#abc",
+      "accent": "#abc",
+      "accent2": "#abc",
+      "ok": "#abc",
+      "warn": "#abc",
+      "danger": "#abc",
+      "info": "#abc",
+      "onAccent": "#abc"
+    }
+  },
+  "type": {},
+  "shape": {},
+  "surface": {},
+  "components": {},
+  "motion": {},
+  "assets": {},
+  "unity": {},
+  "pptx": {
+    "bg": "#abc",
+    "ink": "#def",
+    "accent": "#abc123",
+    "accent2": "#def456"
+  }
+}

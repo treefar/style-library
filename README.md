@@ -104,6 +104,8 @@ index.html           風格庫網頁，資料內嵌，可離線開（字型會�
 
 ## 加新風格
 
+- 風格資料檢查：`npm run validate`。
+- 回歸測試：`npm test`。
 複製任一 `styles/*.json` 當骨架，改 `id`、`category`（`doc` 或 `game`）與內容，跑 `node tools/build.mjs`。網頁與 dist 會自動包含它，分區與計數也會自動更新。`category` 填錯或漏填，build 會直接報錯擋下。
 
 若新風格有無法從 token 推導的識別特徵（像漫畫的實心偏移陰影、和紙三層疊、mario 的四邊 inset 陰影），要在 `tools/build.mjs` 的 `SIGNATURE` 表補一段 CSS，`%S%` 是 scope 佔位符。

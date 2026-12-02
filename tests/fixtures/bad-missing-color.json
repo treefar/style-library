@@ -1,0 +1,36 @@
+{
+  "id": "bad-missing-color",
+  "category": "doc",
+  "name": "測試風格",
+  "nameEn": "Test Style",
+  "emoji": "◆",
+  "tagline": "驗證用",
+  "source": {
+    "from": "測試",
+    "extracted": "2026-12-02"
+  },
+  "useFor": [
+    "測試"
+  ],
+  "avoid": [
+    "正式使用"
+  ],
+  "rules": {
+    "note": "驗證用"
+  },
+  "supportsDark": false,
+  "defaultMode": "light",
+  "type": {},
+  "shape": {},
+  "surface": {},
+  "components": {},
+  "motion": {},
+  "assets": {},
+  "unity": {},
+  "pptx": {
+    "bg": "#abc",
+    "ink": "#def",
+    "accent": "#abc123",
+    "accent2": "#def456"
+  }
+}

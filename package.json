@@ -1,0 +1,9 @@
+{
+  "name": "style-library",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/validate.test.mjs",
+    "validate": "node tools/validate.mjs"
+  }
+}
