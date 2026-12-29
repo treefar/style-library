@@ -20,6 +20,29 @@ node tools/serve.mjs
 
 開 http://localhost:5811 → 左上角切分類（全部／文件與介面／遊戲題材）→ 點風格 → 右邊看預覽 → 「套用指令」分頁按複製 → 貼回 Claude Code。
 
+## 試用靛藍儀表板
+
+在文件與介面選「靛藍儀表板」，用「只看待處理」篩掉已定稿的教材，或輸入「作業」找出待補件的說明。可用 Tab 移動焦點、空白鍵切換篩選。沒有篩選條件時，「重設」會停用。切換深淺色會保留篩選條件，展開「元件與色票」可比較兩種配色。
+
+網頁引用 `dist/css/theme-dashboard-indigo.css`，以 `.ds-wrap` 包住 `.ds-actions` 操作列及 `.ds-grid` 卡片區。操作列從 480px 起橫排，卡片從 768px 起兩欄、1024px 起三欄。切換鈕用 `aria-pressed`，停用用原生 `disabled`。搜尋與篩選邏輯可參閱 `tools/build.mjs` 的 `drawDashboard`。斷點與狀態說明保存在 `styles/dashboard-indigo.json`，並輸出到 `dist/tokens/dashboard-indigo.json`。
+
+### 在本機重建與驗收
+
+```sh
+npm run build
+npm run validate
+npm test
+npm run test:browser
+```
+
+前三步只需 Node.js 與 npm。驗證應為 0 個錯誤，現有三套單深色色組各保留一則警告。瀏覽器測試另需已安裝的 Google Chrome 和可由 Node.js 載入的 `playwright` 套件。若沿用共用安裝，將 `NODE_PATH` 指向該環境的 `node_modules`。測試離線開啟本機 `index.html`，檢查 390、480、768、1024、1280px 的欄數、焦點、按下、停用、篩選與重設。可選設 `STYLE_QA_DIR` 儲存截圖。
+
+這次試點可用下列指令比對原始版本。未列入試點的風格與輸出應無差異，結束碼應為 0。
+
+```sh
+git diff --exit-code 0f97819 -- styles dist ':(exclude)styles/dashboard-indigo.json' ':(exclude)dist/css/theme-dashboard-indigo.css' ':(exclude)dist/tokens/dashboard-indigo.json'
+```
+
 ## 文件與介面 8 套（`category: doc`）
 
 | id | 名稱 | 抽取來源 | 深色模式 |

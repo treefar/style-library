@@ -98,10 +98,10 @@ const SIGNATURE = {
 %S% .ds-card:hover { box-shadow: var(--ds-shadow-lg); }
 %S% .ds-eyebrow { font-family: var(--ds-font-mono); font-size:12px; letter-spacing:.18em;
   text-transform: uppercase; color: var(--ds-accent2); font-weight:600; }
-%S% .ds-led { width:12px; height:12px; border-radius:50%; display:inline-block; }
-%S% .ds-led--ok { background: var(--ds-ok); box-shadow: 0 0 0 4px var(--ds-ok-soft); }
-%S% .ds-led--warn { background: var(--ds-warn); box-shadow: 0 0 0 4px var(--ds-warn-soft); }
-%S% .ds-led--crit { background: var(--ds-danger); box-shadow: 0 0 0 4px var(--ds-danger-soft); }
+%S% .ds-led { width:14px; height:14px; border-radius:50%; display:inline-block; margin-inline: 5px 10px; }
+%S% .ds-led--ok { background: var(--ds-ok); box-shadow: 0 0 0 5px var(--ds-ok-soft); }
+%S% .ds-led--warn { background: var(--ds-warn); box-shadow: 0 0 0 5px var(--ds-warn-soft); }
+%S% .ds-led--crit { background: var(--ds-danger); box-shadow: 0 0 0 5px var(--ds-danger-soft); }
 %S% .ds-chip { box-shadow: var(--ds-shadow-md); }
 %S% .ds-callout { border-left: 3px solid var(--ds-accent); box-shadow: var(--ds-shadow-md); }
 @keyframes ds-rise { from { opacity:0; transform: translateY(10px) } to { opacity:1; transform:none } }`,
@@ -344,6 +344,41 @@ function extraVars(s, mode) {
   return out.join("\n");
 }
 
+/** 靛藍儀表板的獨立樣式與預覽共用同一組斷點。 */
+function dashboardCss(s, S) {
+  const {sm, md, lg} = s.responsive.breakpoints;
+  return `
+${S} .ds-wrap { box-sizing: border-box; padding-inline: var(--ds-space-4); overflow-wrap: anywhere; }
+${S} .ds-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ds-space-4); margin-block: var(--ds-space-5); }
+${S} .ds-card { border-radius: var(--ds-radius-lg); padding: 20px; }
+${S} .ds-card .ds-body { margin: 0; }
+${S} .ds-actions { display: flex; flex-direction: column; gap: 12px; margin-block: var(--ds-space-4); }
+${S} .ds-actions > * { min-width: 0; }
+${S} .ds-btn, ${S} .ds-input { box-sizing: border-box; min-height: 44px; max-width: 100%; }
+${S} .ds-btn { justify-content: center; box-shadow: var(--ds-shadow-md); }
+${S} .ds-btn:enabled:hover { box-shadow: var(--ds-shadow-lg); }
+${S} .ds-btn:enabled:active, ${S} .ds-btn:enabled[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor, var(--ds-shadow-md); }
+${S} .ds-btn:disabled { opacity: 1; color: var(--ds-ink2); background: var(--ds-surface2); border: 1px dashed var(--ds-line-strong); box-shadow: none; }
+${S} .ds-input { flex: 1 1 auto; padding: 6px 12px; border-radius: var(--ds-radius-md); border: 1px solid var(--ds-line-strong); background: var(--ds-surface); color: var(--ds-ink); font: inherit; }
+${S} .ds-input:focus { border-color: var(--ds-accent); }
+${S} .ds-input[aria-invalid="true"], ${S} .ds-input:invalid { border-color: var(--ds-danger); }
+${S} a, ${S} a:visited { color: var(--ds-accent); text-decoration: underline 1px; }
+${S} a:hover { text-decoration-thickness: 2px; }
+${S} :focus-visible { outline: 3px solid var(--ds-accent2); outline-offset: 3px; }
+@media (min-width: ${sm}) {
+  ${S} .ds-actions { flex-direction: row; flex-wrap: wrap; }
+  ${S} .ds-actions .ds-input { flex-basis: 140px; }
+}
+@media (min-width: ${md}) {
+  ${S} .ds-wrap { padding-inline: var(--ds-space-5); }
+  ${S} .ds-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: ${lg}) {
+  ${S} .ds-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+`;
+}
+
 /** 產生一個風格的完整 CSS。scope 為 ":root" 或 ".ds-theme-<id>" */
 function buildCss(s, scope) {
   const light = s.color.light || s.color.dark;
@@ -459,6 +494,8 @@ ${S} :focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 2px; 
 
   /* 簽名 CSS */
   if (SIGNATURE[s.id]) css += `\n/* ── ${s.name} 的識別特徵（不可省略，省了就不是這個風格）── */${SIGNATURE[s.id].replaceAll("%S%", S)}\n`;
+
+  if (s.id === "dashboard-indigo") css += dashboardCss(s, S);
 
   /* 動態 */
   if (m.keyframes && m.keyframes !== "（無）") css += `\n${m.keyframes}\n`;
@@ -656,6 +693,7 @@ function buildTokens(s) {
     color: s.color, extraColors: s.extraColors || {}, semantics: s.semantics || null,
     type: s.type, shape: s.shape, motion: s.motion, surface: s.surface,
     components: s.components, assets: s.assets, unity: s.unity, pptx: s.pptx,
+    ...(s.id === "dashboard-indigo" ? {responsive: s.responsive, componentStates: s.componentStates} : {}),
     useFor: s.useFor, avoid: s.avoid,
   };
 }
@@ -805,6 +843,7 @@ ${webfonts.map((u) => `<link rel="stylesheet" href="${u}">`).join("\n")}
 
   .preview { padding: 0; }
   .stage { padding: 26px; min-height: 340px; }
+  .stage.ds-theme-dashboard-indigo { padding: 0; }
   .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 16px 0; }
   .rowline { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 14px 0; }
   .swatchbar { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -932,9 +971,70 @@ function drawPicker(){
       '<span class="sws">' +
         ['bg','surface','ink','accent','accent2'].map(k => '<i style="background:'+c[k]+'"></i>').join("") +
       '</span>';
-    el.onclick = () => { cur = s; mode = s.supportsDark ? (s.defaultMode || "light") : "light"; draw(); };
+    el.onclick = () => {
+      cur = s; mode = s.supportsDark ? (s.defaultMode || "light") : "light"; draw();
+      if (s.id === "dashboard-indigo") {
+        document.querySelector('.m[data-mode="light"]').focus({preventScroll:true});
+        if (matchMedia("(max-width: 940px)").matches) $("styleName").scrollIntoView();
+      }
+    };
     $("picker").append(el);
   }
+}
+
+function drawDashboard(stage) {
+  // 深淺色只切換 CSS 變數，保留使用者的搜尋與篩選。
+  if (stage.querySelector(".ds-actions")) return;
+  const items = [
+    ["ok", "已定稿", "課程大綱", "教師已確認週次與評量方式。"],
+    ["warn", "校對中", "課堂講義", "已收到初稿，請核對圖表編號。"],
+    ["crit", "待補件", "作業說明", "請補上繳交日期與時間。"]
+  ];
+  stage.innerHTML =
+    '<div class="ds-wrap"><p class="ds-eyebrow">§01 · COURSE FILES</p>' +
+    '<h1 class="ds-h1">教材進度</h1>' +
+    '<p class="ds-body">由授課教師標記進度。待處理的教材包含校對中與待補件兩類。</p>' +
+    '<div class="ds-actions"><button class="ds-btn ds-btn--primary" aria-pressed="false">只看待處理</button>' +
+    '<input class="ds-input" type="search" aria-label="搜尋教材" placeholder="搜尋教材">' +
+    '<button class="ds-btn" disabled>重設</button></div>' +
+    '<div class="ds-grid">' + items.map(([signal, state, title, detail]) =>
+      '<article class="ds-card"><p class="ds-body"><span aria-hidden="true" class="ds-led ds-led--' + signal + '"></span>' +
+      state + '</p><h2 class="ds-h3">' + title + '</h2><p class="ds-body">' + detail + '</p></article>'
+    ).join("") + '</div><p class="ds-body" role="status"></p><a href="#about">查看風格規格</a>' +
+    '<details style="margin-top:16px"><summary style="cursor:pointer">元件與色票</summary>' +
+    '<div class="ds-callout"><span class="ds-chip">提醒</span> 紅燈旁請寫出下一步。</div>' +
+    '<table class="ds-table"><thead><tr><th>項目</th><th>數值</th></tr></thead>' +
+    '<tbody><tr><td>卡片圓角</td><td>' + esc(cur.shape.radius.lg) + '</td></tr>' +
+    '<tr><td>內文行高</td><td>' + esc(cur.type.leading) + '</td></tr></tbody></table>' +
+    '<div class="swatchbar" style="margin-top:18px">' +
+    ['bg','surface','ink','muted','line','accent','accent2','ok','warn','danger'].map(k =>
+      '<span class="sw" style="color:var(--ds-ink2)"><b style="background:var(--ds-' + k + ')"></b>' + k + '</span>'
+    ).join("") + '</div></details></div>';
+  const [filter, reset] = stage.querySelectorAll("button");
+  const search = stage.querySelector("input");
+  const cards = stage.querySelectorAll("article");
+  function update() {
+    const pending = filter.getAttribute("aria-pressed") === "true";
+    let count = 0;
+    cards.forEach((card, i) => {
+      card.hidden = (pending && items[i][0] === "ok") || !card.textContent.includes(search.value.trim());
+      if (!card.hidden) count++;
+    });
+    reset.disabled = !pending && !search.value;
+    stage.querySelector('[role="status"]').textContent = count ? "顯示 " + count + " 份教材" : "找不到教材，請換個關鍵字或重設。";
+  }
+  filter.onclick = () => {
+    filter.setAttribute("aria-pressed", filter.getAttribute("aria-pressed") !== "true");
+    update();
+  };
+  search.oninput = update;
+  reset.onclick = () => {
+    filter.setAttribute("aria-pressed", "false");
+    search.value = "";
+    update();
+    filter.focus();
+  };
+  update();
 }
 
 /* 預覽 */
@@ -952,6 +1052,7 @@ function drawStage(){
   const stage = $("stage");
   stage.className = "stage ds-theme-" + s.id;
   stage.setAttribute("data-theme", mode);
+  if (s.id === "dashboard-indigo") return drawDashboard(stage);
   const extra = s.id === "paper-journal" ? " ds-frame" : "";
   const win = s.id === "rpg-window"
     ? '<div class="ds-window"><p class="ds-eyebrow">DEMO · 訊息視窗</p><h2 class="ds-h1">' + esc(s.name) + '</h2><p style="margin:0">這是這套風格的簽名元件。<span class="ds-cursor">▶</span></p></div>'

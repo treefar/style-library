@@ -36,6 +36,39 @@
       "不要有使用者無法調整的自動判定，判定規則要寫在畫面上。"
     ]
   },
+  "responsive": {
+    "breakpoints": {
+      "sm": "480px",
+      "md": "768px",
+      "lg": "1024px"
+    },
+    "container": "版心含內距最寬 900px。左右各留 16px，從 768px 起改留 22px。",
+    "collapse": "狀態卡預設單欄，從 768px 起排兩欄，1024px 起排三欄。操作列從 480px 起橫排，空間不足時換行。",
+    "touchTarget": "按鈕與輸入框至少高 44px，未滿 480px 時操作列各項占滿整行。",
+    "typeShift": "標題以 clamp 在 30px 到 44px 之間縮放。內文維持 16px、行高 1.78。",
+    "note": "收成單欄時仍要顯示每張卡片的狀態名稱、判定依據及待辦事項。"
+  },
+  "componentStates": {
+    "button": {
+      "hover": "可用時只把雙層陰影由 md 加強到 lg。",
+      "active": "按住或切換成已選取時，按鈕加上 2px 內框。",
+      "focus": "鍵盤焦點顯示 3px 的 accent2 外框，間隔 3px。",
+      "disabled": "使用原生 disabled，底色 surface2、文字 ink2、虛線框，取消陰影並使用 not-allowed 游標。"
+    },
+    "link": {
+      "hover": "底線從 1px 加粗為 2px。",
+      "focus": "沿用按鈕的鍵盤焦點外框。",
+      "visited": "維持 accent。"
+    },
+    "card": {
+      "hover": "雙層陰影由 md 加強到 lg，卡片位置不變。"
+    },
+    "input": {
+      "focus": "邊框改用 accent，鍵盤焦點沿用按鈕的外框。",
+      "invalid": "aria-invalid 為 true 或原生驗證失敗時，邊框優先使用 danger。"
+    },
+    "note": "按鈕和卡片都不位移。切換按鈕用 aria-pressed 表示選取，停用時以 disabled 為準。"
+  },
   "supportsDark": true,
   "color": {
     "light": {

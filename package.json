@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/validate.test.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/validate.test.mjs tests/indigo.test.mjs",
+    "test:browser": "node tests/indigo.browser.cjs",
     "validate": "node tools/validate.mjs"
   }
 }

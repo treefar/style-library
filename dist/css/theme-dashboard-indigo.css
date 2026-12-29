@@ -188,13 +188,42 @@
 :root .ds-card:hover { box-shadow: var(--ds-shadow-lg); }
 :root .ds-eyebrow { font-family: var(--ds-font-mono); font-size:12px; letter-spacing:.18em;
   text-transform: uppercase; color: var(--ds-accent2); font-weight:600; }
-:root .ds-led { width:12px; height:12px; border-radius:50%; display:inline-block; }
-:root .ds-led--ok { background: var(--ds-ok); box-shadow: 0 0 0 4px var(--ds-ok-soft); }
-:root .ds-led--warn { background: var(--ds-warn); box-shadow: 0 0 0 4px var(--ds-warn-soft); }
-:root .ds-led--crit { background: var(--ds-danger); box-shadow: 0 0 0 4px var(--ds-danger-soft); }
+:root .ds-led { width:14px; height:14px; border-radius:50%; display:inline-block; margin-inline: 5px 10px; }
+:root .ds-led--ok { background: var(--ds-ok); box-shadow: 0 0 0 5px var(--ds-ok-soft); }
+:root .ds-led--warn { background: var(--ds-warn); box-shadow: 0 0 0 5px var(--ds-warn-soft); }
+:root .ds-led--crit { background: var(--ds-danger); box-shadow: 0 0 0 5px var(--ds-danger-soft); }
 :root .ds-chip { box-shadow: var(--ds-shadow-md); }
 :root .ds-callout { border-left: 3px solid var(--ds-accent); box-shadow: var(--ds-shadow-md); }
 @keyframes ds-rise { from { opacity:0; transform: translateY(10px) } to { opacity:1; transform:none } }
+
+:root .ds-wrap { box-sizing: border-box; padding-inline: var(--ds-space-4); overflow-wrap: anywhere; }
+:root .ds-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ds-space-4); margin-block: var(--ds-space-5); }
+:root .ds-card { border-radius: var(--ds-radius-lg); padding: 20px; }
+:root .ds-card .ds-body { margin: 0; }
+:root .ds-actions { display: flex; flex-direction: column; gap: 12px; margin-block: var(--ds-space-4); }
+:root .ds-actions > * { min-width: 0; }
+:root .ds-btn, :root .ds-input { box-sizing: border-box; min-height: 44px; max-width: 100%; }
+:root .ds-btn { justify-content: center; box-shadow: var(--ds-shadow-md); }
+:root .ds-btn:enabled:hover { box-shadow: var(--ds-shadow-lg); }
+:root .ds-btn:enabled:active, :root .ds-btn:enabled[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor, var(--ds-shadow-md); }
+:root .ds-btn:disabled { opacity: 1; color: var(--ds-ink2); background: var(--ds-surface2); border: 1px dashed var(--ds-line-strong); box-shadow: none; }
+:root .ds-input { flex: 1 1 auto; padding: 6px 12px; border-radius: var(--ds-radius-md); border: 1px solid var(--ds-line-strong); background: var(--ds-surface); color: var(--ds-ink); font: inherit; }
+:root .ds-input:focus { border-color: var(--ds-accent); }
+:root .ds-input[aria-invalid="true"], :root .ds-input:invalid { border-color: var(--ds-danger); }
+:root a, :root a:visited { color: var(--ds-accent); text-decoration: underline 1px; }
+:root a:hover { text-decoration-thickness: 2px; }
+:root :focus-visible { outline: 3px solid var(--ds-accent2); outline-offset: 3px; }
+@media (min-width: 480px) {
+  :root .ds-actions { flex-direction: row; flex-wrap: wrap; }
+  :root .ds-actions .ds-input { flex-basis: 140px; }
+}
+@media (min-width: 768px) {
+  :root .ds-wrap { padding-inline: var(--ds-space-5); }
+  :root .ds-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  :root .ds-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 
 @keyframes ds-rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
 
