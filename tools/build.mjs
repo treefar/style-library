@@ -785,6 +785,15 @@ ${webfonts.map((u) => `<link rel="stylesheet" href="${u}">`).join("\n")}
 
   .pickwrap { position: sticky; top: 16px; display: flex; flex-direction: column; gap: 10px; max-height: calc(100vh - 32px); }
   @media (max-width: 940px) { .pickwrap { position: static; max-height: none; } }
+  .find { display: flex; gap: 6px; }
+  .find input { min-width: 0; flex: 1; color: inherit; font: inherit; background: var(--ui-panel); border: 1px solid var(--ui-line); border-radius: 9px; padding: 8px 10px; }
+  .find input::placeholder { color: var(--ui-muted); }
+  .pickwrap :focus-visible, .panel > :not(.preview) :focus-visible, dialog :focus-visible { outline: 3px solid var(--ui-accent); outline-offset: 2px; }
+  .pickwrap .pick:focus-visible { outline-offset: -4px; }
+  #matches { color: var(--ui-muted); font-size: 13px; margin: 0; }
+  dialog { width: min(90vw, 620px); background: var(--ui-panel); color: var(--ui-ink); border: 1px solid var(--ui-line); border-radius: 14px; }
+  dialog::backdrop { background: #0009; }
+  dialog textarea { width: 100%; height: 35vh; padding: 8px; margin: 10px 0; font: 14px/1.5 var(--ui-mono); }
   .filters { display: flex; gap: 6px; flex-wrap: wrap; }
   .f { font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; background: var(--ui-panel);
     color: var(--ui-muted); border: 1px solid var(--ui-line); border-radius: 999px; padding: 5px 12px; }
@@ -792,7 +801,10 @@ ${webfonts.map((u) => `<link rel="stylesheet" href="${u}">`).join("\n")}
   .f[aria-pressed="true"] { background: var(--ui-accent); color: #0b1017; border-color: var(--ui-accent); }
   .f .n { opacity: .7; font-family: var(--ui-mono); font-size: 11.5px; margin-left: 4px; }
   .picker { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; padding-right: 3px; }
-  @media (max-width: 940px) { .picker { overflow-y: visible; } }
+  @media (max-width: 940px) {
+    .picker { max-height: 42vh; }
+    .pickwrap .f, .find input, .panel .m, .tabs .tab, .panel .b, dialog .b { min-height: 44px; }
+  }
   .ghead { font-family: var(--ui-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase;
     color: var(--ui-muted); padding: 10px 2px 2px; display: flex; align-items: center; gap: 8px; }
   .ghead::after { content: ""; flex: 1; height: 1px; background: var(--ui-line); }
@@ -871,13 +883,18 @@ ${scoped}
       .map((c) => `${c.label} ${data.filter((s) => s.category === c.key).length}`)
       .join(" + ")}</p>
     <h1 class="site">風格庫</h1>
-    <p class="sub">${data.length} 套風格，全部從既有作品抽取，每個色值都實際用過。<b>文件與介面</b>那組來自系網與投影片等自己的作品，<b>遊戲題材</b>那組來自 claude.ai Claude Design 專案的原生設計系統。點左邊選風格，右邊看預覽、複製 CSS、拿 Unity 檔、或直接複製一段指令貼回 Claude Code 讓它套進專案。</p>
+    <p class="sub">${data.length} 套風格，全部從既有作品抽取，每個色值都實際用過。<b>文件與介面</b>取自系網與投影片等作品，<b>遊戲題材</b>取自 Claude Design 專案。搜尋名稱或用途，選取風格後即可預覽、複製指令或下載樣式。</p>
   </div>
 </header>
 
 <main>
   <div class="pickwrap">
+    <div class="find">
+      <input id="findStyle" type="search" aria-label="搜尋風格名稱或用途" aria-controls="picker" placeholder="搜尋名稱或用途，例如投影片">
+      <button class="f" id="resetStyles" type="button">清除篩選</button>
+    </div>
     <div class="filters" id="filters" role="group" aria-label="分類篩選"></div>
+    <p id="matches" role="status"></p>
     <nav class="picker" id="picker" aria-label="風格選擇"></nav>
   </div>
 
@@ -885,6 +902,7 @@ ${scoped}
     <section class="panel">
       <h2 id="styleName">風格</h2>
       <div class="modebar">
+        <button class="m" id="backToStyles" type="button">回到風格搜尋</button>
         <span class="lab">預覽模式</span>
         <button class="m" data-mode="light" aria-pressed="true">淺色</button>
         <button class="m" data-mode="dark" aria-pressed="false">深色</button>
@@ -900,14 +918,14 @@ ${scoped}
 
     <section class="panel">
       <h2>拿去用</h2>
-      <div class="tabs" role="tablist" id="tabs">
+      <div class="tabs" role="tablist" aria-label="套用方式" id="tabs">
         <button class="tab" role="tab" data-t="apply" aria-selected="true">套用指令</button>
         <button class="tab" role="tab" data-t="css" aria-selected="false">CSS</button>
         <button class="tab" role="tab" data-t="unity" aria-selected="false">Unity</button>
         <button class="tab" role="tab" data-t="pptx" aria-selected="false">投影片</button>
         <button class="tab" role="tab" data-t="assets" aria-selected="false">素材語彙</button>
       </div>
-      <div class="tabbody" id="tabbody"></div>
+      <div class="tabbody" role="tabpanel" id="tabbody"></div>
     </section>
   </div>
 </main>
@@ -916,7 +934,12 @@ ${scoped}
   資料來源為 tools/build.mjs 由 styles/*.json 產生。要改風格請改 JSON 再跑一次 <code>node tools/build.mjs</code>，不要直接改這個網頁。
 </footer>
 
-<div class="toast" id="toast">已複製</div>
+<div class="toast" id="toast" role="status"></div>
+<dialog id="manualCopy" aria-labelledby="manualHint">
+  <p id="manualHint">無法自動複製。請按 Ctrl+C 或長按選取的文字複製。</p>
+  <textarea readonly aria-label="待複製的內容"></textarea>
+  <form method="dialog"><button class="b" type="submit">關閉</button></form>
+</dialog>
 
 <script>
 const STYLES = ${JSON.stringify(data)};
@@ -926,8 +949,25 @@ const countIn = (k) => STYLES.filter(s => s.category === k).length;
 const $ = (id) => document.getElementById(id);
 
 function esc(s){ return String(s).replace(/[&<>]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[m])); }
-function toast(msg){ const t = $("toast"); t.textContent = msg; t.classList.add("on"); setTimeout(()=>t.classList.remove("on"), 1400); }
-function copy(text, msg){ navigator.clipboard.writeText(text).then(()=>toast(msg||"已複製"), ()=>toast("複製失敗，請手動選取")); }
+let toastTimer;
+async function copy(text, msg){
+  const t = $("toast");
+  clearTimeout(toastTimer);
+  t.classList.remove("on");
+  t.textContent = "";
+  try {
+    await navigator.clipboard.writeText(text);
+    t.textContent = msg || "已複製";
+    t.classList.add("on");
+    toastTimer = setTimeout(() => t.classList.remove("on"), 1600);
+  } catch {
+    const dialog = $("manualCopy"), field = dialog.querySelector("textarea");
+    field.value = text;
+    dialog.showModal();
+    field.focus();
+    field.select();
+  }
+}
 
 /* 左側分類篩選 */
 function drawFilters(){
@@ -938,7 +978,11 @@ function drawFilters(){
     b.className = "f";
     b.setAttribute("aria-pressed", filter === key);
     b.innerHTML = esc(label) + '<span class="n">' + n + '</span>';
-    b.onclick = () => { filter = key; drawFilters(); drawPicker(); };
+    b.onclick = () => {
+      filter = key;
+      for (const option of box.children) option.setAttribute("aria-pressed", option === b);
+      drawPicker();
+    };
     box.append(b);
   };
   mk("all", "全部", STYLES.length);
@@ -948,7 +992,12 @@ function drawFilters(){
 /* 左側風格清單 */
 function drawPicker(){
   $("picker").innerHTML = "";
-  const list = STYLES.filter(s => filter === "all" || s.category === filter);
+  const query = $("findStyle").value.trim().toLowerCase();
+  const list = STYLES.filter(s => (filter === "all" || s.category === filter) &&
+    [s.name, s.nameEn, s.id, s.tagline, ...s.useFor].join(" ").toLowerCase().includes(query));
+  $("matches").textContent = list.length
+    ? "找到 " + list.length + " 套，選取後即可預覽。"
+    : "沒有符合的風格。請換個關鍵字或清除篩選。目前仍預覽「" + cur.name + "」。";
   let lastCat = null;
   for (const s of list){
     if (filter === "all" && s.category !== lastCat){
@@ -973,10 +1022,8 @@ function drawPicker(){
       '</span>';
     el.onclick = () => {
       cur = s; mode = s.supportsDark ? (s.defaultMode || "light") : "light"; draw();
-      if (s.id === "dashboard-indigo") {
-        document.querySelector('.m[data-mode="light"]').focus({preventScroll:true});
-        if (matchMedia("(max-width: 940px)").matches) $("styleName").scrollIntoView();
-      }
+      document.querySelector('.m[data-mode][aria-pressed="true"]').focus({preventScroll:true});
+      $("styleName").scrollIntoView({block:matchMedia("(max-width: 940px)").matches ? "start" : "nearest"});
     };
     $("picker").append(el);
   }
@@ -1043,7 +1090,7 @@ function drawStage(){
   const c = (mode === "dark" && s.color.dark) ? s.color.dark : (s.color.light || s.color.dark);
   $("styleName").textContent = s.emoji + " " + s.name + "（" + s.nameEn + "）";
   $("darkNote").textContent = s.supportsDark ? "" : "此風格沒有深色模式：" + (s.darkNote || "");
-  document.querySelectorAll(".m").forEach(b => {
+  document.querySelectorAll(".m[data-mode]").forEach(b => {
     b.setAttribute("aria-pressed", b.dataset.mode === mode);
     b.disabled = (b.dataset.mode === "dark" && !s.supportsDark);
     b.style.opacity = b.disabled ? .4 : 1;
@@ -1126,7 +1173,14 @@ function applyPrompt(s){
 
 function drawTab(){
   const s = cur, body = $("tabbody");
-  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.t === tab));
+  document.querySelectorAll(".tab").forEach(b => {
+    const active = b.dataset.t === tab;
+    b.id = "tab-" + b.dataset.t;
+    b.setAttribute("aria-selected", active);
+    b.setAttribute("aria-controls", "tabbody");
+    b.tabIndex = active ? 0 : -1;
+    if (active) body.setAttribute("aria-labelledby", b.id);
+  });
 
   if (tab === "apply"){
     const txt = applyPrompt(s);
@@ -1220,8 +1274,30 @@ function drawTab(){
 
 function draw(){ drawFilters(); drawPicker(); drawStage(); drawAbout(); drawTab(); }
 
-document.querySelectorAll(".m").forEach(b => b.onclick = () => { mode = b.dataset.mode; drawStage(); });
-document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.dataset.t; drawTab(); });
+$("findStyle").oninput = drawPicker;
+$("findStyle").onkeydown = e => {
+  if (e.isComposing) return;
+  if (e.key === "Enter") $("picker").querySelector(".pick")?.click();
+  if (e.key === "Escape") $("resetStyles").click();
+};
+$("resetStyles").onclick = () => {
+  $("findStyle").value = "";
+  filter = "all";
+  drawFilters(); drawPicker(); $("findStyle").focus();
+};
+$("backToStyles").onclick = () => $("findStyle").focus();
+document.querySelectorAll(".m[data-mode]").forEach(b => b.onclick = () => { mode = b.dataset.mode; drawStage(); });
+const tabs = Array.from(document.querySelectorAll(".tab"));
+tabs.forEach((b, i) => {
+  b.onclick = () => { tab = b.dataset.t; drawTab(); };
+  b.onkeydown = e => {
+    const n = tabs.length;
+    const next = {ArrowRight:(i+1)%n, ArrowLeft:(i+n-1)%n, Home:0, End:n-1}[e.key];
+    if (next === undefined) return;
+    e.preventDefault();
+    tabs[next].click(); tabs[next].focus();
+  };
+});
 draw();
 </script>
 </body>
