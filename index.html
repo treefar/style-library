@@ -3885,6 +3885,7 @@ function drawFilters(){
   const mk = (key, label, n) => {
     const b = document.createElement("button");
     b.className = "f";
+    b.dataset.category = key;
     b.setAttribute("aria-pressed", filter === key);
     b.innerHTML = esc(label) + '<span class="n">' + n + '</span>';
     b.onclick = () => {
@@ -3901,9 +3902,16 @@ function drawFilters(){
 /* 左側風格清單 */
 function drawPicker(){
   $("picker").innerHTML = "";
-  const query = $("findStyle").value.trim().toLowerCase();
-  const list = STYLES.filter(s => (filter === "all" || s.category === filter) &&
-    [s.name, s.nameEn, s.id, s.tagline, ...s.useFor].join(" ").toLowerCase().includes(query));
+  const words = $("findStyle").value.normalize("NFKC").toLowerCase().trim().split(/\s+/);
+  const matched = STYLES.filter(s => {
+    const text = [s.name, s.nameEn, s.id, s.tagline, ...s.useFor].join(" ").normalize("NFKC").toLowerCase();
+    return words.every(word => text.includes(word));
+  });
+  const inCategory = key => matched.filter(s => key === "all" || s.category === key);
+  for (const button of $("filters").children) {
+    button.querySelector(".n").textContent = inCategory(button.dataset.category).length;
+  }
+  const list = inCategory(filter);
   $("matches").textContent = list.length
     ? "找到 " + list.length + " 套，選取後即可預覽。"
     : "沒有符合的風格。請換個關鍵字或清除篩選。目前仍預覽「" + cur.name + "」。";
@@ -3914,7 +3922,7 @@ function drawPicker(){
       const meta = CATS.find(x => x.key === s.category);
       const h = document.createElement("div");
       h.className = "ghead";
-      h.textContent = (meta ? meta.label : s.category) + " " + countIn(s.category) + " 套";
+      h.textContent = (meta ? meta.label : s.category) + " " + inCategory(s.category).length + " 套";
       if (meta) h.title = meta.note;
       $("picker").append(h);
     }

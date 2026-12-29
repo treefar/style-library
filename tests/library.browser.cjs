@@ -27,7 +27,13 @@ async function check(browser, width) {
   else await page.keyboard.press('Escape');
   assert.equal(await choices.count(),20);
   assert.ok(await find.evaluate(el=>el===document.activeElement));
+  await find.fill('ＰＡＰＥＲ');
+  assert.equal(await choices.count(),1);
+  await find.fill('期刊　紙上');
+  assert.equal(await choices.count(),1);
   await find.fill('紙上期刊');
+  assert.match(await page.locator('.ghead').innerText(),/ 1 套$/);
+  assert.deepEqual(await page.locator('#filters .n').allTextContents(),['1','1','0']);
   assert.equal(await choices.count(),1);
   if (mobile) await choices.first().tap();
   else await page.keyboard.press('Enter');
